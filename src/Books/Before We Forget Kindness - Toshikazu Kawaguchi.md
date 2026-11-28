@@ -26,11 +26,11 @@ description: "**In the fifth book in the sensational, cozy Before the Coffee Get
 
   They must follow the café's strict rules, however, and come back to the present before their coffee goes cold. Another moving and heartwarming tale from Toshikazu Kawaguchi, in *Before We Forget Kindness* our new visitors wish to go back into their past to move on their present, finding closure and comfort so they can embark on a beautiful future."
 coverUrl: https://image.ebooks.com/cover/211446280.jpg?width=900&quality=85
-shelf: reading
+shelf: read
 owned: true
 start_date: 2026-11-17
-end_date:
-rating:
+end_date: 2026-11-28
+rating: 4
 recommended_by:
   name:
   url:
