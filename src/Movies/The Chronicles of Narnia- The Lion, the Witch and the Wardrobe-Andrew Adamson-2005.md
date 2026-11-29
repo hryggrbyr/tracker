@@ -14,6 +14,7 @@ genre:
   - Adventure
   - Family
   - Fantasy
+  - talking-animals
 length: 2h 23m
 shelf: watched
 owned: false
