@@ -1,6 +1,11 @@
 ---
 tags:
-  - children's books
+  - fantasy
+  - parallel-worlds
+  - talking-animals
+  - war
+  - quest
+  - bildungsroman
 title: The Lion, the Witch and the Wardrobe
 subtitle: "Chronicles of Narnia: Chronological order 2"
 author:
@@ -36,7 +41,7 @@ _Chronicles of Narnia: Chronological order 2_
 
 | Shelf | read |
 | --- | --- |
-| Genre | children's books |
+| Genre | fantasy,parallel-worlds,talking-animals,war,quest,bildungsroman |
 | Started | 1994-07-01T00:00:00.000+01:00 |
 | Finished | 1994-07-01T00:00:00.000+01:00 |
 | Rating | 5/5 |
