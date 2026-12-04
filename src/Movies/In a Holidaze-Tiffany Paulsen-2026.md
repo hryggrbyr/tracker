@@ -18,6 +18,7 @@ owned: false
 rating: 5
 watched: 2026-12-04
 poster: https://www.sweetyhigh.com/wp-content/uploads/2026/11/in-a-holidaze-112526-600x334.jpg
+reviewUrl: https://thomasrigby.com/posts/review-in-a-holidaze-tiffany-paulsen-2026/
 ---
 
 # In a Holidaze (2026)
