@@ -9,8 +9,9 @@ actors:
   - Maddie Ziegler
   - Graham Phillips
 genre:
-  - Comedy
-  - Romance
+  - comedy
+  - romance
+  - christmas
 length: N/A
 shelf: watched
 owned: false
