@@ -10,6 +10,8 @@ actors:
   - Jesse Hutch
 genre:
   - Drama
+  - romance
+  - christmas
 length: N/A
 shelf: watched
 owned: false
