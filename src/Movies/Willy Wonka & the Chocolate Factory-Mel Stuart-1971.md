@@ -22,6 +22,7 @@ watched:
   - 1984-06-30
   - 2009-06-30
   - 2011-06-30
+  - 2026-12-05
 poster: https://image.tmdb.org/t/p/w500/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg
 ---
 
