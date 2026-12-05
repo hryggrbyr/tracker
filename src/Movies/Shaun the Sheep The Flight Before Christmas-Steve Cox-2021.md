@@ -12,6 +12,7 @@ genre:
   - Animation
   - Comedy
   - Family
+  - christmas
 length: 30
 shelf: watched
 owned: false
