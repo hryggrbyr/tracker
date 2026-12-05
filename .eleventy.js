@@ -123,12 +123,12 @@ module.exports = function (eleventyConfig) {
         if (d.type === "series") {
           by.telly.values[m]++;
         } else {
-          by.films.values[m]++;
           const g = d.genre;
           const isXmas = Array.isArray(g)
             ? g.some((x) => String(x).toLowerCase() === "christmas")
             : g && String(g).toLowerCase().includes("christmas");
           if (isXmas) by.christmas.values[m]++;
+          else by.films.values[m]++;
         }
       }
     }
