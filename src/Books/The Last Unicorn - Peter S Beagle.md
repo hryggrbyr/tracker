@@ -1,6 +1,7 @@
 ---
 tags:
-  - Unicorns
+  - fantasy
+  - unicorns
 title: The Last Unicorn
 subtitle: ""
 author:
@@ -11,9 +12,9 @@ page_count: 248
 isbn: 9780345028921
 description: Recounts the quest of the last unicorn, who leaves the protection of the enchanted forest to search for her own kind, and who is joined by schmedrick the Magician and Molly Grue in her search.
 coverUrl: https://i.pinimg.com/originals/b3/12/69/b31269542801ff26c240e5770ca22a09.jpg
-shelf: to-read
+shelf: reading
 owned: true
-start_date:
+start_date: 2026-12-05
 end_date:
 rating: 0
 recommended_by:
@@ -30,10 +31,10 @@ created: 2026-12-05 23:06:27
 
 __
 
-| &nbsp; | to-read | 
+| &nbsp; | reading | 
 | --- | --- |
-| Genre | Unicorns |
-| Started |  |
+| Genre | fantasy,unicorns |
+| Started | 2026-12-05T00:00:00.000+00:00 |
 | Finished |  |
 | Rating | /5 |
 
