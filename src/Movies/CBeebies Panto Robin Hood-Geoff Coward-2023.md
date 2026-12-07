@@ -1,13 +1,15 @@
 ---
 type: movie
 country: N/A
-title: CBeebies Panto 2023 Robin Hood
+title: "CBeebies Panto: Robin Hood"
 year: 2023
 director: Geoff Coward
 actors:
-  - Joanna Adeyinka-Burford
-  - Warrick Brownlow-Pike
-  - Nigel Clarke
+  - Justin Fletcher
+  - Rhys Stephenson
+  - Maddie Moate
+  - Ben Faulks
+  - Jennie Dale
 genre:
   - Comedy
   - Theatre
@@ -18,14 +20,14 @@ genre:
 length: N/A
 shelf: watched
 owned: false
-rating:
+rating: 3
 watched:
   - 2023-12-31
-poster: https://m.media-amazon.com/images/M/MV5BOWRlMWEyZmEtM2E1Ni00ZTgyLTg1ZDYtODg2YzBjMDIxZGJkXkEyXkFqcGdeQXVyMzY0MDU4ODM@._V1_SX300.jpg
+poster: https://media.themoviedb.org/t/p/w500/7qgw3fDVAjdIlRkvF7zZPOW8TuZ.jpg
 ---
 
 # CBeebies Panto 2023 Robin Hood (2023)
 
-![](https://m.media-amazon.com/images/M/MV5BOWRlMWEyZmEtM2E1Ni00ZTgyLTg1ZDYtODg2YzBjMDIxZGJkXkEyXkFqcGdeQXVyMzY0MDU4ODM@._V1_SX300.jpg)
+![](https://media.themoviedb.org/t/p/w500/7qgw3fDVAjdIlRkvF7zZPOW8TuZ.jpg)
 
 When the sheriff of Nottingham constructs a naughty plan to destroy Sherwood Forest to build her own mega mansion, Robin Hood and his Merry Band spring into action to protect their beloved home. Along the way, they encounter cheek...
