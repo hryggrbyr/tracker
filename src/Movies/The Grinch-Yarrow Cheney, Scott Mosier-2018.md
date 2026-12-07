@@ -21,7 +21,6 @@ owned: false
 rating: 3
 watched:
   - 2024-12-31
-  - 2026-12-07
 poster: https://image.tmdb.org/t/p/w500/1Bc9VNd9CIHIyJtPKFqSQzrXWru.jpg
 ---
 
