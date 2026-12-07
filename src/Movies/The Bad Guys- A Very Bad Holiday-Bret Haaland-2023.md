@@ -19,9 +19,10 @@ genre:
 length: 26m
 shelf: watched
 owned: false
-rating:
+rating: 2
 watched:
   - 2024-12-02
+  - 2026-12-07
 poster: https://image.tmdb.org/t/p/w500/er0Gth3Tr279hFq1xeKdYxhcleO.jpg
 ---
 
