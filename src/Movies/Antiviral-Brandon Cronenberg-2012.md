@@ -15,8 +15,8 @@ genre:
   - Horror
 length: 1h 50m
 shelf: watched
-owned: false
-rating:
+owned: true
+rating: 5
 watched:
   - 2012-10-12
 poster: https://image.tmdb.org/t/p/w500/rIn0ruFDU8psnCGkPgA9fbKJJUy.jpg
