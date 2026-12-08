@@ -1,15 +1,18 @@
 ---
-tags: []
+tags:
+  - fantasy
+  - historical-fiction
+  - romance
 title: The Invisible Life of Addie LaRue
 subtitle: " "
 author:
   - V. E. Schwab
-publisher:
-published:
-page_count:
-isbn:
-description: ""
-coverUrl: https://covers.openlibrary.org/b/olid/-M.jpg
+publisher: Tor Books
+published: 2020-10-06
+page_count: 448
+isbn: "9780765387561"
+description: In 1714, a young woman in France makes a desperate bargain to escape an unwanted life and is cursed to be forgotten by everyone she meets. Three centuries later, in New York, she meets a man who remembers her.
+coverUrl: https://covers.openlibrary.org/b/isbn/9780765387561-L.jpg
 shelf: to-read
 owned: false
 start_date:
@@ -25,13 +28,15 @@ bookshopUrl:
 
 # The Invisible Life of Addie LaRue by V. E. Schwab
 
-![Book Cover Art](https://covers.openlibrary.org/b/olid/-M.jpg)
+![Book Cover Art](https://covers.openlibrary.org/b/isbn/9780765387561-L.jpg)
 
 _ _
 
 | Shelf | to-read |
 | --- | --- |
-| Genre |  |
+| Genre | fantasy,historical-fiction,romance |
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+In 1714, a young woman in France makes a desperate bargain to escape an unwanted life and is cursed to be forgotten by everyone she meets. Three centuries later, in New York, she meets a man who remembers her.
