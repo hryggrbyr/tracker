@@ -4,7 +4,7 @@ tags:
   - historical-fiction
   - romance
 title: The Invisible Life of Addie LaRue
-subtitle: " "
+subtitle:
 author:
   - V. E. Schwab
 publisher: Tor Books
@@ -23,14 +23,14 @@ recommended_by:
   url:
 created: 2023-12-21
 reviewUrl:
-bookshopUrl:
+bookshopUrl: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=The%20Invisible%20Life%20of%20Addie%20LaRue%20V.%20E.%20Schwab
 ---
 
 # The Invisible Life of Addie LaRue by V. E. Schwab
 
 ![Book Cover Art](https://covers.openlibrary.org/b/isbn/9780765387561-L.jpg)
 
-_ _
+__
 
 | Shelf | to-read |
 | --- | --- |
