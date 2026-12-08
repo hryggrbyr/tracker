@@ -4,7 +4,6 @@ tags:
   - mystery
   - crime
   - thriller
-  - 
 title: A Conspiracy of Faith
 subtitle: Department Q (US) 3
 author:
@@ -47,7 +46,7 @@ description: |-
   “Plan on putting everything else in your life on hold if you pick up this book.” — The Oregonian 
   About the Author
   JUSSI ADLER-OLSEN is Denmark's #1 crime writer and a New York Times bestseller. His books routinely top the bestseller lists in Europe, and he's won many prestigious Nordic crime-writing awards, including the Glass Key Award—also won by Henning Mankell, Jo Nesbø, Stieg Larsson, and Peter Høeg. He lives in Denmark.
-coverUrl: https://covers.openlibrary.org/b/olid/-M.jpg
+coverUrl: https://thebookstore.ca/cdn/shop/files/a-conspiracy-of-faith-a-department-q-novel-6548949.webp?v=1766676547&width=1445
 shelf: to-read
 owned: true
 start_date:
@@ -65,13 +64,13 @@ series: Department Q
 
 # A Conspiracy of Faith by Jussi Adler-Olsen
 
-![Book Cover Art](https://covers.openlibrary.org/b/olid/-M.jpg)
+![Book Cover Art](https://thebookstore.ca/cdn/shop/files/a-conspiracy-of-faith-a-department-q-novel-6548949.webp?v=1766676547&width=1445)
 
 _Department Q (US) 3_
 
 | Shelf | to-read |
 | --- | --- |
-| Genre | police,mystery,crime,thriller, |
+| Genre | police,mystery,crime,thriller |
 | Started |  |
 | Finished |  |
 | Rating | 4/5 |
