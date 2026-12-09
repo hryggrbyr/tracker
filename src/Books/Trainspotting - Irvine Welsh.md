@@ -43,3 +43,5 @@ BUY:
 READ REVIEW: 
 
 {{description}}
+
+A raw, darkly comic portrayal of heroin addiction and working-class life in 1980s Edinburgh, told through the voices of Mark Renton and his friends as they navigate drug culture, friendship, and survival in Leith.
