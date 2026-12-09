@@ -1,7 +1,7 @@
 ---
 tags: []
 title: Mind's Eye
-subtitle: 
+subtitle: " "
 author:
   - Nesser Hakan
 publisher:
@@ -35,3 +35,4 @@ _ _
 | Started | 2020-12-17T00:00:00.000+00:00 |
 | Finished | 2021-01-15T00:00:00.000+00:00 |
 | Rating | 4/5 |
+
