@@ -39,3 +39,11 @@ series: Before the Coffee Gets Cold
 # Before We Say Goodbye by Toshikazu Kawaguchi
 
 ![](https://image.ebooks.com/cover/210828258.jpg?width=900&quality=85)
+
+**The fourth novel in the internationally bestselling *Before the Coffee Gets Cold* Series, following a new group of customers in a magical time-traveling Tokyo café.**
+The regulars at Café Funiculi Funicula are well acquainted with the whimsical ability it grants them to take a trip into the past—as well as the strict rules involved, including that each traveler must return to the present in the time it takes for their coffee to get cold. In Toshikazu Kawaguchi’s previous novels, patrons have been reunited with old flames, made amends with estranged family and visited loved ones. Now readers will once again be introduced to a new set of visitors. 
+*The Husband with Something Important Left to Say 
+The Woman Who Couldn’t Bid Her Dog Farewell 
+The Woman Who Couldn’t Answer a Proposal 
+The Daughter Who Drove Her Father Away* 
+In *Last Chance to Say Goodbye* , which is translated from Japanese by Geoffrey Trousselot and features signature heartwarming characters and wistful storytelling, Kawaguchi once again invites the reader to ask themselves: What would you change if you could travel back in time?
