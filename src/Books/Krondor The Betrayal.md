@@ -25,3 +25,4 @@ calibre_uuid: 2ddf49b9-4e22-4204-9234-04f675d9e790
 ---
 
 # Krondor: The Betrayal by Raymond E. Feist
+
