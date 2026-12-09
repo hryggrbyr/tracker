@@ -25,3 +25,4 @@ calibre_uuid: 904b5bee-0d80-45ee-b9ef-e2e2956c23d1
 ---
 
 # The Mongolian Wizard by Swanwick, Michael
+
