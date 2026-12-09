@@ -38,3 +38,5 @@ _The Riftwar Saga 2_
 | Finished | 2021-02-28T00:00:00.000+00:00 |
 | Rating | /5 |
 
+
+The whole of the magnificent Riftwar Cycle by bestselling author Raymond E. Feist, master of magic and adventure, now available in ebook For nearly a year peace reigned in the enchanted kingdom of Rillanon. But new challenges awaited Arutha, the Prince of Krondor, when Jimmy the Hand – the youngest thief in the Guild of Mockers – came upon a sinister Nighthawk poised to assassinate him. What evil power raises the dead and makes corpses do battle with the living at the behest of the Guild of Death? And what high magic can defeat it? Meanwhile, a life-or-death quest must be undertaken to find an antidote to a poison that fells a beautiful princess on her wedding day… Silverthorn is the second book in the Riftwar Saga. The trilogy concludes with book three, A Darkness at Sethanon.
