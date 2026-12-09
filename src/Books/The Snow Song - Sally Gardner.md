@@ -41,3 +41,5 @@ _ _
 | Started | 2025-01-21T00:00:00.000+00:00 |
 | Finished | 2025-01-26T00:00:00.000+00:00 |
 | Rating | 4/5 |
+
+‘A gorgeous love story ... with more than a touch of magical realism’ Independent ‘It’s fabulous, we should all have copies’ Simon Mayo, Scala Radio ‘A glorious love story, a spellbinding fable’ Adele Parks **********************************************************
