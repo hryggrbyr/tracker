@@ -37,3 +37,4 @@ _A Jack Reacher Novel_
 | Started | 2016-08-01T00:00:00.000+01:00 |
 | Finished | 2016-08-20T00:00:00.000+01:00 |
 | Rating | 3/5 |
+
