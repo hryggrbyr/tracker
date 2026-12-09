@@ -1,7 +1,12 @@
 ---
 tags:
-  - children's books
-title: The magician's nephew
+  - fantasy
+  - parallel-worlds
+  - talking-animals
+  - war
+  - quest
+  - bildungsroman
+title: The Magician's Nephew
 subtitle: "Chronicles of Narnia: Chronological order 1"
 author:
   - C. S. Lewis
@@ -36,7 +41,10 @@ _Chronicles of Narnia: Chronological order 1_
 
 | Shelf | read |
 | --- | --- |
-| Genre | children's books |
+| Genre | fantasy,parallel-worlds,talking-animals,war,quest,bildungsroman |
 | Started | 1994-07-01T00:00:00.000+01:00 |
 | Finished | 1994-07-01T00:00:00.000+01:00 |
 | Rating | 2/5 |
+
+SUMMARY:
+Narnia. . .where the woods are thick and cool, where Talking Beasts are called to life. . .a new world where the adventure begins. Digory and Polly meet and become friends one cold, wet summer in London. Their lives burst into adventure when Digory's Uncle Andrew, who thinks he is a magician, sends them hurtling to. . .somewhere else. They find their way to Narnia, newborn from the Lion's song, and encounter the evil sorceress Jadis, before they finally return home.

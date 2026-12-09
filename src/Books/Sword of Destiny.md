@@ -64,3 +64,35 @@ series: Witcher Prequels
 ---
 
 # Sword of Destiny by Andrzej Sapkowski
+
+The New York Times bestselling series that inspired the international hit video game: *The Witcher.*
+
+Geralt is a witcher, a man whose magic powers, enhanced by long training and a mysterious elixir, have made him a brilliant fighter and a merciless assassin. Yet he is no ordinary murderer: his targets are the multifarious monsters and vile fiends that ravage the land and attack the innocent. 
+
+This is a collection of short stories, following the adventures of the hit collection THE LAST WISH. Join Geralt as he battles monsters, demons and prejudices alike...
+
+Witcher collections
+
+The Last Wish
+
+Sword of Destiny
+
+*
+
+Witcher novels
+
+*Blood of Elves 
+
+The Time of Contempt
+
+Baptism of Fire *
+
+The Tower of Swallows
+
+Lady of the Lake
+
+The Malady and Other Stories: An Andrzej Sapkowski Sampler (e-only)
+
+Translated from original Polish by David French
+
+**

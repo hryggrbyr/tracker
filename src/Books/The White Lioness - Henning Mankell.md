@@ -36,3 +36,5 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+Like his countrymen Maj Sjowall and Per Wahloo, Mankell writes mysteries that connect crimes in Sweden to the rest of the world. Faceless Killers (1997), the first of his books about provincial police inspector Kurt Wallender to appear here, involved Turkish immigrants and Eastern European villains. This novel, written in 1993, links the murder of a real estate agent in Wallender's town of Ystad to South Africa, where Nelson Mandela has just been released from prison, and to Russia, where the KGB is busy planning Mandela's fate. Wallender is a classically dour but dedicated policeman whose progress through his cases is a combination of hard slogging and lucky breaks. But several factors render this effort less compelling than its predecessor. The first is the Day of the Jackal syndrome: we know that Mandela wasn't killed by KGB agents or white Afrikaner terrorists, and that knowledge makes the suspense writer's job even harder. Second is the book's length?560 pages is a long haul,...

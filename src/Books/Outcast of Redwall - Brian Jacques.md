@@ -44,3 +44,7 @@ _Redwall 8_
 | Started |  |
 | Finished | 1995-12-31T00:00:00.000+00:00 |
 | Rating | /5 |
+
+In this stirring, sword-rattling chapter in New York Times best-selling author Brian Jacques' beloved series, questions of right and wrong do not have simple answers. Abandoned by his evil warlord father Swartt Sixclaw, the ferret Veil is raised at Redwall. But when he commits an unforgivable crime, he is banished forever. So when Swartt goes on a rampage, Veil must make a choice. He can either fight for the father who orphaned him, or for those who turned him away.
+
+**

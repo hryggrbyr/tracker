@@ -42,3 +42,5 @@ __
 | Finished | 2014-09-09T00:00:00.000+01:00 |
 | Rating | 5/5 |
 
+
+The name on the covers was Bachman. But the imagination could only belong to one man. A compelling collection of three spellbinding stories of future shock and suspense - THE LONG WALK, ROADWORK and THE RUNNING MAN - in which Stephen King also explains 'Why I was Richard Bachman'.

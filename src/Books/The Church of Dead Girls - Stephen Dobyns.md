@@ -41,3 +41,5 @@ __
 
 BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780805051049
 READ REVIEW: 
+
+When three teenage girls vanish without a trace from the quiet town of Aurelius, New York, fear and paranoia grip the close-knit community. Narrated by high school biology teacher Frankling, the novel traces how suspicion corrodes friendships, turns neighbors against one another, and exposes dark secrets beneath the town's idyllic surface.

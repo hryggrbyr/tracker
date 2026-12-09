@@ -41,3 +41,5 @@ _A Kurt Wallender Mystery_
 | Started | 2021-07-19T00:00:00.000+01:00 |
 | Finished | 2021-09-11T00:00:00.000+01:00 |
 | Rating | /5 |
+
+It is Midsummer's Eve. Three young friends meet in a wood to act out an elaborate masque. But, unknown to them, they are being watched. Each is killed by a single bullet.It is Midsummer's Eve. Three young friends meet in a wood to act out an elaborate masque. But, unknown to them, they are being watched. Each is killed by a single bullet. Soon afterwards, one of Inspector Wallander's colleagues is found murdered. Is it the same killer, and what could the connection be? In this investigation Wallander is always, tantalisingly, one step behind.

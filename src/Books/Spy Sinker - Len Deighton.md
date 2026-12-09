@@ -44,3 +44,6 @@ _Bernard Samson 6_
 | Finished | 1992-08-01T00:00:00.000+01:00 |
 | Rating | 3/5 |
 
+
+SUMMARY:
+The third novel in Deighton's "Hook, Line and Sinker" trilogy. Spanning a ten year period (1977-87), Deighton solves the mystery of Fiona's defection - was she a Soviet spy or wasn't she? He also retells some of the events from the "Game, Set and Match" trilogy from Fiona's point of view.

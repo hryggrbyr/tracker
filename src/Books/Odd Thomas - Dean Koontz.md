@@ -41,3 +41,5 @@ __
 | Rating | 3/5 |
 
 The 400 million copy worldwide bestseller Dean Koontz is at his very best in this critically-acclaimed page-turner – soon to be a major motion picture. Find out why Odd Thomas is the master storyteller’s most-loved creation.
+
+The 400 million copy worldwide bestseller Dean Koontz is at his very best in this critically-acclaimed page-turner – soon to be a major motion picture. Find out why Odd Thomas is the master storyteller’s most-loved creation.

@@ -25,3 +25,4 @@ calibre_uuid: 93b09476-b8b7-4aff-8fcc-1be74b284e2c
 ---
 
 # The Assistant by Kjell Ola Dahl
+

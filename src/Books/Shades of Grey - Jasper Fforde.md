@@ -37,3 +37,5 @@ _ _
 | Finished |  |
 | Rating | /5 |
 
+
+Imagine a black and white world where colour is a commodity . . . It is the new world of comic and creative genius Jasper Fforde

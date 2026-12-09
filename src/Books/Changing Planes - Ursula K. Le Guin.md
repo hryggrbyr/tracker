@@ -37,3 +37,5 @@ __
 | Started |  |
 | Finished | 2020-04-22T00:00:00.000+01:00 |
 | Rating | 5/5 |
+
+The misery of waiting for a connecting flight at an airport leads to the accidental discovery of alighting on other planes--not airplanes but planes of existence. Ursula Le Guin's premise frames a series of travel accounts by the tourist-narrator who describes bizarre societies and cultures that sometimes mirror our own, and sometimes open puzzling doors into the alien.

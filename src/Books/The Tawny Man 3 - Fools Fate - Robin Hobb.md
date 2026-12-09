@@ -25,3 +25,5 @@ calibre_uuid: cef48f52-0f15-446e-8f13-5b4183cafdb0
 ---
 
 # The Tawny Man 3 - Fools Fate by Robin Hobb
+
+On a mission to the Out Islands to destroy the dragon Icefyre, who has been frozen in a glacier for millennia, Prince Dutiful and his Skillmaster FitzChivalry match wits with the Fool, an enemy determined to free the dragon.

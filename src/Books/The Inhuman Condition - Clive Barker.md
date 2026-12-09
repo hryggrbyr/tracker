@@ -25,3 +25,5 @@ calibre_uuid: a83cf088-2cb8-4701-bcaa-6baae5443a26
 ---
 
 # The Inhuman Condition by Clive Barker
+
+A master storyteller and unrivaled visionary, Clive Barker has mixed the real and unreal with the horrible and wonderful in more than twenty years of fantastic fiction. The Inhuman Condition is a masterwork of surrealistic terror, recounting tragedy with pragmatism, inspiring panic more than dread and evoking equal parts revulsion and delight. Show Less.

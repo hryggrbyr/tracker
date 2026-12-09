@@ -25,3 +25,5 @@ calibre_uuid: 40c91823-04f4-45df-a16e-c9dd946fb2dc
 ---
 
 # Dracula by Bram Stoker
+
+Na história, um casal e seus amigos são atormentados por Conde Drácula, uma entidade sobrenatural e hematófoga que, presa em uma maldição contagiosa, pretende se mudar de seu recluso castelo na Transilvânia para a efervescente Londres do século XIX. Com a ajuda do professor Van Helsing, o grupo de amigos pretende enfrentar o morto-vivo, mesmo com todos os perigos que a ofensiva trará.

@@ -41,3 +41,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780007353200
 READ REVIEW: 
 
 ‘Fantasy as it ought to be written’ George R.R. Martin Return to the world of the Liveships Traders and journey along the Rain Wild River in this fantastic adventure from the author of the internationally acclaimed Farseer trilogy.
+
+‘Fantasy as it ought to be written’ George R.R. Martin Return to the world of the Liveships Traders and journey along the Rain Wild River in this fantastic adventure from the author of the internationally acclaimed Farseer trilogy.

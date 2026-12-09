@@ -40,3 +40,5 @@ __
 | Rating | /5 |
 
 The high-concept thriller with a supernatural edge from the world-famous director, whose films include Pan’s Labyrinth and Hellboy.
+
+The high-concept thriller with a supernatural edge from the world-famous director, whose films include Pan’s Labyrinth and Hellboy.

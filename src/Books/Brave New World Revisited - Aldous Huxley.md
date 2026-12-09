@@ -39,3 +39,6 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+SUMMARY:
+Huxley looks backward and forward in this brilliant extended essay published a quarter of a century after his controversial, dark visionary novel. Analyzing America at mid-century against the tomorrow of the BRAVE NEW WORLD, Huxley finds some answers and

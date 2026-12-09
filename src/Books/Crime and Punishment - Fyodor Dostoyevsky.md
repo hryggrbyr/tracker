@@ -39,3 +39,6 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+SUMMARY:
+Crime and Punishment is one of the most important novels of the nineteenth century. It is the story of a murder committed on principle, of a killer who wishes to set himself outside and above society. The novel is marked by Dostoevsky's own harrowing experience in penal servitude, and yet contains moments of wild humor. This new edition of the authoritative and readable Coulson translation comes with a challenging new introduction and notes that elucidate many of the novel's most important--and difficult--aspects.

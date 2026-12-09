@@ -40,3 +40,6 @@ _Alcatraz 1_
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+SUMMARY:
+A hero with an incredible talent...for breaking things. A life-or-death mission...to rescue a bag of sand. A fearsome threat from a powerful secret network...the evil Librarians. Alcatraz Smedry doesn't seem destined for anything but disaster. On his 13th birthday he receives a bag of sand, which is quickly stolen by the cult of evil Librarians plotting to take over the world. The sand will give the Librarians the edge they need to achieve world domination. Alcatraz must stop them!...by infiltrating the local library, armed with nothing but eyeglasses and a talent for klutziness.

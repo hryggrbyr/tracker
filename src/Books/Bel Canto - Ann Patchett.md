@@ -37,3 +37,5 @@ __
 | Rating | /5 |
 
 Winner of The Women’s Prize for Fiction and the PEN/Faulkner Award for Fiction. The poignant – and at times very funny – novel from the author of The Dutch House and Commonwealth.
+
+Winner of The Women’s Prize for Fiction and the PEN/Faulkner Award for Fiction. The poignant – and at times very funny – novel from the author of The Dutch House and Commonwealth.

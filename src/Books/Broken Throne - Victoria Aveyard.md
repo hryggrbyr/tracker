@@ -37,3 +37,5 @@ _Red Queen 0_
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+Wie geht es weiter mit Mare und Cal? Um das zu erfahren – und vieles mehr –, kehren wir zurück in die schillernde, tödliche Welt der Silbernen und Roten. Dieser durchgestaltete Begleitband ist die perfekte Ergänzung zur Bestseller-Serie. Er enthält drei spannende neue Geschichten, die zwei bereits veröffentlichten E-Shorts »Rotes Netz« und »Der Gesang der Königin«, sowie zusätzliches Kartenmaterial, diverse Bonusszenen, Tagebucheinträge und weitere exklusive Inhalte. Ein unverzichtbarer Abschluss für alle, die Mares Geschichte lieben.

@@ -45,3 +45,5 @@ BUY:
 READ REVIEW: 
 
 {{description}}
+
+Ted Wallace, a disgraced poet, investigates miraculous healings at a country mansion, uncovering secrets and absurdities.

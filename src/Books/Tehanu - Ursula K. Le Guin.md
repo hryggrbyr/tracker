@@ -43,3 +43,5 @@ _Earthsea 4_
 | Finished | 2020-02-27T00:00:00.000+00:00 |
 | Rating | /5 |
 
+
+In this final episode of "The Earthsea Cycle", the widowed Tenar finds and nurses her aging friend, Sparrowhawk, a magician who has lost his powers.

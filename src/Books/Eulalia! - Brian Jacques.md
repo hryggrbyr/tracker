@@ -44,3 +44,7 @@ _Redwall 19_
 | Started |  |
 | Finished | 2007-12-31T00:00:00.000+00:00 |
 | Rating | /5 |
+
+The aged Badger Lord of Salamandastron sends a young haremaid on a quest to find his successor Gorath—held captive by Vizka Longtooth and his scurrilous crew of Sea Raiders, bound for plunder and conquest.
+
+**

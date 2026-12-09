@@ -25,3 +25,4 @@ calibre_uuid: 39ebaf05-21aa-4175-96a8-fabee258f110
 ---
 
 # Traditions, superstitions, and folklore, (chiefly Lancashire and the north of England:) their affinity to others in widely-distributed localities; their eastern origin and mythical significance by Hardwick, Charles, 1817-1889
+

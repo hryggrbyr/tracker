@@ -46,3 +46,9 @@ _Redwall 22_
 | Started |  |
 | Finished | 2011-12-31T00:00:00.000+00:00 |
 | Rating | /5 |
+
+In his acclaimed and beloved Redwall series, New York Times bestselling author Brian Jaques "shows no signs of letting up or slowing down the action." (VOYA) Visit the gentle critters of Mossflower Wood with The Rogue Crew...
+
+In which the brave hares of the Long Patrol team up with the fearless sea otters of the Rogue Crew to defend Redwall Abbey from the terror of both land and sea—the pirate Razzid Wearat…
+
+**

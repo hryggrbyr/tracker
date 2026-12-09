@@ -41,3 +41,5 @@ _His Dark Materials 0.5_
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+In this prequel to the "His Dark Materials" trilogy (Knopf), Texas aeronaut Lee Scoresby meets armored bear Iorek Byrnison for the first time. In this short, fantastic adventure, young Scoresby finds himself on the Arctic island of Novy Odense, a community set in an alternate past world. The rich mining company Lars Manganese is trying to control the town, Ivan Dimitrovich Poliakov is a corrupt mayoral candidate, and Captain van Breda is prevented from unloading his cargo unjustly. Scoresby takes on the captain's cause, resulting in an Old West-style shootout. Many readers will likely enjoy this book because of its quick pace and action-filled plot, but some Pullman fans may be disappointed when comparing this short text to the trilogy. Characters are less developed, and events sometimes happen a bit too quickly. The ending is neat and tidy, though it does leave the door open for future adventures.

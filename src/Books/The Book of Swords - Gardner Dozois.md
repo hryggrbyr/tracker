@@ -29,3 +29,8 @@ calibre_uuid: 5d158785-f26b-4c3c-9223-85dfcf05bca8
 ---
 
 # The Book of Swords by Gardner Dozois
+
+New epic fantasy in the grand tradition—including a never-before-published Song of Ice and Fire story by George R. R. Martin!
+ Fantasy fiction has produced some of the most unforgettable heroes ever conjured onto the page: Robert E. Howard's Conan the Barbarian, Michael Moorcock's Elric of Melniboné, Fritz Leiber's Fafhrd and the Gray Mouser. Classic characters like these made sword and sorcery a storytelling sensation, a cornerstone of fantasy fiction—and an inspiration for a new generation of writers, spinning their own outsize tales of magic and swashbuckling adventure.
+
+ Now, in Book of Swords, acclaimed editor and bestselling author Gardner Dozois presents an all-new anthology of original epic tales by a stellar cast of award-winning modern masters—many of them set in their authors' best-loved worlds. Join today's finest tellers of fantastic tales, including George R. R. Martin, K. J. Parker, Robin Hobb, Ken Liu, C. J. Cherryh,...

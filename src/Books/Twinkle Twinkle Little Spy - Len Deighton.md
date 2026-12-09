@@ -41,3 +41,5 @@ __
 | Started |  |
 | Finished | 1992-09-12T00:00:00.000+01:00 |
 | Rating | /5 |
+
+A Russian scientist defects, believing that in the West, he will more easily realize his dream of contacting planets in outer space. But British Intelligence and the CIA have more worldly plans for him. Spies and counter-spies play the game, leaving a trail of blood, that starts off in the awesome emptiness and remorseless heat of the Sahara to Manhattan, Paris, Dublin and back across Africa.

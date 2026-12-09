@@ -40,3 +40,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=UOM:390150413
 READ REVIEW: 
 
 In this collection of lectures and essays, Allan Garner shows how, over the years, his thinking and writing have developed. They also demonstrate the wide range of his concerns and his scholarship: language, literature, education, mental health, anthropology, archaeology, myth, the spiritual quest, philosophy, music and film.
+
+In this collection of lectures and essays, Allan Garner shows how, over the years, his thinking and writing have developed. They also demonstrate the wide range of his concerns and his scholarship: language, literature, education, mental health, anthropology, archaeology, myth, the spiritual quest, philosophy, music and film.

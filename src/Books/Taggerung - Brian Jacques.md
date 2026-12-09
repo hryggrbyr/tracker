@@ -41,3 +41,5 @@ _Redwall 14_
 | Finished | 2001-12-31T00:00:00.000+00:00 |
 | Rating | /5 |
 
+
+Years ago, the vermin clan of Sawney Rath kidnapped one of Redwall's own--a baby otter, destined to become their "Taggerung," a warrior hero of ancient legend. But as young Tagg grows, he rebels against his destiny. The young otter journeys in search of his birthplace, a member of Sawney's clan always near, out to destroy the deserter. With the feisty mouse Nimbalo, Tagg fends off the avenging vermin, but can he find his way back to the Redwall family from whom he was separated so long ago?

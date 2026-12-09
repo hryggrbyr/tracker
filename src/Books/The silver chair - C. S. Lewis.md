@@ -1,7 +1,12 @@
 ---
 tags:
-  - children's books
-title: The silver chair
+  - fantasy
+  - parallel-worlds
+  - talking-animals
+  - war
+  - quest
+  - bildungsroman
+title: The Silver Chair
 subtitle: "Chronicles of Narnia: Chronological order 6"
 author:
   - C. S. Lewis
@@ -36,7 +41,10 @@ _Chronicles of Narnia: Chronological order 6_
 
 | Shelf | read |
 | --- | --- |
-| Genre | children's books |
+| Genre | fantasy,parallel-worlds,talking-animals,war,quest,bildungsroman |
 | Started | 1994-07-01T00:00:00.000+01:00 |
 | Finished | 1994-07-01T00:00:00.000+01:00 |
 | Rating | 4/5 |
+
+SUMMARY:
+Two English children undergo hair-raising adventures as they go on a search and rescue mission for the missing Prince Rilian, who is held captive in the underground kingdom of the Emerald Witch.

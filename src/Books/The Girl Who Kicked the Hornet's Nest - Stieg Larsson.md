@@ -40,3 +40,6 @@ _Millennium 3_
 | Finished | 2011-01-30T00:00:00.000+00:00 |
 | Rating | 4/5 |
 
+
+SUMMARY:
+Salander is plotting her revenge - against the man who tried to kill her, and against the government institutions that very nearly destroyed her life. But it is not going to be a straightforward campaign. After taking a bullet to the head, Salander is und

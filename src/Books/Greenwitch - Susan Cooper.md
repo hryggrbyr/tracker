@@ -47,3 +47,5 @@ _The Dark is Rising Sequence 3_
 In their desperate quest to find the grail, stolen by the forces of the Dark, the Drew children have returned to Trewissick. One night, in a strange ceremony, Jane watches the village women construct the Greenwitch: an ancient offering to the sea. Overcome by the Greenwitch's power, Jane makes a perilous wish - one that will tip the balance in the ongoing struggle between good and evil.  
   
 The third haunting, magical book in the highly acclaimed _Dark is Rising_ sequence.
+
+Simon, Jane, and Barney, enlisted by their mysterious great-uncle, arrive in a small coastal town to recover a priceless golden grail stolen by the forces of evil -- Dark. They are not at first aware of the strange powers of another boy brought to help, Will Stanton -- nor of the sinister significance of the Greenwitch, an image of leaves and branches that for centuries has been cast into the sea for good luck in fishing and harvest. Their search for the grail sets into motion a series of distubing, sometimes dangerous events that, at their climax, bring forth a gift that, for a time at least, will keep the Dark from rising.

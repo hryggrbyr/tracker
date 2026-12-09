@@ -40,3 +40,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780330524735
 READ REVIEW: 
 
 Honour Among Thieves has a wickedly paced political plot, full of all the twists and turns you can expect from bestselling author, Jeffrey Archer. Who would pay a billion dollars to humiliate America? 1993, Washington DC. Of the adversaries in the Gulf War, the sole survivor is Saddam Hussein. And Saddam is planning a revenge so diabolical that the United States will be left with no choice but to retaliate . . .
+
+Honour Among Thieves has a wickedly paced political plot, full of all the twists and turns you can expect from bestselling author, Jeffrey Archer. Who would pay a billion dollars to humiliate America? 1993, Washington DC. Of the adversaries in the Gulf War, the sole survivor is Saddam Hussein. And Saddam is planning a revenge so diabolical that the United States will be left with no choice but to retaliate . . .

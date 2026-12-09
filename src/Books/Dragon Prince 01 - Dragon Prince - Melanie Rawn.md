@@ -25,3 +25,5 @@ calibre_uuid: e3608834-420d-40cc-8c97-dbb34d27897e
 ---
 
 # Dragon Prince 01 - Dragon Prince by Melanie Rawn
+
+Melanie Rawn's best-selling debut is a novel of love and war, magic and madness, and deadly dangerous dragons that hold the secret to unimaginable wealth that could prove key to mutual peace-or a bloody tyrant's reign. And among it all, an idealistic young ruler struggles to civilize a culture that understands the strength of the sword-but has yet to discover the true power of knowledge.

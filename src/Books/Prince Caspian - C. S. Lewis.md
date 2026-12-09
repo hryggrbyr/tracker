@@ -1,6 +1,11 @@
 ---
 tags:
-  - children's books
+  - fantasy
+  - parallel-worlds
+  - talking-animals
+  - war
+  - quest
+  - bildungsroman
 title: Prince Caspian
 subtitle: "Chronicles of Narnia: Chronological order 4"
 author:
@@ -37,8 +42,12 @@ _Chronicles of Narnia: Chronological order 4_
 
 | Shelf | read |
 | --- | --- |
-| Genre | children's books |
+| Genre | fantasy,parallel-worlds,talking-animals,war,quest,bildungsroman |
 | Started | 1994-07-01T00:00:00.000+01:00 |
 | Finished | 1994-07-01T00:00:00.000+01:00 |
 | Rating | 4/5 |
 
+
+EDITORIAL REVIEW:
+
+Caspian's father is dead, and Narnia is ruled by his wicked uncle Miraz. Hearing tales of the old Narnia and of Talking Beasts from his tutor, a dwarf, Caspian escapes from the palace to find it.

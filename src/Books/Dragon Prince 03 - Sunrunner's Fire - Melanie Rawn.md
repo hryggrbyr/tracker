@@ -25,3 +25,5 @@ calibre_uuid: fe97b16b-1a43-4090-9033-414d46e0a44b
 ---
 
 # Dragon Prince 03 - Sunrunner's Fire by Melanie Rawn
+
+Andry, the new Sunrunner Lord of Goddess Keep, must master potentially deadlymagical knowledge before he can confront the ancient foe who nearly destroyedthe Sunrunners ages ago.

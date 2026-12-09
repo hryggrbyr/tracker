@@ -36,3 +36,5 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+A hard-boiled Los Angeles criminal lawyer, Mickey Murphy copes with a son in trouble, a passion for his most important client's wife, and cops who want to pin a murder on him.

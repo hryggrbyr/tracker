@@ -43,3 +43,5 @@ __
 | Rating | 4/5 |
 
 She is Clarice Starling, young, vulnerable FBI trainee. He is Hannibal Lecter, brilliant, evil genius. Theirs is a mesmerizing struggle between good and evil- designed to stop a killer, and guaranteed to chill your blood.
+
+She is Clarice Starling, young, vulnerable FBI trainee. He is Hannibal Lecter, brilliant, evil genius. Theirs is a mesmerizing struggle between good and evil- designed to stop a killer, and guaranteed to chill your blood.

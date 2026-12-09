@@ -40,3 +40,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=PSU:000064832
 READ REVIEW: 
 
 Alan Garner's second novel for adults is a visionary fable, firmly rooted in a verifiable place. It is an evocation of the lives and the language of all people who are called to the valley of Thursbitch.
+
+Alan Garner's second novel for adults is a visionary fable, firmly rooted in a verifiable place. It is an evocation of the lives and the language of all people who are called to the valley of Thursbitch.

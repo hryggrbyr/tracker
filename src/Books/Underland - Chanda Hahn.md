@@ -40,3 +40,5 @@ _ _
 | Started | 2022-09-29T00:00:00.000+01:00 |
 | Finished | 2022-10-10T00:00:00.000+01:00 |
 | Rating | /5 |
+
+Long ago, before humans forgot them for all eternity, monsters and immortals retreated below ground to seek shelter. But what do the Greek Gods do when they're bored? They bring back the Olympic games--only a lethal version. The newest contender in these bigger, deadlier games is a young human girl they kidnapped from the streets above.

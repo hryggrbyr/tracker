@@ -43,3 +43,5 @@ _Earthsea 5_
 | Finished | 2020-04-23T00:00:00.000+01:00 |
 | Rating | /5 |
 
+
+If you have never read an Earthsea book, this collection isn't the place to start, as the author points out in her thoughtful foreword; begin with A Wizard of Earthsea . If you insist on starting with Tales of Earthsea , read the foreword and the appended "Description of Earthsea" before proceeding to the five stories (three of which are original to this book).

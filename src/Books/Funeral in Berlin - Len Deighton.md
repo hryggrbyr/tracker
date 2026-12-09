@@ -46,3 +46,6 @@ _Harry Palmer 3_
 | Started |  |
 | Finished | 2010-02-04T00:00:00.000+00:00 |
 | Rating | 3/5 |
+
+SUMMARY:
+Len Deighton's third novel has become a classic, as compelling and suspenseful now as when it first exploded on to the bestseller lists. In Berlin, where neither side of the wall is safe, Colonel Stok of Red Army Security is prepared to sell an important Russian scientist to the West - for a price. British intelligence are willing to pay, providing their own top secret agent is in Berlin to act as go-between. But it soon becomes apparent that behind the facade of an elaborate mock funeral lies a game of deadly manoeuvres and ruthless tactics. A game in which the blood-stained legacy of Nazi Germany is enmeshed in the intricate moves of cold war espionage ...

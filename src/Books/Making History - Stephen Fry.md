@@ -46,3 +46,5 @@ BUY:
 READ REVIEW: 
 
 {{description}}
+
+A time-travel novel exploring an alternate history where Hitler never existed, raising questions about morality and unintended consequences.

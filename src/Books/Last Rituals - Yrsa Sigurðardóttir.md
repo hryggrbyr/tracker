@@ -41,3 +41,5 @@ __
 | Rating | 4/5 |
 
 An Icelandic novel of secret symbols, medieval witchcraft, and modern murder.
+
+An Icelandic novel of secret symbols, medieval witchcraft, and modern murder.

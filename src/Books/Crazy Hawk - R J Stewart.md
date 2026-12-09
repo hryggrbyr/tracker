@@ -37,3 +37,5 @@ _A Post-Apocalyptic Thriller_
 | Rating | /5 |
 
 Deirdre lives for one purpose: to get her sister back. If she needs to kill the kidnappers, that's okay. She's good at that.
+
+Deirdre lives for one purpose: to get her sister back. If she needs to kill the kidnappers, that's okay. She's good at that.

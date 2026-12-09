@@ -40,3 +40,5 @@ _The Riftwar Saga 3_
 | Started |  |
 | Finished | 2021-03-01T00:00:00.000+00:00 |
 | Rating | /5 |
+
+The whole of the magnificent Riftwar Cycle by bestselling author Raymond E. Feist, master of magic and adventure, now available in ebook As Prince Arutha and his companions rally their forces for the final battle with an ancient and mysterious evil, the dread necromancer Marcos the Black has once again unleashed his dark sorcerery. Now the fate of two worlds will be decided in a titanic struggle beneath the walls of Sethanon, as the link between Kelewan and Midkemia is revived. A Darkness at Sethanon concludes Raymond E. Feist’s bestselling Riftwar Saga.

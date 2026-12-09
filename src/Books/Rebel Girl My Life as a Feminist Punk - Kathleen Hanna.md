@@ -42,3 +42,5 @@ __
 | Rating | /5 |
 
 'A roadmap for a new generation' VOGUE 'Radical, funny and fearless’ VANITY FAIR THE SUNDAY TIMES BESTSELLER An electric, searing memoir by the original Riot Grrrl and legendary frontwoman of Bikini Kill and Le Tigre
+
+'A roadmap for a new generation' VOGUE 'Radical, funny and fearless’ VANITY FAIR THE SUNDAY TIMES BESTSELLER An electric, searing memoir by the original Riot Grrrl and legendary frontwoman of Bikini Kill and Le Tigre

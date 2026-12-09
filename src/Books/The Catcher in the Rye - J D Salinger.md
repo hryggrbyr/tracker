@@ -40,3 +40,5 @@ __
 | Rating | 2/5 |
 
 "Originally published in hardcover by Little,Brown and Company, July 1951"--T.p. vers
+
+Originally published in hardcover by Little,Brown and Company, July 1951--T.p. vers

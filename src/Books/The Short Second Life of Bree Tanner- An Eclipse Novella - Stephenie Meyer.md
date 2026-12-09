@@ -44,3 +44,5 @@ _The Twilight Saga 3.5_
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+SUMMARY: There are two sides to every story... Fans of The Twilight Saga will be enthralled by the riveting story of Bree Tanner, a character introduced in Eclipse, and the darker side of the newborn vampire world she inhabits. In another irresistible combination of danger, mystery, and romance, Stephenie Meyer tells the devastating story of Bree and the newborn army as they prepare to close in on Bella swan and the Cullens, following their encounter to its unforgettable conclusion.

@@ -42,3 +42,5 @@ if (dv.current().coverUrl) {
 } else {
     dv.el("p", "No cover image");
 }
+
+The first time, Yrsa doesn't intend to kill. But the Cambridge professor sitting opposite has manipulated her friend and stolen her research. When she flicks a bee into his drink, she thinks he'll get a nasty sting. Then he's dead. And Yrsa, who's been bored for a while, feels alive. Comic, sexy, addictive and unpredictable, Honey follows the not-always-righteous path of taking justice into your own hands.

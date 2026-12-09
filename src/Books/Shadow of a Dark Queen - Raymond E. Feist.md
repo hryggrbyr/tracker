@@ -37,3 +37,5 @@ _Serpentwar Saga_
 | Finished |  |
 | Rating | /5 |
 
+
+Feist, author of the Riftwar Saga, embarks on a new series, returning to the magical twin worlds of Kelewan and Midkemia to begin the story of the Serpent War Saga. Two unlikely heroes are destined to oppose the malign forces that threaten their lives and the survival of their world.

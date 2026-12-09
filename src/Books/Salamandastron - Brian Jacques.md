@@ -46,3 +46,9 @@ _Redwall 5_
 | Finished | 1992-12-31T00:00:00.000+00:00 |
 | Rating | 3/5 |
 
+
+The inhabitants of Redwall relax in the haze of summer-but as they do, the neighboring stronghold of Salamandastron lies besieged by the evil weasel army of Ferhago the Assassin. Worse still, Mara, beloved daughter of Urthstripe, Badger Lord of the Fire Mountain, is in terrible danger. Then a lightning bolt uncovers the sword of Martin the Warrior, and young Samkin embarks on an adventure that leads him to Mara. Can the good creatures triumph over the villainous Assassin? 
+
+Illustrated by Gary Chalk
+
+**

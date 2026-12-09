@@ -44,3 +44,7 @@ _Redwall 21_
 | Started |  |
 | Finished | 2010-12-13T00:00:00.000+00:00 |
 | Rating | /5 |
+
+Buckler the hare, Blademaster of the Long Patrol, must save the youngsters of Redwall Abbey-kidnapped by the vile Vilaya the Sable Quean-and stop the villain's conquest of Mossflower Wood.
+
+**

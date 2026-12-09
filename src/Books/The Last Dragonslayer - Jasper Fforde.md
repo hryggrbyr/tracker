@@ -38,3 +38,5 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+In the good old days, magic was powerful, unregulated by government, and even the largest spell could be woven without filling in the magic release form B1-7g. But somewhere, somehow, the magic started draining away. Jennifer Strange runs Kazam!, an employment agency for state-registered magicians, soothsayers and sorceresses. But work is drying up. Drain cleaner is cheaper and quicker than a spell. Why trust a cold and drafty magic carpet when jetlines offer a comfy seat and an in-flight movie? And now potions are eligible for VAT . . . But then the visions start. The Last Dragon is going to be killed by a Dragonslayer at 12.00 on Sunday. The death will unleash untold devastation on the UnUnited Kingdom, setting principality against dukedom and property developer against homesteader. And all the signs are pointing to Jennifer Strange, and saying ‘Big Magic is coming . . .’

@@ -46,3 +46,9 @@ _Redwall 3_
 | Started |  |
 | Finished | 1989-12-31T00:00:00.000+00:00 |
 | Rating | 5/5 |
+
+The heroic adventures of Redwall continue with another epic tale overflowing with valorous personality.  
+
+Slagar the Fox is determined to vanquish peaceable Redwall. Gathering his mercenary band of rats, stoats, and weasels, he advances upon the abbey with a cunning scheme: rather than making courageous battle plans, he will steal the children of Redwall from under their parents' very noses. And his prize captive will be Mattimeo, the headstrong young son of Matthias, the fearless mouse warrior!
+
+**

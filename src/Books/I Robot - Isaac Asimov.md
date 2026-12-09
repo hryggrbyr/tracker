@@ -38,3 +38,5 @@ __
 | Rating | /5 |
 
 For use in schools and libraries only. The development of robot technology to a state of perfection by future civilizations is explored in nine science fiction stories.
+
+For use in schools and libraries only. The development of robot technology to a state of perfection by future civilizations is explored in nine science fiction stories.

@@ -41,3 +41,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780060232467
 READ REVIEW: 
 
 Ten-year-old Harmony, who loves animals but isn't allowed to keep a pet, is given a magic coin with seven wishes.
+
+Ten-year-old Harmony, who loves animals but isn't allowed to keep a pet, is given a magic coin with seven wishes.
