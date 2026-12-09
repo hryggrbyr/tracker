@@ -50,3 +50,9 @@ _Magician 3_
 | Started | 2025-05-10T00:00:00.000+01:00 |
 | Finished | 2025-05-22T00:00:00.000+01:00 |
 | Rating | 4/5 |
+
+The stunning conclusion to the New York Times bestselling Magicians trilogy
+
+ Quentin Coldwater has been cast out of Fillory, the secret magical land of his childhood dreams. With nothing left to lose he returns to where his story be­gan, the Brakebills Preparatory College of Magic. But he can't hide from his past, and it's not long before it comes looking for him.
+
+ Along with Plum, a brilliant young under­graduate with a dark secret of her own, Quentin sets out on a crooked path through a magical de­mi-monde of grey magic and desperate characters. But all roads lead back to Fillory, and his new life takes him to old haunts, like Antarctica and the Netherlands, and buried secrets, and old friends he thought were lost forever. He uncovers the key to a sorcerous masterwork, a spell that could create magical utopia, a new Fillory—but casting it will set in motion a chain of events that will bring Earth and Fillory crashing together....
