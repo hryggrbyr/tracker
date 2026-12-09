@@ -43,3 +43,7 @@ _Redwall 4_
 | Started |  |
 | Finished | 1991-12-31T00:00:00.000+00:00 |
 | Rating | 3/5 |
+
+When the rat pirate Gabool the Wild attacks the mouse-ship carrying Joseph the Bellmaker, he plunders its magnificent bell in a fit of greed, and then pitilessly casts Joseph and his daughter Mariel into the raging sea. After she is rescued and brought to Redwall Abbey, Mariel sets out with three fearless Mossflower companions (and her trusty rope-weapon, the Gullwhacker) to track down Gabool and avenge her father-and thus begins an unforgettable battle!
+
+**
