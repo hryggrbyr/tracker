@@ -1,7 +1,12 @@
 ---
 tags:
-  - children's books
-title: The voyage of the Dawn Treader
+  - fantasy
+  - parallel-worlds
+  - talking-animals
+  - war
+  - quest
+  - bildungsroman
+title: The Voyage of the Dawn Treader
 subtitle: "Chronicles of Narnia: Chronological order 5"
 author:
   - C. S. Lewis
@@ -36,7 +41,10 @@ _Chronicles of Narnia: Chronological order 5_
 
 | Shelf | read |
 | --- | --- |
-| Genre | children's books |
+| Genre | fantasy,parallel-worlds,talking-animals,war,quest,bildungsroman |
 | Started | 1994-07-01T00:00:00.000+01:00 |
 | Finished | 1994-07-01T00:00:00.000+01:00 |
 | Rating | 4/5 |
+
+SUMMARY:
+Lucy and Edmund, accompanied by their peevish cousin Eustace, sail to the land of Narnia where Eustace is temporarily transformed into a green dragon because of his selfish behavior and skepticism.
