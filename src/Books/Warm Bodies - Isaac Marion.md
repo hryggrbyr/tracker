@@ -44,3 +44,5 @@ _A Novel_
 | Rating | 4/5 |
 
 Alienated from his fellow zombies because of his dislike of having to kill humans and his enjoyment of Sinatra music, "R" meets a living girl who sharply contrasts with his cold and dreary world and whom he resolves to protect in spite of her delicious appearance.
+
+Alienated from his fellow zombies because of his dislike of having to kill humans and his enjoyment of Sinatra music, R meets a living girl who sharply contrasts with his cold and dreary world and whom he resolves to protect in spite of her delicious appearance.
