@@ -45,3 +45,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780152017668
 READ REVIEW: 
 
 A young girl and her brother are catapulted into a battle between good and evil for possession of a magical stone of great power that is contained in her bracelet.
+
+A young girl and her brother are catapulted into a battle between good and evil for possession of a magical stone of great power that is contained in her bracelet.
