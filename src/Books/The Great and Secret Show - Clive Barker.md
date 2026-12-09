@@ -25,3 +25,5 @@ calibre_uuid: d38675c8-e85d-4619-b715-d692c25750dd
 ---
 
 # The Great and Secret Show by Clive Barker
+
+To possess the greatest power of all, the Art, two man-spirits are preparing to fight using their mortal offspring. But an innocent passion between two of the children escalates the war to a new ferocity. Book One in a new three-volume series from master horror author Clive Barker.
