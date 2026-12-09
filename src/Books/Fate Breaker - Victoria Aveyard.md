@@ -40,3 +40,7 @@ _ _
 | Started | 2024-03-01T00:00:00.000+00:00 |
 | Finished | 2024-04-04T00:00:00.000+01:00 |
 | Rating | /5 |
+
+CHANGE YOUR FATE - OR KNEEL TO IT. EVERYTHING HAS COME TO THIS.
+A strange darkness is growing in the Ward. A man who would burn kingdoms to the ground is raising an army unlike any seen before, bent on uprooting the foundations of the world. And only Corayne - a pirate’s daughter and the last of an ancient lineage - can stop him.
+Alongside an unlikely group of reluctant allies, Corayne finds herself on a desperate journey to complete an impossible task, with untold magic singing in her blood and the fate of the world on her shoulders.
