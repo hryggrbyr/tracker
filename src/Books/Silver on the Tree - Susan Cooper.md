@@ -44,3 +44,5 @@ _The Dark is Rising Sequence 5_
 | Finished | 2026-02-03T00:00:00.000+00:00 |
 | Rating | 3/5 |
 
+
+This is the fifth and last book in "The Dark Is Rising" sequence. The Dark is rising in its last and greatest bid to control the world. The servants of the light: Will Stanton, the last of the Old Ones, the mysterious Professor Merriman, and the strange albino Welsh boy, Bran, are helped by three ordinary children in this last desperate battle.
