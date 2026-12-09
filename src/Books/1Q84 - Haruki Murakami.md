@@ -25,3 +25,5 @@ calibre_uuid: 78e23a95-03de-4cb2-8f87-a2169aed8628
 ---
 
 # 1Q84 by Haruki Murakami
+
+The novel is a sub-melodramatic sentimental metafictional love story in a ficticious world with two moons in the sky, a thriller packed with cults, assassinations and grotesque sex (newyorkobserver). The title is a play on the Japanese pronunciation of the year 1984 of George Orwell. The novel was longlisted for the 2011 Man Asian Literary Prize and placed No. 2 in Amazon.com's top books of the year.
