@@ -44,3 +44,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780671692148
 READ REVIEW: 
 
 Four men find themselves penniless - but this time Harvey Metcalfe, king of the shady deal, has swindled the wrong men. Their plan is simple: to sting him for $1 million, exactly what they lost. This version is complete and unabridged.
+
+Four men find themselves penniless - but this time Harvey Metcalfe, king of the shady deal, has swindled the wrong men. Their plan is simple: to sting him for $1 million, exactly what they lost. This version is complete and unabridged.
