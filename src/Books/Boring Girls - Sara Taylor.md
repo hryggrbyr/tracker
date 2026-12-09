@@ -40,3 +40,5 @@ __
 | Started | 2026-05-23T00:00:00.000+01:00 |
 | Finished | 2026-05-29T00:00:00.000+01:00 |
 | Rating | 3/5 |
+
+A visceral story of friendship, music, and bloody revengeRachel feels like she doesn't fit in — until she finds heavy metal and meets Fern, a kindred spirit. The two form their own band, but the metal scene turns out to be no different than the misogynist world they want to change. Violent encounters escalate, and the friends decide there's only one way forward . . .A bloodstained journey into the dark heart of the music industry, Boring Girls traces Rachel's deadly coming of age, Fern at her side. As the madness deepens, their band's success heightens, and their taste for revenge grows ravenous.
