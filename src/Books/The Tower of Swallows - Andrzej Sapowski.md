@@ -33,3 +33,5 @@ series: Witcher Saga
 ---
 
 # The Tower of Swallows by Andrzej Sapkowski
+
+The Witcher returns in this action-packed sequel to Baptism of Fire, in the New York Times bestselling series that inspired The Witcher video games. The world has fallen into war. Ciri, the child of prophecy, has vanished. Hunted by friends and foes alike, she has taken on the guise of a petty bandit and lives free for the first time in her life. But the net around her is closing. Geralt, the Witcher, has assembled a group of allies determined to rescue her. Both sides of the war have sent brutal mercenaries to hunt her down. Her crimes have made her famous. There is only one place left to run. The tower of the swallow is waiting...Witcher novelsBlood of Elves The Time of ContemptBaptism of Fire The Tower of SwallowsLady of the LakeWitcher collectionsThe Last WishSword of DestinyThe Malady and Other Stories: An Andrzej Sapkowski Sampler (e-only)Translated from original Polish by David French
