@@ -46,3 +46,6 @@ _Bernard Samson 4_
 | Finished | 1992-08-01T00:00:00.000+01:00 |
 | Rating | 3/5 |
 
+
+SUMMARY:
+What Bernard Sampson, protagonist of BERLIN GAME, MEXICO SET, and LONDON MATCH, is about to know may hurt him. When word gets to London Central that a cache of millions of pounds has disappeared inside the Service, Samson is determined to learn the truth. But not even that discovery will help if the Department itself wants his blood....
