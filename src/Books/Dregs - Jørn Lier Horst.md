@@ -44,3 +44,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9781471276408
 READ REVIEW: 
 
 In Stavern around midsummer a severed left foot in a training shoe is washed up on the shore. Then another, and yet another. Altogether four left feet in the course of one week. Police Inspector William Wisting has many years of murder experience behind him, but he has never examined evidence like this.
+
+In Stavern around midsummer a severed left foot in a training shoe is washed up on the shore. Then another, and yet another. Altogether four left feet in the course of one week. Police Inspector William Wisting has many years of murder experience behind him, but he has never examined evidence like this.
