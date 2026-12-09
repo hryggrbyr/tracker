@@ -53,3 +53,5 @@ _The Dark is Rising Sequence 2_
 
 BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780689847868
 READ REVIEW: https://thomasrigby.com/posts/book-review-the-dark-is-rising-susan-cooper/
+
+On the Midwinter Day that is his eleventh birthday, Will Stanton discovers a special gift-- that he is the last of the Old Ones, immortals dedicated to keeping the world from domination by the forces of evil, the Dark. At once, he is plunged into a quest for the six magical Signs that will one day aid the Old Ones in the final battle between the Dark and the Light. And for the twelve days of Christmas, while the Dark is rising, life for Will is full of wonder, terror, and delight.
