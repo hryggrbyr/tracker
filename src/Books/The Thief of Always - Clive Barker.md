@@ -25,3 +25,5 @@ calibre_uuid: 42f3aa94-2878-457a-865d-62d592507939
 ---
 
 # The Thief of Always by Clive Barker
+
+After a mysterious stranger promises to end his boredom with a trip to the magical Holiday House, ten-year-old Harvey learns that his fun has a high price.
