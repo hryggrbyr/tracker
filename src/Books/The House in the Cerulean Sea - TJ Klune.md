@@ -40,3 +40,5 @@ _The Cerulean Chronicles 1_
 | Started | 2024-08-23T00:00:00.000+01:00 |
 | Finished | 2024-09-20T00:00:00.000+01:00 |
 | Rating | 5/5 |
+
+Linus is an uptight caseworker with a heart of gold working for the department in charge of magical youth. When he goes to investigate an orphanage on an island with supposedly dangerous children and an enigmatic leader Arthur, he’s expecting the worst. But it turns out he might be falling in love with Arthur and his charges.
