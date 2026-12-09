@@ -45,3 +45,5 @@ BUY:
 READ REVIEW: 
 
 {{description}}
+
+A collection of three dark novellas exploring obsession, revenge, and desire. Includes "Lorraine Goes to Livingston," "Fortune's Always Hiding," and "The Undefeated"—each blending Welsh's trademark transgressive style with examinations of love, violence, and contemporary Scotland.
