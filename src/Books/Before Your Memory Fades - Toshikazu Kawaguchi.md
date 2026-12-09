@@ -46,3 +46,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9781335429285
 READ REVIEW: 
 
 Book 3 in the Before the Coffee Gets Cold series. Four more customers visit Café Funiculi Funicula in Tokyo, hoping to use its time-travelling offer: a daughter who lost her parents, half of an award-winning comedy duo mourning his late wife, an older sister missing her younger sister, and a lovesick lover who doesn't realise how they feel. Familiar faces from the earlier books return, and each visitor has something they wish they had said differently. Translated from the Japanese by Geoffrey Trousselot.
+
+Book 3 in the Before the Coffee Gets Cold series. Four more customers visit Café Funiculi Funicula in Tokyo, hoping to use its time-travelling offer: a daughter who lost her parents, half of an award-winning comedy duo mourning his late wife, an older sister missing her younger sister, and a lovesick lover who doesn't realise how they feel. Familiar faces from the earlier books return, and each visitor has something they wish they had said differently. Translated from the Japanese by Geoffrey Trousselot.
