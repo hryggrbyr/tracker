@@ -41,3 +41,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9781444729269
 READ REVIEW: 
 
 The crunching noise had resumed, now accompanied by a disgusting, indefinable smell. The voice spoke again, now slightly louder and clearer: 'Don't go. Don't go yet. I'm not finished.' In an isolated village three friends set to work renovating a derelict house. But soon they realise they are not alone there.
+
+The crunching noise had resumed, now accompanied by a disgusting, indefinable smell. The voice spoke again, now slightly louder and clearer: 'Don't go. Don't go yet. I'm not finished.' In an isolated village three friends set to work renovating a derelict house. But soon they realise they are not alone there.
