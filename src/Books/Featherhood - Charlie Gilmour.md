@@ -19,7 +19,7 @@ start_date:
 end_date:
 rating:
 recommended_by:
-  name: My wife
+  name: my wife
   url:
 created: 2023-01-27
 reviewUrl:
