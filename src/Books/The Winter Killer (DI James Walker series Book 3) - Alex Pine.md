@@ -42,3 +42,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780008520274
 READ REVIEW: 
 
 ‘HELP! I am addicted to this series! Unputdownable’ NetGalley reviewer, ⭐⭐⭐⭐⭐ ‘Alex Pine has done it again! Another excellent crime thriller... I was hooked from the first page. Read it – you won’t be disappointed’ NetGalley reviewer, ⭐⭐⭐⭐⭐ ‘Absolutely gripping... I was on the edge of my seat’ NetGalley reviewer, ⭐⭐⭐⭐⭐
+
+‘HELP! I am addicted to this series! Unputdownable’ NetGalley reviewer, ⭐⭐⭐⭐⭐ ‘Alex Pine has done it again! Another excellent crime thriller... I was hooked from the first page. Read it – you won’t be disappointed’ NetGalley reviewer, ⭐⭐⭐⭐⭐ ‘Absolutely gripping... I was on the edge of my seat’ NetGalley reviewer, ⭐⭐⭐⭐⭐
