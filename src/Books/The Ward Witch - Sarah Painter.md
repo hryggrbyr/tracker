@@ -37,3 +37,5 @@ _ _
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+Mysterious, magical, and a little bit deadly... Welcome to Unholy Island. The Ward Witch is the first book in a brand new contemporary fantasy series from bestselling author of magical fiction, Sarah Painter.
