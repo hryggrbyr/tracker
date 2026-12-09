@@ -45,3 +45,5 @@ _The Dark is Rising Sequence 4_
 | Rating | 3/5 |
 
 Following a serious illness, Will is sent to stay with his uncle in the wild, bleak mountains of Tywyd. He is troubled by vague memories until he meets the mysterious Bran - and suddenly Will knows the task that lies ahead. With Bran's help, Will set outs to find the golden harp and awaken the six sleepers who must join the final battle between the Dark and the Light. But Will is about to encounter his most terrifying opponent yet: the Grey King.
+
+There is a Welsh legend about a harp of gold, hidden within a certain hill, that will be found by a boy and a white dog with silver eyes -- a dog that can see the wind. Will Stanton knew nothing of this when he came to Wales to recover from a severe illness. But when he met Bran, a strange boy who owned a white dog, he began to remember. For Will is the last-born of the Old Ones, immortals dedicated to saving the world from the forces of evil, the Dark. And it is Will's task to wake-with the golden harp -- the six who must be roused from their long slumber in the Welsh hills to prepare for the last battle between the Dark and the Light.
