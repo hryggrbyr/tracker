@@ -38,3 +38,5 @@ _Earth's Children 1_
 | Finished |  |
 | Rating | /5 |
 
+
+The Clan of the Cave Bear is a 1980 novel and epic work of prehistoric fiction by Jean M. Auel about prehistoric times. It is the first book in the Earth's Children book series, which speculates on the possibilities of interactions between Neanderthal and modern Cro-Magnon humans.
