@@ -42,3 +42,5 @@ _Earthsea 2_
 | Started |  |
 | Finished | 2019-01-20T00:00:00.000+00:00 |
 | Rating | /5 |
+
+Arha's isolated existence as high priestess in the tombs of Atuan is jarred by a thief who seeks a special treasure.
