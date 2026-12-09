@@ -37,3 +37,5 @@ _The Complete Edition_
 | Rating | 2/5 |
 
 More concerned with the dynamics of his flight than with gathering food, Jonathan is scorned by the other seagulls.
+
+More concerned with the dynamics of his flight than with gathering food, Jonathan is scorned by the other seagulls.
