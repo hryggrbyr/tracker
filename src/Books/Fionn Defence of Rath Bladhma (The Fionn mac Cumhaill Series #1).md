@@ -33,3 +33,5 @@ calibre_uuid: 8f9320be-5f77-438b-ba27-3e3dd0a095f3
 ---
 
 # Fionn: Defence of Rath Bladhma (The Fionn mac Cumhaill Series #1) by Brian O'Sullivan
+
+Ireland: 192 A.D. Inter-tribal conflict has set the country on edge. In the secluded valley of Glenn Ceoch, disgraced druid Bodhmall and the woman warrior Liath Luachra have successfully avoided the bloodshed for many years. Now, the arrival of a pregnant refugee means they must fight to survive a mysterious war party and a ruthless magician intent on murder.
