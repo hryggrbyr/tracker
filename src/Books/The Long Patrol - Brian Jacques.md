@@ -41,3 +41,5 @@ _Redwall 10_
 | Started |  |
 | Finished | 1997-12-31T00:00:00.000+00:00 |
 | Rating | /5 |
+
+The tenth installment in the Redwall saga. Tamello De Fformelo wants more than anything to join the Long Patrol, those staunch and stalwart hare warriors who make their home at the top of Salamandastron Mountain. Although he has been told he is too young and inexperienced, Tammo makes his way to Redwall, where the Long Patrol has gathered to protect their beloved Abbey from the great rat Rapscallions. There he learns what life, death, and honor really mean.
