@@ -38,3 +38,5 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+In the kingdom of Bellemontagne, dragons are treated as common household pests, and young exterminator Robert Thrax would rather pursue his dream of becoming a valet than keep catching them—until a crown prince, a princess, and a royal infestation change his plans.
