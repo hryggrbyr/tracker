@@ -16,8 +16,8 @@ start_date:
 end_date:
 rating:
 recommended_by:
-  name: Declan Byrd
-  url: https://declanbyrd.co.uk/reading/9781399600491/
+  name:
+  url:
 created: 2023-02-27
 reviewUrl:
 bookshopUrl:
@@ -35,3 +35,4 @@ _ _
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
