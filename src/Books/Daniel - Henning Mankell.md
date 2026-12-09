@@ -36,3 +36,5 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+The moving story of an African boy taken to Sweden in the 1870s and haunted by the memories of his desert home, from the Swedish writer who is a worldwide phenomenon and whose books have been translated into 40 languages with more than 35 million copies...
