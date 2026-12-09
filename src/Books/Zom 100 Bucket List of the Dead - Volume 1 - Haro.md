@@ -25,3 +25,4 @@ calibre_uuid: 49d67584-b49a-4ff7-b5d6-fe7c4025b948
 ---
 
 # Zom 100: Bucket List of the Dead Volume 1 by Story by Haro Aso Art by Kotaro Takata
+
