@@ -41,3 +41,5 @@ _Redwall 1_
 | Finished | 1986-12-31T00:00:00.000+00:00 |
 | Rating | 5/5 |
 
+
+When the peaceful life of ancient Redwall Abbey is shattered by the arrival of the evil rat Cluny and his villainous hordes, Matthias, a young mouse, determines to find the legendary sword of Martin the Warrior which, he is convinced, will help Redwall's inhabitants destroy the enemy.
