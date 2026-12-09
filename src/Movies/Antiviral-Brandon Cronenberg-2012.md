@@ -11,8 +11,9 @@ actors:
   - Joe Pingue
   - Sheila McCarthy
 genre:
-  - Science Fiction
+  - sci-fi
   - Horror
+  - body-horror
 length: 1h 50m
 shelf: watched
 owned: true
