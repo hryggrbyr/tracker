@@ -40,3 +40,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780060254926
 READ REVIEW: 
 
 In the forty years since Max first cried "Let the wild rumpus start," Maurice Sendak's classic picture book has become one of the most highly acclaimed and best-loved children's books of all time. Now, in celebration of this special anniversary, introduce a new generation to Max's imaginative journey to where the wild things are.
+
+In the forty years since Max first cried "Let the wild rumpus start," Maurice Sendak's classic picture book has become one of the most highly acclaimed and best-loved children's books of all time. Now, in celebration of this special anniversary, introduce a new generation to Max's imaginative journey to where the wild things are.
