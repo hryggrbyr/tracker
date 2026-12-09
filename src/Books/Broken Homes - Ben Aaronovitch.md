@@ -41,3 +41,5 @@ _Rivers of London 4_
 | Started | 2021-05-07T00:00:00.000+01:00 |
 | Finished | 2021-06-01T00:00:00.000+01:00 |
 | Rating | 4/5 |
+
+My name is Peter Grant, and I'm a keeper of the secret flame. Truth be told, there's a lot I still don't know. My superior Nightingale is trying to teach me proper schooling for a magician's apprentice. But even he doesn't have all the answers. A mutilated body in Crawley means another murderer is on the loose. But then I get word of something very odd happening in Elephant and Castle. Just the typical day for a magician constable.
