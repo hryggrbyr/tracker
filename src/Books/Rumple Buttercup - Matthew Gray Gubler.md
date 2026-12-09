@@ -51,3 +51,8 @@ Rumple Buttercup has five crooked teeth, three strands of hair, green skin, and 
 He is weird.
 
 Join him as he and Candy Corn Carl, his imaginary friend made of trash, learn the joy of individuality as well as the magic of belonging
+
+A charming and inspiring story, written and illustrated by Criminal Minds actor, Matthew Gray Gubler.
+Rumple Buttercup has five crooked teeth, three strands of hair, green skin, and his left foot is slightly bigger than his right.
+He is weird.
+Join him as he and Candy Corn Carl, his imaginary friend made of trash, learn the joy of individuality as well as the magic of belonging.
