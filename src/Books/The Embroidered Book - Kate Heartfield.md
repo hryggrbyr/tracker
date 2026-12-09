@@ -40,3 +40,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780008380618
 READ REVIEW: 
 
 *Winner of the Aurora Award for Best Novel* ‘Spellbinding’ JJA Harwood ‘An entertaining and dark read’ Stylist ‘An absorbing novel’ Guardian ‘Beautifully written’ Elizabeth Chadwick
+
+*Winner of the Aurora Award for Best Novel* ‘Spellbinding’ JJA Harwood ‘An entertaining and dark read’ Stylist ‘An absorbing novel’ Guardian ‘Beautifully written’ Elizabeth Chadwick
