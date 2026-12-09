@@ -38,3 +38,5 @@ _ _
 | Finished | 2023-12-31T00:00:00.000+00:00 |
 | Rating | 5/5 |
 
+
+A modern fantasy rooted in the ancient myths and folklore of the British Isles.
