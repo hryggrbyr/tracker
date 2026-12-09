@@ -45,3 +45,7 @@ _ _
 | Started | 2023-09-28T00:00:00.000+01:00 |
 | Finished | 2023-10-07T00:00:00.000+01:00 |
 | Rating | /5 |
+
+EDITORIAL REVIEW:
+
+One By One...Two decades ago, at a private women's college in upstate New York, a student was brutally attacked in her dorm room. Her assailant was never found...They Disappear...Sue Barlow arrives at Wilbourne College twenty years later. When a classmate disappears, Sue thinks it's an isolated incident. But then two other girls vanish...And Die...As fear grows on campus, Sue begins to sense she's being watched. And as the body count rises, she soon realizes that a twisted psychopath is summoning her to play a wicked game - a game that only will end when she dies.
