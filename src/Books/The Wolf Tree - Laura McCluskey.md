@@ -25,3 +25,5 @@ calibre_uuid: c32f9b16-ff00-41c6-a16c-133bc2fdfd52
 ---
 
 # The Wolf Tree by Laura McCluskey
+
+*An Apple Best Book of 2025* Winner of the CWA John Creasey Debut Dagger Award On an Island full of secrets The truth lies in the dark A gripping and atmospheric debut crime thriller set on an isolated Scottish island...
