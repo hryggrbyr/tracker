@@ -42,3 +42,6 @@ _The Hunger Games 3_
 | Started | 2011-10-20T00:00:00.000+01:00 |
 | Finished | 2011-11-04T00:00:00.000+00:00 |
 | Rating | 3/5 |
+
+SUMMARY:
+Against all odds, Katniss Everdeen has survived the Hunger Games twice. But now that she's made it out of the bloody arena alive, she's still not safe. The Capitol is angry. The Capitol wants revenge. Who do they think should pay for the unrest? Katniss. And what's worse, President Snow has made it clear that no one else is safe either. Not Katniss's family, not her friends, not the people of District 12. Powerful and haunting, this thrilling final installment of Suzanne Collins's groundbreaking The Hunger Games trilogy promises to be one of the most talked about books of the year.
