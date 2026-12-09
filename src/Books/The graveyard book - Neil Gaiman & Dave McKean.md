@@ -38,3 +38,5 @@ __
 | Rating | /5 |
 
 A toddler slips out of his crib and wanders into a graveyard the night his family is murdered. The ghosts who live there adopt him, name him Nobody Owens (Bod), and give him the Freedom of the Graveyard, along with his mysterious guardian Silas, who belongs to neither the living nor the dead. Bod grows up among ghosts, learning their lessons and abilities, but the man who killed his family is still looking for him. Illustrated by Dave McKean.
+
+A toddler slips out of his crib and wanders into a graveyard the night his family is murdered. The ghosts who live there adopt him, name him Nobody Owens (Bod), and give him the Freedom of the Graveyard, along with his mysterious guardian Silas, who belongs to neither the living nor the dead. Bod grows up among ghosts, learning their lessons and abilities, but the man who killed his family is still looking for him. Illustrated by Dave McKean.
