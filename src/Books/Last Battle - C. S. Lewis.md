@@ -1,6 +1,11 @@
 ---
 tags:
-  - children's books
+  - fantasy
+  - parallel-worlds
+  - talking-animals
+  - war
+  - quest
+  - bildungsroman
 title: Last Battle
 subtitle: "Chronicles of Narnia: Chronological order 7"
 author:
@@ -36,7 +41,10 @@ _Chronicles of Narnia: Chronological order 7_
 
 | Shelf | read |
 | --- | --- |
-| Genre | children's books |
+| Genre | fantasy,parallel-worlds,talking-animals,war,quest,bildungsroman |
 | Started | 1994-07-01T00:00:00.000+01:00 |
 | Finished | 1994-07-01T00:00:00.000+01:00 |
 | Rating | 4/5 |
+
+SUMMARY:
+During the last days of Narnia, good King Tirian faces the firecest challenge to any Narnian King's rule ever. Many Narnians think they have seen the great Aslan, but he doesn't behave the way they had expected. The ugly Ape who guards this false Aslan allows him to be seen for only moments at a time, and says that all Narnians have been commanded by the Lion to work for the cruel Calormenes.
