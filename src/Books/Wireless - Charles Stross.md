@@ -32,3 +32,9 @@ calibre_uuid: 49b74769-dcb3-4cbd-866b-68f31c3b8808
 ---
 
 # Wireless by Charles Stross
+
+EDITORIAL REVIEW:
+
+**Science fiction guru Charles Stross "sizzles with ideas" (*Denver Post*) in his first major short story collection.**
+
+ The Hugo Award-winning author of such groundbreaking and innovative novels as *Accelerando, Halting State*, and *Saturn's Children* delivers a rich selection of speculative fiction- including a novella original to this volume- brought together for the first time in one collection, showcasing the limitless imagination of one of the twenty-first century's most daring visionaries.
