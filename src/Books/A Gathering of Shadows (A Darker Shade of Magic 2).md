@@ -45,3 +45,7 @@ if (dv.current().coverUrl) {
 } else {
     dv.el("p", "No cover image");
 }
+
+Four months after the perilous confrontation in White London, Kell is plagued by nightmares of the dark magic he nearly unleashed and haunted by memories of Delilah Bard. While Kell struggles with his lingering connection to Red London's royal family, Lila has taken to the high seas aboard a pirate vessel, determined to master her newly discovered magical abilities.
+
+As Red London prepares to host the Element Games—a prestigious international tournament of magic—celebrations hide a growing threat. In the shadows of the neighboring worlds, a fallen city begins to stir once more, forcing old allies and reluctant heroes to confront an awakening darkness before it consumes every London.
