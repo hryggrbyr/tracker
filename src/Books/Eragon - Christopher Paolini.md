@@ -48,3 +48,7 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780440240730
 READ REVIEW: 
 
 In Aagaesia, a fifteen-year-old boy of unknown lineage called Eragon finds a mysterious stone that weaves his life into an intricate tapestry of destiny, magic, and power, peopled with dragons, elves, and monsters.
+
+EDITORIAL REVIEW:
+
+Fifteen-year-old Eragon believes that he is merely a poor farm boy—until his destiny as a Dragon Rider is revealed. Gifted with only an ancient sword, a loyal dragon, and sage advice from an old storyteller, Eragon is soon swept into a dangerous tapestry of magic, glory, and power. Now his choices could save—or destroy—the Empire.“An authentic work of great talent.”—*The New York Times Book Review*“Christopher Paolini make[s] literary magic with his precocious debut.”—*People* “Unusual, powerful, fresh, and fluid.”—*Booklist*, Starred“An auspicious beginning to both career and series.”—*Publishers Weekly*A New York Times BestsellerA USA Today BestsellerA Wall Street Journal BestsellerA Book Sense Bestseller*From the Hardcover edition.*
