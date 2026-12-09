@@ -38,3 +38,5 @@ _ _
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+A new translation of the eighth-century Irish epic is a sprawling mythic tale of the legendary warrior Cú Chulainn, and his battle against the invading army of Connacht over the fabled Brown Bull of Cooley.
