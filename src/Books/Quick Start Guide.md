@@ -25,3 +25,5 @@ calibre_uuid: 4b4acab3-d8fa-4ee0-8cd1-fc40a48e027b
 ---
 
 # Quick Start Guide by John Schember
+
+calibre Quick Start Guide
