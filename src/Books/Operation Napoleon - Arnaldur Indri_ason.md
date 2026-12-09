@@ -46,3 +46,6 @@ __
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+SUMMARY:
+1945: a German bomber flies over Iceland in a blizzard; the crew have lost their way and eventually crash on the Vatnaj kull glacier, the largest in Europe. Puzzlingly, there are both German and American officers on board. One of the senior German officers claims that their best chance of survival is to try to walk to the nearest farm and sets off, a briefcase handcuffed to his wrist. He soon disappears into the white vastness. 1999, mid-winter, and the US Army is secretively trying to remove an aeroplane from the Vatnaj kull glacier. By coincidence two young Icelanders become involved - but will pay with their lifes. Before they are captured, one of the two contacts his sister, Kristin, who will not rest until she discovers the truth of her brother's fate. Her pursuit puts her in great danger, leading her, finally, to a remote island off Argentina in search of the key to the riddle about Operation Napoleon.
