@@ -37,3 +37,5 @@ _Earth's Children 2_
 | Started |  |
 | Finished |  |
 | Rating | /5 |
+
+Cast out of the Clan that is all she has ever known, Ayla, a Cro-Magnon woman raised by Neanderthals, ventures forth alone into a strange world. Resourceful and inventive, Ayla is able to craft a comfortable life for herself, but her loneliness and longing for the family she once knew is almost unbearable. As the harsh winter turns to spring, into Ayla's valley comes a new group of people with faces like her own, and to whom the peculiarities that once set her apart are accepted and celebrated. Among them, Ayla may find a second home and a first love.
