@@ -25,3 +25,5 @@ calibre_uuid: 2ed7404f-7d9d-4c3e-bedd-a1d02d835b11
 ---
 
 # Dragon Prince 02 - The Star Scroll by Melanie Rawn
+
+The peaceful reign of High Prince Rohan and his Sunrunner wife Sioned faces a serious challenge when the discovery of an ancient scroll and the machinations of Rohan's enemies threaten the life of his son, Pol.—"Library Journal." Sequel to "The Dragon Prince."
