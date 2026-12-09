@@ -47,3 +47,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9781786487865
 READ REVIEW: 
 
 The city of Tevanne runs on scrivings, industrialised magical inscriptions that make inanimate objects sentient; they power everything, from walls to wheels to weapons. Scrivings have brought enormous progress and enormous wealth - but only to the four merchant Houses who control them. Everyone else is a servant or slave
+
+The city of Tevanne runs on scrivings, industrialised magical inscriptions that make inanimate objects sentient; they power everything, from walls to wheels to weapons. Scrivings have brought enormous progress and enormous wealth - but only to the four merchant Houses who control them. Everyone else is a servant or slave
