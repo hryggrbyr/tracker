@@ -68,3 +68,39 @@ series: Witcher Saga
 ---
 
 # Blood of Elves by Andrzej Sapkowski
+
+The New York Times bestselling series that inspired the international hit video game: *The Witcher.*
+
+For over a century, humans, dwarves, gnomes, and elves have lived together in relative peace. But times have changed, the uneasy peace is over, and now the races are fighting once again. The only good elf, it seems, is a dead elf. 
+
+Geralt of Rivia, the cunning assassin known as The Witcher, has been waiting for the birth of a prophesied child. This child has the power to change the world - for good, or for evil. 
+
+As the threat of war hangs over the land and the child is hunted for her extraordinary powers, it will become Geralt's responsibility to protect them all - and the Witcher never accepts defeat.
+
+Blood of Elves is the first full-length Witcher novel, and the perfect follow up if you've read The Last Wish collection*.*
+
+Witcher novels
+
+*Blood of Elves 
+
+The Time of Contempt
+
+Baptism of Fire *
+
+The Tower of Swallows
+
+Lady of the Lake
+
+*
+
+Witcher collections
+
+The Last Wish
+
+Sword of Destiny
+
+The Malady and Other Stories: An Andrzej Sapkowski Sampler (e-only)
+
+Translated from original Polish by Danusia Stok
+
+**
