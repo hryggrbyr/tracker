@@ -28,3 +28,5 @@ calibre_uuid: ce21574e-45ad-42c6-8e12-c8e93082005b
 ---
 
 # 101 Things You Didn't Know About Irish History by Ryan Hackney
+
+Forget about shamrocks, leprechauns, and all that blarney, 101 Things You Didn't Know About Irish History dispels the myths and tells the true stories of the Irish. Inside, you'll learn about about: Lives of the ancient Celts until the British invasionsFamous Irish including Michael Collins, Charles Parnell-and Bono!The Potato Famine and Immigration (were there really gangs of New York?)Irish music and danceFolklore, faeries, and leprechauns Complete with a Irish language primer and pronunciation guide, 101 Things You Didn't Know About Irish History is an informative reference for anyone who loves the Irish!
