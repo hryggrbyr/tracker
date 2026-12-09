@@ -39,3 +39,5 @@ _ _
 | Started | 1995-06-02T00:00:00.000+01:00 |
 | Finished | 1995-06-05T00:00:00.000+01:00 |
 | Rating | 4/5 |
+
+Frank Cotton's insatiable appetite for the dark pleasures of pain led him to the puzzle of Lemarchand's box, and from there, to a death only a sick-minded soul could invent. But his brother's love-crazed wife, Julia, has discovered a way to bring Frank back--though the price will be bloody and terrible . . . and there will certainly be hell to pay.
