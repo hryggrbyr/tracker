@@ -35,3 +35,5 @@ calibre_uuid: b709ac5c-62bf-42f4-ac78-82c2e7affaab
 ---
 
 # Marilia, the Warlord by Morgan Cole
+
+The girl who became a knight. The woman who became a general. The hero who saved an empire. For fans of The Queen's Gambit and Game of Thrones comes a fantasy epic of war, envy, love, sibling rivalry, and one woman's struggle to find her place in the world.
