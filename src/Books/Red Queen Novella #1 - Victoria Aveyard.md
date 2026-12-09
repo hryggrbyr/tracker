@@ -39,3 +39,5 @@ _Red Queen 0.1_
 | Finished |  |
 | Rating | /5 |
 
+
+In this 55-page prequel novella set in the Red Queen world, Queen Coriane, first wife of King Tiberias, keeps a secret diary—how else can she ensure that no one at the palace will use her thoughts against her? Coriane recounts her heady courtship with the crown prince, the birth of a new prince, Cal, and the potentially deadly challenges that lay ahead for her in royal life.
