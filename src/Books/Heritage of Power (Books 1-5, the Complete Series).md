@@ -25,3 +25,4 @@ calibre_uuid: 6d1eb70b-3cc1-4635-8749-d25660a4c367
 ---
 
 # Heritage of Power: (Books 1-5, the Complete Series) by Lindsay Buroker
+
