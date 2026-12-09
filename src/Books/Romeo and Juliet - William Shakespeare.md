@@ -44,3 +44,5 @@ BUY: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780435192013
 READ REVIEW: 
 
 A study edition of "Romeo and Juliet", featuring facing notes, activities, text graded by importance and illustrations.
+
+A study edition of "Romeo and Juliet", featuring facing notes, activities, text graded by importance, and illustrations.
