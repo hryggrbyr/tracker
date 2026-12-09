@@ -47,3 +47,8 @@ _Bernard Samson 5_
 | Finished | 1992-08-01T00:00:00.000+01:00 |
 | Rating | 3/5 |
 
+
+SUMMARY:
+The third novel in Deighton's "Hook, Line and Sinker" trilogy. Spanning a ten year period (1977-87), Deighton solves the mystery of Fiona's defection - was she a Soviet spy or wasn't she? He also retells some of the events from the "Game, Set and Match" trilogy from Fiona's point of view.
+SUMMARY:
+British agent Bernard Samson finds himself inexplicably hunted as a traitor, forced to abandon his life, his job, his position, and plunge into hiding in the most dangerous and darkest corner of Berlin. What is happening? What has he done? Nothing makes sense until Samson discovers that the Secret Service has known all along where he is. In fact, they have never taken him off the payroll. And now they are prepared to return his freedom and good name -- but there are strings attached, strings that begin to tighten around his neck even before his plane lands in Vienna . . .
