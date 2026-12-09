@@ -43,3 +43,5 @@ __
 | Rating | 5/5 |
 
 ‘One of the greatest ever writers for children’ – Garth Nix ‘A true original’ – Katherine Rundell ‘Truly magical ... Guaranteed to leave you gasping’ The Bookseller ‘She is the best writer of magical fantasy for children’ Evening Standard
+
+‘One of the greatest ever writers for children’ – Garth Nix ‘A true original’ – Katherine Rundell ‘Truly magical ... Guaranteed to leave you gasping’ The Bookseller ‘She is the best writer of magical fantasy for children’ Evening Standard
