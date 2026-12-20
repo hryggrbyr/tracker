@@ -6,7 +6,7 @@ subtitle: ""
 author:
   - Alice Sebold
 publisher: Pan Macmillan
-published: 2009
+published: 2009-01-01
 page_count: 340
 isbn: 9780330457729
 description: This is the tale of family, memory, love, and living told by 14-year-old Susie Salmon, who is already in heaven. Through the voice of a precocious teenage girl, Susie relates the awful events of her death and builds out of her family's grief a hopeful and joyful story.
