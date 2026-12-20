@@ -19,7 +19,10 @@ length: 4 seasons (49 episodes)
 shelf: watched
 owned: false
 rating:
-watched: 2018-07-03
+watched:
+  - 2009-10-24
+  - 2012-12-01
+  - 2018-07-03
 poster: https://image.tmdb.org/t/p/w500/5a9vaaLDAZTYjgfWIw7ZYhL1m1A.jpg
 ---
 
