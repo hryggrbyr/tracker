@@ -12,7 +12,7 @@ isbn: 9780330457729
 description: This is the tale of family, memory, love, and living told by 14-year-old Susie Salmon, who is already in heaven. Through the voice of a precocious teenage girl, Susie relates the awful events of her death and builds out of her family's grief a hopeful and joyful story.
 coverUrl: http://books.google.com/books/content?id=_nP0a1q4B8oC&printsec=frontcover&img=1&zoom=1&source=gbs_api
 shelf: to-read
-owned: false
+owned: true
 start_date:
 end_date:
 rating: 0
