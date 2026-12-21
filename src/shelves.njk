@@ -25,11 +25,13 @@ eleventyComputed:
     <div class="grid">
     {% for item in items | reverse %}
         {% set isOwned = item.frontmatter.owned == true %}
-        {% if item.frontmatter.shelf == shelf.shelf and (not shelf.ownedFilter or (shelf.ownedFilter == "owned") == isOwned) %}
+        {% if (shelf.shelf == "read" and item.frontmatter | hasFinishedReads) or (shelf.shelf != "read" and item.frontmatter.shelf == shelf.shelf) %}
+          {% if not shelf.ownedFilter or (shelf.ownedFilter == "owned") == isOwned %}
             {% set medium = item.frontmatter %}
             {% set slug = item.slug | slugify %}
             {% set path = "/" ~ shelf.base ~ "/" ~ slug %}
             {% include "shelf-cover.njk" %}
+          {% endif %}
         {% endif %}
     {% endfor %}
     </div>

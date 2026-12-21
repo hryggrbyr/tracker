@@ -1,5 +1,5 @@
 const slugify = require("slugify");
-const { finishedReads } = require("./src/lib/reads.js");
+const { readsOf, finishedReads } = require("./src/lib/reads.js");
 
 const pathPrefix = process.env.NODE_ENV === "production" ? "/tracker/" : "/";
 
@@ -54,6 +54,10 @@ const watchedLatest = (value) => watchedDates(value).slice(-1)[0];
 const watchedCount = (value) => watchedDates(value).length;
 
 module.exports = function (eleventyConfig) {
+  eleventyConfig.addNunjucksFilter("hasFinishedReads", (fm) => finishedReads(fm).length > 0);
+  eleventyConfig.addNunjucksFilter("hasUnfinishedRead", (fm) =>
+    readsOf(fm).some((r) => r.start_date && !r.end_date),
+  );
   eleventyConfig.addNunjucksFilter("watchedFirst", watchedFirst);
   eleventyConfig.addNunjucksFilter("watchedLatest", watchedLatest);
   eleventyConfig.addNunjucksFilter("watchedCount", watchedCount);
