@@ -3,3 +3,5 @@ node_modules
 
 # build artefacts
 public
+# cached API responses (author bios)
+.cache

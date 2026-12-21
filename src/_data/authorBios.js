@@ -1,0 +1,232 @@
+// authorBios.js
+// Global data file: fetches a short Wikipedia bio for each author and caches
+// the results in .cache/author-bios.json (1-year TTL). Bios for dead authors
+// and other stable figures don't change, so we cache aggressively and reuse
+// stale cache entries if the network is unavailable.
+//
+// Requests are rate-limited (small concurrency + delay between requests) and
+// retry with exponential backoff, honouring Retry-After, to stay within
+// Wikipedia's fair-use limits.
+
+const fs = require("fs");
+const path = require("path");
+const glob = require("glob");
+const matter = require("gray-matter");
+const { getAuthors } = require("../lib/authors.js");
+
+const CACHE_DIR = path.join(process.cwd(), ".cache");
+const CACHE_FILE = path.join(CACHE_DIR, "author-bios.json");
+const TTL_MS = 365 * 24 * 60 * 60 * 1000; // 1 year
+const FAILURE_TTL_MS = 24 * 60 * 60 * 1000; // 1 day for network failures
+
+// Concurrency is async parallelism, not OS threads — Node's event loop is
+// single-threaded and fetch is I/O-bound, so worker threads would add
+// overhead without speeding anything up. Raise this if your network is
+// reliable; keep it low enough to stay within Wikipedia's fair-use limits.
+const MAX_CONCURRENCY = Number(process.env.AUTHOR_BIOS_CONCURRENCY) || 4;
+const MIN_DELAY_MS = 200; // pause between request starts
+const MAX_RETRIES = 5;
+const BASE_BACKOFF_MS = 1000;
+const MAX_BACKOFF_MS = 60000;
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+function loadBooks() {
+  const jsonPath = path.join(process.cwd(), "src/_data/Books.json");
+  if (fs.existsSync(jsonPath)) {
+    try {
+      const data = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
+      if (Array.isArray(data) && data.length) return data;
+    } catch (e) {
+      console.warn("[authorBios] Could not parse src/_data/Books.json:", e.message);
+    }
+  }
+  // Fallback: read the markdown files directly
+  return glob.sync("src/Books/*.md").map((file) => {
+    const { data } = matter(fs.readFileSync(file, "utf8"));
+    return {
+      slug: path.basename(file, ".md"),
+      path: file,
+      frontmatter: data,
+    };
+  });
+}
+
+function loadCache() {
+  try {
+    return JSON.parse(fs.readFileSync(CACHE_FILE, "utf8"));
+  } catch {
+    return {};
+  }
+}
+
+function saveCache(cache) {
+  try {
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));
+  } catch (e) {
+    console.warn("[authorBios] Could not write cache:", e.message);
+  }
+}
+
+class NotFoundError extends Error {}
+class RateLimitedError extends Error {
+  constructor(retryAfterMs) {
+    super("rate limited");
+    this.retryAfterMs = retryAfterMs;
+  }
+}
+
+function parseRetryAfter(header) {
+  if (!header) return null;
+  const seconds = Number(header);
+  if (!isNaN(seconds)) return seconds * 1000;
+  const date = Date.parse(header);
+  if (!isNaN(date)) return Math.max(0, date - Date.now());
+  return null;
+}
+
+async function fetchBio(name) {
+  const url = `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(name)}`;
+  const res = await fetch(url, {
+    headers: {
+      "user-agent": "tracker-site/1.0 (author bio fetch; contact: local build)",
+      accept: "application/json",
+    },
+    signal: AbortSignal.timeout(15000),
+  });
+  if (res.status === 404) throw new NotFoundError("no Wikipedia page");
+  if (res.status === 429) throw new RateLimitedError(parseRetryAfter(res.headers.get("retry-after")));
+  if (res.status >= 500) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  if (!data || !data.extract) throw new NotFoundError("no extract");
+  return {
+    extract: data.extract,
+    url: data.content_urls?.desktop?.page || null,
+    thumbnail: data.thumbnail?.source || null,
+  };
+}
+
+// Fetch with exponential backoff; honours Retry-After when present.
+async function fetchBioWithRetry(name) {
+  let attempt = 0;
+  for (;;) {
+    try {
+      return await fetchBio(name);
+    } catch (e) {
+      if (e instanceof NotFoundError) throw e;
+      attempt++;
+      if (attempt > MAX_RETRIES) throw e;
+
+      let delay;
+      if (e instanceof RateLimitedError && e.retryAfterMs != null) {
+        delay = Math.min(e.retryAfterMs, MAX_BACKOFF_MS);
+      } else {
+        const backoff = Math.min(BASE_BACKOFF_MS * 2 ** (attempt - 1), MAX_BACKOFF_MS);
+        delay = backoff * (0.5 + Math.random() * 0.5); // jitter
+      }
+      console.warn(
+        `[authorBios] "${name}" failed (attempt ${attempt}/${MAX_RETRIES}): ${e.message}; retrying in ${Math.round(delay)}ms`,
+      );
+      await sleep(delay);
+    }
+  }
+}
+
+// Run async tasks with a small concurrency limit and a delay between starts.
+async function runLimited(items, limit, delayMs, fn) {
+  let index = 0;
+  let lastStart = 0;
+
+  async function worker() {
+    for (;;) {
+      const i = index++;
+      if (i >= items.length) return;
+      const now = Date.now();
+      const wait = Math.max(0, lastStart + delayMs - now);
+      if (wait > 0) await sleep(wait);
+      lastStart = Date.now();
+      await fn(items[i]);
+    }
+  }
+
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+}
+
+module.exports = async function () {
+  // Escape hatch for offline/CI builds: use the cache only, never fetch.
+  if (process.env.AUTHOR_BIOS_SKIP) {
+    const cache = loadCache();
+    const result = {};
+    for (const [slug, entry] of Object.entries(cache)) {
+      if (entry && entry.extract) {
+        result[slug] = { extract: entry.extract, url: entry.url, thumbnail: entry.thumbnail };
+      }
+    }
+    return result;
+  }
+
+  const books = loadBooks();
+  const authors = getAuthors(books);
+  const cache = loadCache();
+  const now = Date.now();
+  let changed = false;
+
+  const pending = authors.filter((author) => {
+    const cached = cache[author.slug];
+    if (cached && now - cached.fetchedAt < (cached.extract ? TTL_MS : FAILURE_TTL_MS)) return false;
+    return true;
+  });
+
+  console.log(`[authorBios] ${pending.length} of ${authors.length} authors need a bio fetch`);
+
+  await runLimited(pending, MAX_CONCURRENCY, MIN_DELAY_MS, async (author) => {
+    const cached = cache[author.slug];
+    let bio = null;
+    let notFound = false;
+    try {
+      bio = await fetchBioWithRetry(author.name);
+    } catch (e) {
+      if (e instanceof NotFoundError) {
+        notFound = true;
+      } else {
+        console.warn(`[authorBios] Fetch failed for "${author.name}":`, e.message);
+      }
+    }
+
+    // Keep a stale cache entry if the network failed; otherwise record the
+    // (possibly null) result so we don't re-request every build.
+    if (bio) {
+      cache[author.slug] = { ...bio, fetchedAt: now };
+      changed = true;
+    } else if (notFound) {
+      cache[author.slug] = { extract: null, url: null, thumbnail: null, fetchedAt: now };
+      changed = true;
+    } else if (!cached) {
+      // Network failure: cache a short-lived negative entry so repeated
+      // builds don't re-attempt every author every time.
+      cache[author.slug] = { extract: null, url: null, thumbnail: null, fetchedAt: now };
+      changed = true;
+    }
+  });
+
+  if (changed) saveCache(cache);
+
+  const result = {};
+  for (const author of authors) {
+    const entry = cache[author.slug];
+    if (entry && entry.extract) {
+      result[author.slug] = {
+        extract: entry.extract,
+        url: entry.url,
+        thumbnail: entry.thumbnail,
+      };
+    }
+  }
+  return result;
+};
+
+// Exported for testing only.
+module.exports._fetchBioWithRetry = fetchBioWithRetry;
+module.exports._runLimited = runLimited;

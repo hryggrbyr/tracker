@@ -7,10 +7,22 @@ layout: base.njk
 {% set authorText %}{% for a in authors %}{{ a.name }}{% if not loop.last %}, {% endif %}{% endfor %}{% endset %}
 {% set slug = slug | slugify %}
 {% set shelfKey = shelf or 'to-read' %}
-{% set stars = rating | int %}
 {% set cover = coverUrl | replace('http://', 'https://') if coverUrl else '' %}
 {% set buyUrl = bookshopUrl or 'https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=' ~ (isbn or (title | urlencode ~ '%20' ~ authorText | urlencode)) %}
-{% if end_date %}{% set readYear = end_date | humanReadableDate | getFullYear %}{% endif %}
+
+{# Reading history (oldest first), falling back to the top-level fields #}
+{% if history and history | length %}
+  {% set reads = history %}
+{% else %}
+  {% set reads = [{ start_date: start_date, end_date: end_date, rating: rating }] %}
+{% endif %}
+{% set currentRead = reads | last %}
+{% set finished = reads | selectattr("end_date") %}
+{% set lastFinished = finished | last %}
+{% set lastRated = reads | selectattr("rating") | last %}
+{% set latestRating = lastRated.rating if lastRated else 0 %}
+{% set stars = latestRating | int %}
+{% if lastFinished %}{% set readYear = lastFinished.end_date | humanReadableDate | getFullYear %}{% endif %}
 
 {# Other books by the first-listed author (excluding this one) #}
 {% set more = [] %}
@@ -59,16 +71,19 @@ layout: base.njk
 
       {% if description %}<p class="description">{{ description }}</p>{% endif %}
 
-      {% if published or publisher or page_count or isbn or start_date or end_date %}
+      {% if published or publisher or page_count or isbn or currentRead.start_date or lastFinished %}
       <dl class="facts">
         {% if published %}<dt>Published</dt><dd>{{ published | humanReadableDate | getFullYear }}</dd>{% endif %}
         {% if publisher %}<dt>Publisher</dt><dd>{{ publisher }}</dd>{% endif %}
         {% if page_count %}<dt>Pages</dt><dd>{{ page_count }}</dd>{% endif %}
         {% if isbn %}<dt>ISBN</dt><dd>{{ isbn }}</dd>{% endif %}
-        {% if start_date %}<dt>Started</dt><dd>{{ start_date | humanReadableDate }}</dd>{% endif %}
-        {% if end_date %}
-        <dt>Finished</dt>
-        <dd>{{ end_date | humanReadableDate }}<br /><a href="{{ ('/this-year/' ~ readYear ~ '/') | url }}">Everything I finished in {{ readYear }}</a></dd>
+        {% if currentRead.start_date %}<dt>Started</dt><dd>{{ currentRead.start_date | humanReadableDate }}</dd>{% endif %}
+        {% if lastFinished %}
+        <dt>{{ 'Finished' if currentRead.end_date else 'Last finished' }}</dt>
+        <dd>
+          {{ lastFinished.end_date | humanReadableDate }}{% if finished | length > 1 %} (read {{ finished | length }} times){% endif %}
+          <br /><a href="{{ ('/this-year/' ~ readYear ~ '/') | url }}">Everything I finished in {{ readYear }}</a>
+        </dd>
         {% endif %}
       </dl>
       {% endif %}
@@ -129,7 +144,7 @@ book:
   title: "{{ title }}"
   author: "{{ authorText | trim }}"
   publishedDate: "{{ published }}"
-  rating: "{{ rating or '0'}}"
+  rating: "{{ latestRating }}"
   url: "{{ buyUrl }}"
 ---
 </pre>

@@ -1,5 +1,12 @@
 <article class="shelf-cover border">
     {% set coverUrl = medium.coverUrl or medium.poster %}
+    {% if medium.history and medium.history | length %}
+      {% set reads = medium.history %}
+    {% else %}
+      {% set reads = [{ start_date: medium.start_date, end_date: medium.end_date, rating: medium.rating }] %}
+    {% endif %}
+    {% set rated = reads | selectattr("rating") %}
+    {% set latestRating = rated | last %}
 
     {% if coverUrl %}
     <img
@@ -13,7 +20,7 @@
     <div class="shelf-cover-overlay">
         <div class="top-meta">
             <div class="column-first" style="padding: 1ch;">
-                {% if medium.rating %}{{ medium.rating | asStars }}{% endif %}
+                {% if latestRating %}{{ latestRating.rating | asStars }}{% endif %}
             </div>
             <div class="column-last" style="padding: 1ch; margin-inline-start: auto;">
               {% if medium.owned -%}
@@ -32,16 +39,16 @@
             {% elif medium.type == 'series' %}
               ({{ medium.director }}, {{ medium.year }})
             {% elif medium.author %}
-              {% if medium.subtitle %}
-              <br/><em>{{ medium.subtitle }}</em>{% endif %}
-              <br /><a href="{{ ('/authors/' ~ (medium.author | slugify) ~ '/') | url }}">{{medium.author}}</a>
+              {% if medium.subtitle and medium.subtitle.length > 1 %}
+              <br/><em>{{ medium.subtitle }}</em><br/>{% endif %}
+              <a href="{{ ('/authors/' ~ (medium.author | slugify) ~ '/') | url }}">{{medium.author}}</a>
             {% else %}
               yer da wears crocs
             {% endif %}
             </p>
             <div class="button-group">
               {% if medium.bookshopUrl %}<a class="border" href="{{ medium.bookshopUrl }}">Buy a copy</a>{% endif %}
-              {% if medium.reviewUrl %}<a class="border" href="{{ reviewUrl }}">Read my review</a>{% endif %}
+              {% if medium.reviewUrl %}<a class="border" href="{{ medium.reviewUrl }}">Read my review</a>{% endif %}
               <a class="border" href="{{ path | url }}">View details</a>
             </div>
         </div>

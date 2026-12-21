@@ -5254,7 +5254,11 @@
       "shelf": "watched",
       "owned": false,
       "rating": null,
-      "watched": "2018-07-03T00:00:00.000Z",
+      "watched": [
+        "2009-10-24T00:00:00.000Z",
+        "2012-12-01T00:00:00.000Z",
+        "2018-07-03T00:00:00.000Z"
+      ],
       "poster": "https://image.tmdb.org/t/p/w500/5a9vaaLDAZTYjgfWIw7ZYhL1m1A.jpg"
     }
   },
@@ -6581,30 +6585,6 @@
       "rating": null,
       "watched": "2015-12-13T00:00:00.000Z",
       "poster": "https://image.tmdb.org/t/p/w500/uB3TxgdR73BECuqFobwuYZnXgGD.jpg"
-    }
-  },
-  {
-    "filename": "CBeebies Christmas Panto-2009.md",
-    "path": "src/Series/CBeebies Christmas Panto-2009.md",
-    "slug": "CBeebies Christmas Panto-2009",
-    "frontmatter": {
-      "type": "series",
-      "country": "Unknown",
-      "title": "CBeebies Christmas Panto",
-      "year": 2009,
-      "director": "Unknown",
-      "actors": [
-        "Unknown"
-      ],
-      "genre": [
-        "Unknown"
-      ],
-      "length": "2 seasons (2 episodes)",
-      "shelf": "watched",
-      "owned": false,
-      "rating": null,
-      "watched": "2025-02-22T00:00:00.000Z",
-      "poster": "No poster available"
     }
   },
   {

@@ -442,6 +442,36 @@
     }
   },
   {
+    "filename": "Womb-Benedek Fliegauf-2011.md",
+    "path": "src/Movies/Womb-Benedek Fliegauf-2011.md",
+    "slug": "Womb-Benedek Fliegauf-2011",
+    "frontmatter": {
+      "type": "movie",
+      "country": "Germany, Hungary, France",
+      "title": "Womb",
+      "year": 2011,
+      "director": "Benedek Fliegauf",
+      "actors": [
+        "Eva Green",
+        "Matt Smith",
+        "Lesley Manville"
+      ],
+      "genre": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "length": "111",
+      "shelf": "watched",
+      "owned": false,
+      "rating": 4,
+      "watched": [
+        "2011-02-13T00:00:00.000Z"
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWRmZGJjZmEtMjEzMi00NWJkLWJkNGQtZDE3YzY3YjdkOTUxXkEyXkFqcGc@.jpg"
+    }
+  },
+  {
     "filename": "Withnail and I-Bruce Robinson-1987.md",
     "path": "src/Movies/Withnail and I-Bruce Robinson-1987.md",
     "slug": "Withnail and I-Bruce Robinson-1987",
@@ -527,7 +557,8 @@
       "watched": [
         "1984-06-30T00:00:00.000Z",
         "2009-06-30T00:00:00.000Z",
-        "2011-06-30T00:00:00.000Z"
+        "2011-06-30T00:00:00.000Z",
+        "2026-12-05T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg"
     }
@@ -868,7 +899,8 @@
       "owned": true,
       "rating": 4,
       "watched": "2026-11-10T00:00:00.000Z",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjc4MDI2ZGUtOGZkNS00ZDFiLTllYTYtNGRmZDgxN2FiMjUzXkEyXkFqcGc@._V1_QL75_UY562_CR3, 0, 380, 562_.jpg"
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjc4MDI2ZGUtOGZkNS00ZDFiLTllYTYtNGRmZDgxN2FiMjUzXkEyXkFqcGc@.jpg",
+      "reviewUrl": "https://thomasrigby.com/posts/review-when-marnie-was-there-hiromasa-yonebayashi-2015/"
     }
   },
   {
@@ -5616,6 +5648,35 @@
     }
   },
   {
+    "filename": "The Lovely Bones-Peter Jackson-2010.md",
+    "path": "src/Movies/The Lovely Bones-Peter Jackson-2010.md",
+    "slug": "The Lovely Bones-Peter Jackson-2010",
+    "frontmatter": {
+      "type": "movie",
+      "country": "United Kingdom, New Zealand, United States",
+      "title": "The Lovely Bones",
+      "year": 2010,
+      "director": "Peter Jackson",
+      "actors": [
+        "Rachel Weisz",
+        "Mark Wahlberg",
+        "Saoirse Ronan"
+      ],
+      "genre": [
+        "Drama",
+        "Fantasy",
+        "Thriller"
+      ],
+      "length": "135",
+      "shelf": "watchlist",
+      "owned": true,
+      "rating": null,
+      "watched": [],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAwNDA1MTM2MF5BMl5BanBnXkFtZTcwMzg3NDcwMw@@.jpg",
+      "created": "2010-12-31T00:00:00.000Z"
+    }
+  },
+  {
     "filename": "The Love Bug-Robert Stevenson-1968.md",
     "path": "src/Movies/The Love Bug-Robert Stevenson-1968.md",
     "slug": "The Love Bug-Robert Stevenson-1968",
@@ -6900,7 +6961,7 @@
       "length": "1h 25m",
       "shelf": "watched",
       "owned": false,
-      "rating": null,
+      "rating": 3,
       "watched": [
         "2024-12-31T00:00:00.000Z"
       ],
@@ -8258,7 +8319,8 @@
       "genre": [
         "Adventure",
         "Family",
-        "Fantasy"
+        "Fantasy",
+        "talking-animals"
       ],
       "length": "2h 23m",
       "shelf": "watched",
@@ -8771,9 +8833,10 @@
       "length": "26m",
       "shelf": "watched",
       "owned": false,
-      "rating": null,
+      "rating": 2,
       "watched": [
-        "2024-12-02T00:00:00.000Z"
+        "2024-12-02T00:00:00.000Z",
+        "2026-12-07T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/er0Gth3Tr279hFq1xeKdYxhcleO.jpg"
     }
@@ -9686,6 +9749,47 @@
         "2024-08-11T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/hChFSATMxo9cDpDGl5iit5dx7yy.jpg"
+    }
+  },
+  {
+    "filename": "Steps-Alyce Tzue-2026.md",
+    "path": "src/Movies/Steps-Alyce Tzue-2026.md",
+    "slug": "Steps-Alyce Tzue-2026",
+    "frontmatter": {
+      "type": "movie",
+      "country": "US",
+      "title": "Steps",
+      "year": 2026,
+      "director": "Alyce Tzue",
+      "actors": [
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe",
+        "Young Mazino",
+        "Peter Dinklage",
+        "Bette Midler",
+        "Gwendoline Yeo",
+        "Matt Lowe",
+        "D'Arcy Carden",
+        "Matthew Waterson",
+        "Damian Priest"
+      ],
+      "genre": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "length": "",
+      "shelf": "watched",
+      "owned": false,
+      "rating": 5,
+      "watched": [
+        "2026-12-07T00:00:00.000Z"
+      ],
+      "poster": "https://www.pylcrow.com/wp-content/uploads/2026/11/steps-netflix-2026-movie-poster.jpg"
     }
   },
   {
@@ -11306,7 +11410,8 @@
       "genre": [
         "Animation",
         "Comedy",
-        "Family"
+        "Family",
+        "christmas"
       ],
       "length": 30,
       "shelf": "watched",
@@ -15737,6 +15842,35 @@
         "1996-10-04T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg"
+    }
+  },
+  {
+    "filename": "Night at the Museum-Shawn Levy-2006.md",
+    "path": "src/Movies/Night at the Museum-Shawn Levy-2006.md",
+    "slug": "Night at the Museum-Shawn Levy-2006",
+    "frontmatter": {
+      "type": "movie",
+      "country": "United States, United Kingdom",
+      "title": "Night at the Museum",
+      "year": 2006,
+      "director": "Shawn Levy",
+      "actors": [
+        "Ben Stiller",
+        "Carla Gugino",
+        "Ricky Gervais",
+        "Dick van Dyke"
+      ],
+      "genre": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "length": 108,
+      "shelf": "watched",
+      "owned": false,
+      "rating": 3,
+      "watched": "2026-12-06T00:00:00.000Z",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGMyYjYyZDAtNzRiZC00ZjRkLTkwYjktODkxODQzNTFiMTVmXkEyXkFqcGc@.jpg"
     }
   },
   {
@@ -20324,6 +20458,35 @@
     }
   },
   {
+    "filename": "In a Holidaze-Tiffany Paulsen-2026.md",
+    "path": "src/Movies/In a Holidaze-Tiffany Paulsen-2026.md",
+    "slug": "In a Holidaze-Tiffany Paulsen-2026",
+    "frontmatter": {
+      "type": "movie",
+      "country": "United States",
+      "title": "In a Holidaze",
+      "year": 2026,
+      "director": "Tiffany Paulsen",
+      "actors": [
+        "Rob Lowe",
+        "Maddie Ziegler",
+        "Graham Phillips"
+      ],
+      "genre": [
+        "comedy",
+        "romance",
+        "christmas"
+      ],
+      "length": "N/A",
+      "shelf": "watched",
+      "owned": false,
+      "rating": 5,
+      "watched": "2026-12-04T00:00:00.000Z",
+      "poster": "https://www.sweetyhigh.com/wp-content/uploads/2026/11/in-a-holidaze-112526-600x334.jpg",
+      "reviewUrl": "https://thomasrigby.com/posts/review-in-a-holidaze-tiffany-paulsen-2026/"
+    }
+  },
+  {
     "filename": "In Bruges-Martin McDonagh-2008.md",
     "path": "src/Movies/In Bruges-Martin McDonagh-2008.md",
     "slug": "In Bruges-Martin McDonagh-2008",
@@ -21945,6 +22108,38 @@
         "1995-09-14T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/qfx2EENW1sOpKNVKLzr7VOhlxkt.jpg"
+    }
+  },
+  {
+    "filename": "Guarding Stars-Elizabeth Allen Rosenbaum-2026.md",
+    "path": "src/Movies/Guarding Stars-Elizabeth Allen Rosenbaum-2026.md",
+    "slug": "Guarding Stars-Elizabeth Allen Rosenbaum-2026",
+    "frontmatter": {
+      "type": "movie",
+      "country": "US",
+      "title": "Guarding Stars",
+      "year": 2026,
+      "director": "Elizabeth Allen Rosenbaum",
+      "actors": [
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Rachael Ancheril"
+      ],
+      "genre": [
+        "Comedy",
+        "Romance",
+        "Christmas"
+      ],
+      "length": "",
+      "shelf": "watched",
+      "owned": true,
+      "rating": 5,
+      "watched": [
+        "2026-12-21T00:00:00.000Z"
+      ],
+      "poster": "https://cdn.moviefone.com/image-assets/1551025/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg?d=480x720&q=50"
     }
   },
   {
@@ -25315,6 +25510,34 @@
     }
   },
   {
+    "filename": "Dick Tracy-Warren Beatty-1990.md",
+    "path": "src/Movies/Dick Tracy-Warren Beatty-1990.md",
+    "slug": "Dick Tracy-Warren Beatty-1990",
+    "frontmatter": {
+      "type": "movie",
+      "country": "United States",
+      "title": "Dick Tracy",
+      "year": 1990,
+      "director": "Warren Beatty",
+      "actors": [
+        "Warren Beatty",
+        "Madonna",
+        "Al Pacino"
+      ],
+      "genre": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "length": 105,
+      "shelf": "watched",
+      "owned": false,
+      "rating": 5,
+      "watched": "1990-12-31T00:00:00.000Z",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDRmNmU2OGUtOWVjNC00NTI5LTg4ODQtNmY0NTNkY2ZhM2RkXkEyXkFqcGc@._V1_QL75_UX380_CR0, 0, 380, 562_.jpg"
+    }
+  },
+  {
     "filename": "Deviation_2012.md",
     "path": "src/Movies/Deviation_2012.md",
     "slug": "Deviation_2012",
@@ -26841,7 +27064,9 @@
         "Jesse Hutch"
       ],
       "genre": [
-        "Drama"
+        "Drama",
+        "romance",
+        "christmas"
       ],
       "length": "N/A",
       "shelf": "watched",
@@ -27294,6 +27519,46 @@
         "2025-12-17T00:00:00.000Z"
       ],
       "poster": "https://m.media-amazon.com/images/M/MV5BYmZiMTZlMzktOGMxYi00MGJhLWI4YTUtYTAwNTU5Y2UyMGNlXkEyXkFqcGc@._V1_SX300.jpg"
+    }
+  },
+  {
+    "filename": "Cbeebies Panto Treasure Island Christ Jarvis 2026.md",
+    "path": "src/Movies/Cbeebies Panto Treasure Island Christ Jarvis 2026.md",
+    "slug": "Cbeebies Panto Treasure Island Christ Jarvis 2026",
+    "frontmatter": {
+      "type": "movie",
+      "country": "United Kingdom",
+      "title": "CBeebies Panto: Treasure Island",
+      "year": 2026,
+      "director": "Chris Jarvis",
+      "actors": [
+        "Andrew Agnew",
+        "Warrick Brownlow-Pike",
+        "Jennie Dale",
+        "Andy Day",
+        "Philippe Dooley",
+        "Justin Fletcher",
+        "Rebecca Keatley",
+        "Julie Wilson Nimmo",
+        "Rhys Stephenson",
+        "George Webster"
+      ],
+      "genre": [
+        "Comedy",
+        "Theatre",
+        "Kids",
+        "Christmas",
+        "Family",
+        "Musical"
+      ],
+      "length": 66,
+      "shelf": "watched",
+      "owned": false,
+      "rating": 5,
+      "watched": [
+        "2026-12-06T00:00:00.000Z"
+      ],
+      "poster": "https://www.myvue.com/-/media/vuecinemas/img/import/82200bbf-44f1-4361-87f2-64da90d0ae7d_cbeebies-panto-2026-treasure-island_posters_cbeebies_treasure_i.png?rev=c78f26d3013a40d1b9c76aed8dd72b7c"
     }
   },
   {
@@ -27894,13 +28159,48 @@
     }
   },
   {
-    "filename": "CBeebies Peter Pan-Bridget Caldwell-2014.md",
-    "path": "src/Movies/CBeebies Peter Pan-Bridget Caldwell-2014.md",
-    "slug": "CBeebies Peter Pan-Bridget Caldwell-2014",
+    "filename": "CBeebies Panto Robin Hood-Geoff Coward-2023.md",
+    "path": "src/Movies/CBeebies Panto Robin Hood-Geoff Coward-2023.md",
+    "slug": "CBeebies Panto Robin Hood-Geoff Coward-2023",
+    "frontmatter": {
+      "type": "movie",
+      "country": "N/A",
+      "title": "CBeebies Panto: Robin Hood",
+      "year": 2023,
+      "director": "Geoff Coward",
+      "actors": [
+        "Justin Fletcher",
+        "Rhys Stephenson",
+        "Maddie Moate",
+        "Ben Faulks",
+        "Jennie Dale"
+      ],
+      "genre": [
+        "Comedy",
+        "Theatre",
+        "Kids",
+        "Christmas",
+        "Family",
+        "Musical"
+      ],
+      "length": "N/A",
+      "shelf": "watched",
+      "owned": false,
+      "rating": 3,
+      "watched": [
+        "2023-12-31T00:00:00.000Z"
+      ],
+      "poster": "https://media.themoviedb.org/t/p/w500/7qgw3fDVAjdIlRkvF7zZPOW8TuZ.jpg"
+    }
+  },
+  {
+    "filename": "CBeebies Panto Peter Pan-Bridget Caldwell-2014.md",
+    "path": "src/Movies/CBeebies Panto Peter Pan-Bridget Caldwell-2014.md",
+    "slug": "CBeebies Panto Peter Pan-Bridget Caldwell-2014",
     "frontmatter": {
       "type": "movie",
       "country": "United Kingdom",
-      "title": "CBeebies: Peter Pan",
+      "title": "CBeebies Panto: Peter Pan",
       "year": 2014,
       "director": "Bridget Caldwell",
       "actors": [
@@ -27921,11 +28221,11 @@
       "length": 35,
       "shelf": "watched",
       "owned": false,
-      "rating": null,
+      "rating": 4,
       "watched": [
         "2024-12-31T00:00:00.000Z"
       ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjFmNWVhNTAtZTVjZC00YTNjLWI4NGMtN2M0Zjc3OWFkZTA4XkEyXkFqcGdeQXVyODc2MjIxOTI@._V1_SX300.jpg"
+      "poster": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FM%2FMV5BNjJiMTE5NzQtMzgxMi00YTYwLThjMjUtMWY4NmRjZjM3ZWRmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg&f=1&nofb=1&ipt=03ce3826f25e9317a516707489c9d1d4a46222f22ac972114103308ce0e266db&ipo=images"
     }
   },
   {
@@ -27935,13 +28235,25 @@
     "frontmatter": {
       "type": "movie",
       "country": "United Kingdom",
-      "title": "CBeebies Panto Beauty and the Beast",
+      "title": "CBeebies Panto: Beauty and the Beast",
       "year": 2024,
       "director": "Anna Perowne",
       "actors": [
         "Warrick Brownlow-Pike",
         "Jennie Dale",
-        "Justin Fletcher"
+        "Justin Fletcher",
+        "Puja Panchkoty",
+        "Rhys Stephenson",
+        "Maddie Moate",
+        "Evie Pickerill",
+        "James Mackenzie",
+        "George Webster",
+        "Tyler Collins",
+        "Ben Cajee",
+        "Joanna Adeyinka-Burford",
+        "Nigel Clarke",
+        "Shini Muthukrishnan",
+        "Zack George"
       ],
       "genre": [
         "Comedy",
@@ -27959,39 +28271,6 @@
         "2024-12-31T00:00:00.000Z"
       ],
       "poster": "https://m.media-amazon.com/images/M/MV5BM2FmOTczNDQtOTMxOS00MmU3LTllYTEtYzk4ZDI2ZDIwOTgwXkEyXkFqcGc@._V1_SX300.jpg"
-    }
-  },
-  {
-    "filename": "CBeebies Panto 2023 Robin Hood-Geoff Coward-2023.md",
-    "path": "src/Movies/CBeebies Panto 2023 Robin Hood-Geoff Coward-2023.md",
-    "slug": "CBeebies Panto 2023 Robin Hood-Geoff Coward-2023",
-    "frontmatter": {
-      "type": "movie",
-      "country": "N/A",
-      "title": "CBeebies Panto 2023 Robin Hood",
-      "year": 2023,
-      "director": "Geoff Coward",
-      "actors": [
-        "Joanna Adeyinka-Burford",
-        "Warrick Brownlow-Pike",
-        "Nigel Clarke"
-      ],
-      "genre": [
-        "Comedy",
-        "Theatre",
-        "Kids",
-        "Christmas",
-        "Family",
-        "Musical"
-      ],
-      "length": "N/A",
-      "shelf": "watched",
-      "owned": false,
-      "rating": null,
-      "watched": [
-        "2023-12-31T00:00:00.000Z"
-      ],
-      "poster": "https://m.media-amazon.com/images/M/MV5BOWRlMWEyZmEtM2E1Ni00ZTgyLTg1ZDYtODg2YzBjMDIxZGJkXkEyXkFqcGdeQXVyMzY0MDU4ODM@._V1_SX300.jpg"
     }
   },
   {
@@ -30652,13 +30931,14 @@
         "Sheila McCarthy"
       ],
       "genre": [
-        "Science Fiction",
-        "Horror"
+        "sci-fi",
+        "Horror",
+        "body-horror"
       ],
       "length": "1h 50m",
       "shelf": "watched",
-      "owned": false,
-      "rating": null,
+      "owned": true,
+      "rating": 5,
       "watched": [
         "2012-10-12T00:00:00.000Z"
       ],
@@ -31694,6 +31974,35 @@
         "2019-01-29T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rLOk4z9zL1tTukIYV56P94aZXKk.jpg"
+    }
+  },
+  {
+    "filename": "A Dog's Perfect Christmas-Michael Damian-2026.md",
+    "path": "src/Movies/A Dog's Perfect Christmas-Michael Damian-2026.md",
+    "slug": "A Dog's Perfect Christmas-Michael Damian-2026",
+    "frontmatter": {
+      "type": "movie",
+      "country": "US",
+      "title": "A Dog's Perfect Christmas",
+      "year": 2026,
+      "director": "Michael Damian",
+      "actors": [
+        "Dennis Quaid",
+        "Milo Ventimiglia",
+        "Brooke Shields",
+        "Jennifer Love Hewitt"
+      ],
+      "genre": [
+        "Drama",
+        "Family",
+        "Christmas"
+      ],
+      "length": "",
+      "shelf": "watchlist",
+      "owned": false,
+      "rating": null,
+      "watched": [],
+      "poster": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/a-dog-s-perfect-christmas-poster.jpg?q=49&fit=contain&w=480&dpr=2"
     }
   },
   {

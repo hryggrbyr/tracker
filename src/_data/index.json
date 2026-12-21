@@ -1,6 +1,6 @@
 {
   "Books": {
-    "count": 778,
+    "count": 781,
     "items": [
       {
         "filename": "ecstasy three tales of chemical romance - irvine welsh.md",
@@ -2481,9 +2481,14 @@
         "slug": "The voyage of the Dawn Treader - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals",
+            "war",
+            "quest",
+            "bildungsroman"
           ],
-          "title": "The voyage of the Dawn Treader",
+          "title": "The Voyage of the Dawn Treader",
           "subtitle": "Chronicles of Narnia: Chronological order 5",
           "author": [
             "C. S. Lewis"
@@ -2516,9 +2521,14 @@
         "slug": "The silver chair - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals",
+            "war",
+            "quest",
+            "bildungsroman"
           ],
-          "title": "The silver chair",
+          "title": "The Silver Chair",
           "subtitle": "Chronicles of Narnia: Chronological order 6",
           "author": [
             "C. S. Lewis"
@@ -2582,9 +2592,14 @@
         "slug": "The magician's nephew - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals",
+            "war",
+            "quest",
+            "bildungsroman"
           ],
-          "title": "The magician's nephew",
+          "title": "The Magician's Nephew",
           "subtitle": "Chronicles of Narnia: Chronological order 1",
           "author": [
             "C. S. Lewis"
@@ -2649,7 +2664,9 @@
         "slug": "The horse and his boy - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals"
           ],
           "title": "The horse and his boy",
           "subtitle": "Chronicles of Narnia: Chronological order 3",
@@ -5998,8 +6015,8 @@
           "end_date": null,
           "rating": null,
           "recommended_by": {
-            "name": "Declan Byrd",
-            "url": "https://declanbyrd.co.uk/reading/9781399600491/"
+            "name": null,
+            "url": null
           },
           "created": "2023-02-27T00:00:00.000Z",
           "reviewUrl": null,
@@ -6728,6 +6745,39 @@
         }
       },
       {
+        "filename": "The Lovely Bones - Alice Sebold.md",
+        "path": "src/Books/The Lovely Bones - Alice Sebold.md",
+        "slug": "The Lovely Bones - Alice Sebold",
+        "frontmatter": {
+          "tags": [
+            "Fiction"
+          ],
+          "title": "The Lovely Bones",
+          "subtitle": "",
+          "author": [
+            "Alice Sebold"
+          ],
+          "publisher": "Pan Macmillan",
+          "published": "2009-01-01T00:00:00.000Z",
+          "page_count": 340,
+          "isbn": 9780330457729,
+          "description": "This is the tale of family, memory, love, and living told by 14-year-old Susie Salmon, who is already in heaven. Through the voice of a precocious teenage girl, Susie relates the awful events of her death and builds out of her family's grief a hopeful and joyful story.",
+          "coverUrl": "http://books.google.com/books/content?id=_nP0a1q4B8oC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "shelf": "to-read",
+          "owned": true,
+          "start_date": null,
+          "end_date": null,
+          "rating": 0,
+          "recommended_by": {
+            "name": null,
+            "url": null
+          },
+          "reviewUrl": "",
+          "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780330457729",
+          "created": "2010-12-31T18:17:52.000Z"
+        }
+      },
+      {
         "filename": "The Lottery - Shirley Jackson.md",
         "path": "src/Books/The Lottery - Shirley Jackson.md",
         "slug": "The Lottery - Shirley Jackson",
@@ -6878,7 +6928,12 @@
         "slug": "The Lion The Witch and The Wardrobe - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals",
+            "war",
+            "quest",
+            "bildungsroman"
           ],
           "title": "The Lion, the Witch and the Wardrobe",
           "subtitle": "Chronicles of Narnia: Chronological order 2",
@@ -7215,6 +7270,40 @@
           "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9781409036029",
           "created": "2026-04-04T22:36:01.000Z",
           "calibre_uuid": "9b12ab8b-b90a-4647-8e6e-f6c984015dfc"
+        }
+      },
+      {
+        "filename": "The Last Unicorn - Peter S Beagle.md",
+        "path": "src/Books/The Last Unicorn - Peter S Beagle.md",
+        "slug": "The Last Unicorn - Peter S Beagle",
+        "frontmatter": {
+          "tags": [
+            "fantasy",
+            "unicorns"
+          ],
+          "title": "The Last Unicorn",
+          "subtitle": "",
+          "author": [
+            "Peter S. Beagle"
+          ],
+          "publisher": "Ballantine Books",
+          "published": 1969,
+          "page_count": 248,
+          "isbn": 9780345028921,
+          "description": "Recounts the quest of the last unicorn, who leaves the protection of the enchanted forest to search for her own kind, and who is joined by schmedrick the Magician and Molly Grue in her search.",
+          "coverUrl": "https://i.pinimg.com/originals/b3/12/69/b31269542801ff26c240e5770ca22a09.jpg",
+          "shelf": "reading",
+          "owned": true,
+          "start_date": "2026-12-05T00:00:00.000Z",
+          "end_date": null,
+          "rating": 0,
+          "recommended_by": {
+            "name": "Veronique",
+            "url": "https://veronique.ink/monthly-recap-pages-in-my-journal-relationship-woes/"
+          },
+          "reviewUrl": "",
+          "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780345028921",
+          "created": "2026-12-05T23:06:27.000Z"
         }
       },
       {
@@ -7803,18 +7892,22 @@
         "path": "src/Books/The Invisible Life of Addie LaRue - V. E. Schwab.md",
         "slug": "The Invisible Life of Addie LaRue - V. E. Schwab",
         "frontmatter": {
-          "tags": [],
+          "tags": [
+            "fantasy",
+            "historical-fiction",
+            "romance"
+          ],
           "title": "The Invisible Life of Addie LaRue",
-          "subtitle": " ",
+          "subtitle": null,
           "author": [
             "V. E. Schwab"
           ],
-          "publisher": null,
-          "published": null,
-          "page_count": null,
-          "isbn": null,
-          "description": "",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "publisher": "Tor Books",
+          "published": "2020-10-06T00:00:00.000Z",
+          "page_count": 448,
+          "isbn": "9780765387561",
+          "description": "In 1714, a young woman in France makes a desperate bargain to escape an unwanted life and is cursed to be forgotten by everyone she meets. Three centuries later, in New York, she meets a man who remembers her.",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9780765387561-L.jpg",
           "shelf": "to-read",
           "owned": false,
           "start_date": null,
@@ -7826,7 +7919,7 @@
           },
           "created": "2023-12-21T00:00:00.000Z",
           "reviewUrl": null,
-          "bookshopUrl": null
+          "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=The%20Invisible%20Life%20of%20Addie%20LaRue%20V.%20E.%20Schwab"
         }
       },
       {
@@ -8285,6 +8378,39 @@
           "reviewUrl": null,
           "bookshopUrl": null,
           "calibre_uuid": "82513d48-10d4-4ec4-9929-771f4f1fc0d7"
+        }
+      },
+      {
+        "filename": "The Haunting of Hill House - Shirley Jackson.md",
+        "path": "src/Books/The Haunting of Hill House - Shirley Jackson.md",
+        "slug": "The Haunting of Hill House - Shirley Jackson",
+        "frontmatter": {
+          "tags": [
+            "Fiction"
+          ],
+          "title": "The Haunting of Hill House",
+          "subtitle": "",
+          "author": [
+            "Shirley Jackson"
+          ],
+          "publisher": "Penguin UK",
+          "published": "1959-10-01T00:00:00.000Z",
+          "page_count": 190,
+          "isbn": 9780141927541,
+          "description": "The best-known of Shirley Jackson's novels and a major inspiration for writers like Neil Gaiman and Stephen King as well as the hit Netflix series, The Haunting of Hill House is a chilling story of the power of fear 'Shirley Jackson's stories are among the most terrifying ever written' Donna Tartt Alone in the world, Eleanor is delighted to take up Dr Montague's invitation to spend a summer in the mysterious Hill House. Joining them are Theodora, an artistic 'sensitive', and Luke, heir to the house. But what begins as a light-hearted experiment is swiftly proven to be a trip into their darkest nightmares, and an investigation that one of their number may not survive. Twice filmed as The Haunting, and the inspiration for a 10-part Netflix series, The Haunting of Hill House is a powerful work of slow-burning psychological horror. 'An amazing writer ... If you haven't read her you have missed out on something marvellous' Neil Gaiman 'As nearly perfect a haunted-house tale as I have ever read' Stephen King 'The world of Shirley Jackson is eerie and unforgettable' A. M. Homes 'Shirley Jackson is one of those highly idiosyncratic, inimitable writers...whose work exerts an enduring spell' Joyce Carol Oates",
+          "coverUrl": "http://books.google.com/books/content?id=shamoNc-gg4C&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "shelf": "to-read",
+          "owned": true,
+          "start_date": null,
+          "end_date": null,
+          "rating": 0,
+          "recommended_by": {
+            "name": null,
+            "url": null
+          },
+          "reviewUrl": "",
+          "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780141927541",
+          "created": "2026-11-28T22:22:24.000Z"
         }
       },
       {
@@ -9556,12 +9682,12 @@
             "Susan Cooper"
           ],
           "publisher": "Margaret K. McElderry Books",
-          "published": "1973-04",
+          "published": "1973-04-01T00:00:00.000Z",
           "page_count": 348,
           "isbn": "9780689847868",
           "description": "On the Midwinter Day that is his eleventh birthday, Will Stanton discovers a special gift-- that he is the last of the Old Ones, immortals dedicated to keeping the world from domination by the forces of evil, the Dark. At once, he is plunged into a quest for the six magical Signs that will one day aid the Old Ones in the final battle between the Dark and the Light. And for the twelve days of Christmas, while the Dark is rising, life for Will is full of wonder, terror, and delight.",
           "coverUrl": "http://books.google.com/books/content?id=EiqUckhKnE4C&printsec=frontcover&img=1&zoom=1&source=gbs_api",
-          "shelf": "read",
+          "shelf": "reading",
           "owned": true,
           "start_date": "2025-10-05T00:00:00.000Z",
           "end_date": "2025-10-24T00:00:00.000Z",
@@ -9576,6 +9702,11 @@
               "start_date": "2025-10-05T00:00:00.000Z",
               "end_date": "2025-10-24T00:00:00.000Z",
               "rating": 4
+            },
+            {
+              "start_date": "2026-12-21T00:00:00.000Z",
+              "end_date": null,
+              "rating": null
             }
           ],
           "reviewUrl": "https://thomasrigby.com/posts/book-review-the-dark-is-rising-susan-cooper/",
@@ -9877,7 +10008,7 @@
           "title": "The City & The City",
           "subtitle": " ",
           "author": [
-            "China Miéville"
+            "China Mieville"
           ],
           "publisher": null,
           "published": null,
@@ -9907,30 +10038,32 @@
         "frontmatter": {
           "tags": [
             "crime",
-            "thriller"
+            "thriller",
+            "mystery",
+            "psychological-thriller"
           ],
           "title": "The Church of Dead Girls",
           "subtitle": "",
           "author": [
             "Stephen Dobyns"
           ],
-          "publisher": null,
-          "published": 1997,
+          "publisher": "Henry Holt and Company",
+          "published": "1997-06-01T00:00:00.000Z",
           "page_count": 388,
-          "isbn": 9780965654753,
-          "description": "",
-          "coverUrl": null,
+          "isbn": 9780805051049,
+          "description": "When three teenage girls vanish without a trace from the quiet town of Aurelius, New York, fear and paranoia grip the close-knit community. Narrated by high school biology teacher Frankling, the novel traces how suspicion corrodes friendships, turns neighbors against one another, and exposes dark secrets beneath the town's idyllic surface.",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9780805051049-L.jpg",
           "shelf": "read",
           "owned": true,
           "start_date": "2006-01-20T00:00:00.000Z",
           "end_date": "2006-01-30T00:00:00.000Z",
-          "rating": 0,
+          "rating": 4,
           "recommended_by": {
-            "name": null,
+            "name": "Jen",
             "url": null
           },
           "reviewUrl": "",
-          "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780965654753",
+          "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780805051049",
           "created": "2026-04-23T16:12:26.000Z"
         }
       },
@@ -14414,7 +14547,12 @@
         "slug": "Prince Caspian - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals",
+            "war",
+            "quest",
+            "bildungsroman"
           ],
           "title": "Prince Caspian",
           "subtitle": "Chronicles of Narnia: Chronological order 4",
@@ -16494,7 +16632,7 @@
         "frontmatter": {
           "tags": [],
           "title": "Mind's Eye",
-          "subtitle": null,
+          "subtitle": " ",
           "author": [
             "Nesser Hakan"
           ],
@@ -17757,7 +17895,12 @@
         "slug": "Last Battle - C. S. Lewis",
         "frontmatter": {
           "tags": [
-            "children's books"
+            "fantasy",
+            "parallel-worlds",
+            "talking-animals",
+            "war",
+            "quest",
+            "bildungsroman"
           ],
           "title": "Last Battle",
           "subtitle": "Chronicles of Narnia: Chronological order 7",
@@ -18671,6 +18814,41 @@
         }
       },
       {
+        "filename": "Im Afraid Youve Got Dragons - Peter S Beagle.md",
+        "path": "src/Books/Im Afraid Youve Got Dragons - Peter S Beagle.md",
+        "slug": "Im Afraid Youve Got Dragons - Peter S Beagle",
+        "frontmatter": {
+          "tags": [
+            "fantasy",
+            "comedy",
+            "dragons"
+          ],
+          "title": "I'm Afraid You've Got Dragons",
+          "subtitle": "",
+          "author": [
+            "Peter S. Beagle"
+          ],
+          "publisher": "Saga Press",
+          "published": "2024-05-14T00:00:00.000Z",
+          "page_count": 304,
+          "isbn": "9781668025284",
+          "description": "In the kingdom of Bellemontagne, dragons are treated as common household pests, and young exterminator Robert Thrax would rather pursue his dream of becoming a valet than keep catching them—until a crown prince, a princess, and a royal infestation change his plans.",
+          "coverUrl": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668025284/im-afraid-youve-got-dragons-9781668025284_lg.jpg",
+          "shelf": "to-read",
+          "owned": false,
+          "start_date": null,
+          "end_date": null,
+          "rating": null,
+          "recommended_by": {
+            "name": null,
+            "url": null
+          },
+          "created": "2024-11-28T00:00:00.000Z",
+          "reviewUrl": null,
+          "bookshopUrl": "https://uk.bookshop.org/p/books/i-m-afraid-you-ve-got-dragons-peter-s-beagle/7606346"
+        }
+      },
+      {
         "filename": "If Cats Disappeared From The World - Genki Kawamura.md",
         "path": "src/Books/If Cats Disappeared From The World - Genki Kawamura.md",
         "slug": "If Cats Disappeared From The World - Genki Kawamura",
@@ -18734,37 +18912,6 @@
           "reviewUrl": "",
           "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780002233231",
           "created": "2026-01-10T12:32:06.000Z"
-        }
-      },
-      {
-        "filename": "I'm Afraid You've Got Dragons - Peter S. Beagle.md",
-        "path": "src/Books/I'm Afraid You've Got Dragons - Peter S. Beagle.md",
-        "slug": "I'm Afraid You've Got Dragons - Peter S. Beagle",
-        "frontmatter": {
-          "tags": [],
-          "title": "I'm Afraid You've Got Dragons",
-          "subtitle": " ",
-          "author": [
-            "Peter S. Beagle"
-          ],
-          "publisher": null,
-          "published": null,
-          "page_count": null,
-          "isbn": null,
-          "description": "",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/OL50734539M-M.jpg",
-          "shelf": "to-read",
-          "owned": false,
-          "start_date": null,
-          "end_date": null,
-          "rating": null,
-          "recommended_by": {
-            "name": null,
-            "url": null
-          },
-          "created": "2024-11-28T00:00:00.000Z",
-          "reviewUrl": null,
-          "bookshopUrl": null
         }
       },
       {
@@ -20683,30 +20830,34 @@
         "path": "src/Books/Featherhood - Charlie Gilmour.md",
         "slug": "Featherhood - Charlie Gilmour",
         "frontmatter": {
-          "tags": [],
+          "tags": [
+            "Biography & Autobiography",
+            "Nature",
+            "Memoir"
+          ],
           "title": "Featherhood",
-          "subtitle": " ",
+          "subtitle": "A Memoir of Two Fathers and a Magpie",
           "author": [
             "Charlie Gilmour"
           ],
-          "publisher": null,
-          "published": null,
-          "page_count": null,
-          "isbn": null,
-          "description": "",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/OL30080350M-M.jpg",
+          "publisher": "Weidenfeld & Nicolson",
+          "published": "2020-08-27T00:00:00.000Z",
+          "page_count": 288,
+          "isbn": 9781474609470,
+          "description": "This is a story about birds and fathers. About the young magpie that fell from its nest in a Bermondsey junkyard into Charlie Gilmour's life – and swiftly changed it. Demanding worms around the clock, riffling through his wallet, sharing his baths and roosting in his hair, it is a story about change – from wild to tame; from sanity to madness; from life to death to birth; from freedom to captivity and back again, via an insane asylum, a prison and a magpie's nest.",
+          "coverUrl": "https://cdn.hachette.com.au/books/1320/9781474609487.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
           "end_date": null,
           "rating": null,
           "recommended_by": {
-            "name": null,
+            "name": "my wife",
             "url": null
           },
           "created": "2023-01-27T00:00:00.000Z",
           "reviewUrl": null,
-          "bookshopUrl": null
+          "bookshopUrl": "https://www.ebooks.com/en-gb/book/209544468/featherhood/charlie-gilmour/"
         }
       },
       {
@@ -24410,11 +24561,11 @@
           "isbn": null,
           "description": "**In the fifth book in the sensational, cozy Before the Coffee Gets Cold series translated from Japanese, the mysterious café where customers arrive hoping to travel back in time welcomes four new guests:**\r\n\n- The father who could not allow his daughter to get married\r\n- A woman who couldn't give Valentine's Day chocolates to her loved one\r\n- A boy who wants to show his smile to his divorced parents\r\n- A wife holding a child with no name . . .\r\n\nThey must follow the café's strict rules, however, and come back to the present before their coffee goes cold. Another moving and heartwarming tale from Toshikazu Kawaguchi, in *Before We Forget Kindness* our new visitors wish to go back into their past to move on their present, finding closure and comfort so they can embark on a beautiful future.",
           "coverUrl": "https://image.ebooks.com/cover/211446280.jpg?width=900&quality=85",
-          "shelf": "reading",
+          "shelf": "read",
           "owned": true,
           "start_date": "2026-11-17T00:00:00.000Z",
-          "end_date": null,
-          "rating": null,
+          "end_date": "2026-11-28T00:00:00.000Z",
+          "rating": 4,
           "recommended_by": {
             "name": null,
             "url": null
@@ -25255,18 +25406,21 @@
         "path": "src/Books/About a Boy - Nick Hornby.md",
         "slug": "About a Boy - Nick Hornby",
         "frontmatter": {
-          "tags": [],
+          "tags": [
+            "comedy",
+            "coming-of-age"
+          ],
           "title": "About a Boy",
-          "subtitle": " ",
+          "subtitle": "",
           "author": [
             "Nick Hornby"
           ],
-          "publisher": null,
-          "published": null,
-          "page_count": null,
-          "isbn": null,
-          "description": "",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "publisher": "Riverhead Books",
+          "published": "1998-05-01T00:00:00.000Z",
+          "page_count": 307,
+          "isbn": 9781573220873,
+          "description": "Will Freeman is thirty-six, hip, wealthy, and completely unencumbered by responsibility—until he invents an imaginary son to meet single mothers and ends up befriending Marcus, an awkward, eccentric twelve-year-old boy who turns Will's carefully curated life upside down.",
+          "coverUrl": "https://m.media-amazon.com/images/I/81TpkYFLnoL._SL1500_.jpg",
           "shelf": "to-read",
           "owned": false,
           "start_date": null,
@@ -25300,7 +25454,7 @@
           "page_count": null,
           "isbn": "0060280921",
           "description": "It Begins in the Most boring place in the world: Chickentown, U.S.A. There lives Candy Quackenbush, her heart bursting for some clue as to what her future might hold. When the answer comes, it’s not one she expects. Out of nowhere comes a wave, and Candy, led by a man called John Mischief (whose brothers live on the horns on his head), leaps into the surging waters and is carried away. Where? To the Abarat: a vast archipelago where every island is a different hour of the day, from The Great Head that sits in the mysterious twilight waters of Eight in the Evening, to the sunlit wonders of Three in the Afternoon, where dragons roam, to the dark terrors of Gorgossium, the island of Midnight, ruled over by the Prince of Midnight himself, Christopher Carrion. As Candy journeys from one amazing place to another, making fast friends and encountering treacherous foes—mechanical bugs and giant moths, miraculous cats and men made of mud, a murderous wizard and his terrified slave—she begins to realize something. She has been here before. Candy has a place in this extraordinary world: she is here to help save the Abarat from the dark forces that are stirring at its heart. Forces older than Time itself, and more evil than anything Candy has ever encountered. She’s a strange heroine, she knows. But this is a strange world. And in the Abarat, all things are possible.",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://pictures.abebooks.com/inventory/22770419017.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -25466,7 +25620,11 @@
         "path": "src/Books/A Song of Storm and Shadow - Stephanie A Cain.md",
         "slug": "A Song of Storm and Shadow - Stephanie A Cain",
         "frontmatter": {
-          "tags": [],
+          "tags": [
+            "pirates",
+            "magic",
+            "queer"
+          ],
           "title": "A Song of Storm and Shadow",
           "subtitle": " ",
           "author": [
@@ -25477,7 +25635,7 @@
           "page_count": null,
           "isbn": null,
           "description": "Privateer Arama Dzornaea, captain of the Dawn Star, must transport Crown Prince Vistaren of Amethir to meet his contracted bride, Princess Azmei of Tamnen. Arama worries her unwelcome attraction to General Lozarr Algot may cloud her judgement. Vistaren isn’t exactly thrilled about his upcoming marriage to a princess, since he likes men instead of women. Torn between duty and desire, he doesn’t know what to do. And Azmei doesn’t like the decision she’s facing: marry a stranger or let her kingdom’s war go on with no end in sight. With some who will stop at nothing to prevent the alliance, princess, pirate, and prince are sailing into a precarious situation, with an unruly stormwitch, mysterious witchery echoes, and assassins on their trail. There’s a storm on the horizon, and its shadow is growing to cover the whole world.",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://images.thenile.io/r1000/9781944774134.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -25498,7 +25656,11 @@
         "path": "src/Books/A Short History of the Irish Revolution, 1912 to 1927.md",
         "slug": "A Short History of the Irish Revolution, 1912 to 1927",
         "frontmatter": {
-          "tags": [],
+          "tags": [
+            "history",
+            "non-fiction",
+            "ireland"
+          ],
           "title": "A Short History of the Irish Revolution, 1912 to 1927",
           "subtitle": " ",
           "author": [
@@ -25509,7 +25671,7 @@
           "page_count": null,
           "isbn": "9780717163717",
           "description": "The Irish revolution began with the Ulster crisis of 1912 followed by the Irish Nationalist Party securing the passage of the Home Rule Act in 1914. By then, however, the Great War had broken out: the Act was suspended for the duration of the war, with the violent Ulster opposition to it still unresolved.\n But the war changed everything. Over thirty thousand Irish troops died. A radical nationalist minority rebelled against British rule at Easter 1916, an event that established itself as the foundation date of a new, more assertive nationalism. In 1918 Sinn Féin supplanted the old Nationalist party and formed its own assembly in Dublin. At the same time the IRA began an armed campaign against British Rule.\n By 1922, Britain had withdrawn from twenty-six of the thirty-two counties of Ireland which now constituted the Irish Free State. The Ulster problem had, however, never been resolved. The result was partition and the establishment of two states on the...",
-          "coverUrl": null,
+          "coverUrl": "https://hive.dmmserver.com/media/640/97807171/9780717140831.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -25588,7 +25750,7 @@
             "name": null,
             "url": null
           },
-          "reviewUrl": "",
+          "reviewUrl": "https://thomasrigby.com/posts/book-review-a-sea-of-unspoken-things-adrienne-young/",
           "bookshopUrl": "https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780593598726",
           "created": "2025-06-14T00:00:00.000Z",
           "calibre_uuid": "cceb958c-a722-42b3-adb5-148c960ffa52"
@@ -25811,7 +25973,7 @@
           "page_count": null,
           "isbn": "9780553274868",
           "description": "SUMMARY:\n6, C.S. Lewis, a confirmed bachelor, married Joy Davidman, an American poet with two small children. After four brief, intensely happy years, Lewis found himself alone again, and inconsolable. To defend himself against the loss of belief in God, Lewis wrote this journal, an eloquent statement of rediscovered faith. In it he freely confesses his doubts, his rage, and his awareness of human frailty. In it he finds again the way back to life.",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://covers.openlibrary.org/b/id/9184521-L.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -25832,18 +25994,23 @@
         "path": "src/Books/A Gathering of Shadows (A Darker Shade of Magic 2).md",
         "slug": "A Gathering of Shadows (A Darker Shade of Magic 2)",
         "frontmatter": {
-          "tags": [],
-          "title": "A Gathering of Shadows (A Darker Shade of Magic 2)",
-          "subtitle": " ",
+          "tags": [
+            "fantasy",
+            "magic",
+            "parallel-worlds",
+            "pirates"
+          ],
+          "title": "A Gathering of Shadows",
+          "subtitle": "A Darker Shade of Magic 2",
           "author": [
             "V. E. Schwab"
           ],
           "publisher": "Titan Books Ltd",
-          "published": "1842-07-15T00:00:00.000Z",
-          "page_count": null,
-          "isbn": null,
-          "description": "",
-          "coverUrl": null,
+          "published": "2016-02-23T00:00:00.000Z",
+          "page_count": 512,
+          "isbn": "9781783295401",
+          "description": "Four months after the perilous confrontation in White London, Kell is plagued by nightmares of the dark magic he nearly unleashed and haunted by memories of Delilah Bard. While Kell struggles with his lingering connection to Red London's royal family, Lila has taken to the high seas aboard a pirate vessel, determined to master her newly discovered magical abilities.\n\nAs Red London prepares to host the Element Games—a prestigious international tournament of magic—celebrations hide a growing threat. In the shadows of the neighboring worlds, a fallen city begins to stir once more, forcing old allies and reluctant heroes to confront an awakening darkness before it consumes every London.",
+          "coverUrl": "https://www.knjizare-vulkan.rs/files/images/slike_proizvoda/376222.jpg.webp",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -25855,7 +26022,7 @@
           },
           "created": "2026-10-20T00:00:00.000Z",
           "reviewUrl": null,
-          "bookshopUrl": null,
+          "bookshopUrl": "https://www.ebooks.com/en-gb/book/210924719/a-gathering-of-shadows/v-e-schwab/",
           "calibre_uuid": "f2a4da72-1869-4f16-bb1e-a03091b66859"
         }
       },
@@ -25906,28 +26073,28 @@
             "england"
           ],
           "title": "A Flight of Thieves",
-          "subtitle": " ",
+          "subtitle": null,
           "author": [
             "David Bridger"
           ],
           "publisher": null,
           "published": "2019-07-27T00:00:00.000Z",
           "page_count": null,
-          "isbn": null,
-          "description": "",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "isbn": "9781786453471",
+          "description": "In a dangerous world of isolated, steam-powered, island communities, a thousand years after Earth's apocalyptic flood, Princess Victoria and her robot mentor King Henry recruit a ragtag band of airship adventurers to help her fight the military traitors who intend to murder her family and enslave the kingdom.\n\nVictoria has spent all of her sixteen years in a secluded palace on Ben Nevis Island under the protection of King Henry, one of the three original robots programmed by the ancient ancestors to rule the flooded planet Earth. She’s safe there, but her family and their intelligent clockwork servants treat her like the tomboy child she used to be—and sometimes still is. She yearns to fly away in one of the great steam-driven iron airships to see the world.\n\nIt seems too good to be true when Henry asks Victoria to board the Royal Airship Elizabeth, with him disguised as her robot footman, and fly over the sea to meet the Lord of Ireland. Victoria jumps at the chance for an adventure, and they take to the skies together.\n\nBut the world is a dangerous place. Air pirates prowl trade routes, and slaver fleets cross the oceans to raid unprotected islands. The Royal Navy is building up to a war, and Henry’s old friend, the Lord of Ireland, is accused of giving safe harbor to pirates. Victoria and Henry must overcome them all in order to make their way home to a kingdom that might not still be standing.",
+          "coverUrl": "https://www.beatentrackpublishing.com/images/book_covers/DavidBridger_AFlightofThieves.jpg",
           "shelf": "read",
           "owned": true,
           "start_date": "2024-10-13T00:00:00.000Z",
           "end_date": "2024-10-17T00:00:00.000Z",
-          "rating": null,
+          "rating": 4,
           "recommended_by": {
             "name": null,
             "url": null
           },
           "created": "2024-10-18T00:00:00.000Z",
-          "reviewUrl": null,
-          "bookshopUrl": null,
+          "reviewUrl": "https://thomasrigby.com/posts/book-review-a-flight-of-thieves-david-bridger/",
+          "bookshopUrl": "https://www.beatentrackpublishing.com/?n1=publications&id=380",
           "calibre_uuid": "560c0fc1-525c-4780-aa42-bc1568209372"
         }
       },
@@ -26120,8 +26287,7 @@
             "police",
             "mystery",
             "crime",
-            "thriller",
-            null
+            "thriller"
           ],
           "title": "A Conspiracy of Faith",
           "subtitle": "Department Q (US) 3",
@@ -26133,7 +26299,7 @@
           "page_count": null,
           "isbn": "9781101624210",
           "description": "The New York Times and # 1 international bestselling author Jussi Adler-Olsen returns with another shocking cold case in his exhilarating Department Q series. \n\nDetective Carl Mørck holds in his hands a bottle that contains old and decayed message, written in blood. It is a cry for help from two young brothers, tied and bound in a boathouse by the sea. Could it be real? Who are these boys, and why weren’t they reported missing? Could they possibly still be alive?\n\nCarl’s investigation will force him to cross paths with a woman stuck in a desperate marriage- her husband refuses to tell her where he goes, what he does, how long he will be away. For days on end she waits, and when he returns she must endure his wants, his moods, his threats. But enough is enough. She will find out the truth, no matter the cost to her husband—or to herself.\n\nCarl and his colleagues Assad and Rose must use all of their resources to uncover the horrifying truth in this heart-pounding Nordic thriller from the #1 international bestselling author Jussi Adler-Olsen. \n\nReview\nPraise for A Conspiracy of Faith\n\n“A shattering parable of honest individuals caught up in the corruption of our times.”\n— Publishers Weekly (starred review)\n\n\"VERDICT Adler-Olsen's cast might seem like stock crime-fiction characters at first glance - the curmudgeonly detective, the flighty secretary, the suspiciously resourceful assistant - but in his hands they are unpredictable and entertaining. This series has enough twists to captivate contemporary mystery readers and enough substance and background to entertain readers with historical and literary tastes.\"\n—Library Journal (starred review)\n\n“[T]his mix of offbeat departmental politics, puzzling clues, and pulse pounding pursuit delivers the goods.”\n—Booklist \nPraise for The Absent One:\n\n“Adler-Olsen, Denmark’s leading crime fiction author, outdoes his outstanding debut, The Keeper of Lost Causes, with his second Department Q novel.” —Publishers Weekly (starred review)\n\n“Adler-Olsen has created a wonderful addition to the detective fiction genre in his sleuth….While the book can be read as a stand-alone novel, readers will be unable to resist seeking out and devouring the first and subsequent series titles.” — Library Journal  (starred review)\n\nPraise for The Keeper of Lost Causes:\n\n“The pages fly by as the twisty puzzle unfolds. Stieg Larsson fans will be delighted.” —Publishers Weekly (starred review)\n“[An] absorbing psychological thriller.”  — Library Journal (starred review)\n“Comparisons [to Stieg Larsson] are inevitable and, while he may lack a Salander, Adler-Olsen’s prose is superior to Larsson’s, his tortures are less discomfiting, and he has a sense of humor.”— Booklist (starred review)\n“Plan on putting everything else in your life on hold if you pick up this book.” — The Oregonian \nAbout the Author\nJUSSI ADLER-OLSEN is Denmark's #1 crime writer and a New York Times bestseller. His books routinely top the bestseller lists in Europe, and he's won many prestigious Nordic crime-writing awards, including the Glass Key Award—also won by Henning Mankell, Jo Nesbø, Stieg Larsson, and Peter Høeg. He lives in Denmark.",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://thebookstore.ca/cdn/shop/files/a-conspiracy-of-faith-a-department-q-novel-6548949.webp?v=1766676547&width=1445",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -26201,7 +26367,7 @@
           "page_count": null,
           "isbn": "9780440240426",
           "description": "SUMMARY:\nThis poignant novel explores how a unilateral decision can change a life.Two things are hard for Joel Gustafson to cope with: not knowing why, and not being able to do anything about it. Joel’s father was once a sailor who lived by the sea. Joel’s mother once lived with them. Joel’s father abandoned the sea. Joel’s mother abandoned Joel and his father. While looking out his window one night, Joel sees a lonely dog on the street. Joel spots the animal again and begins sneaking out night after night, trying to find it. During these nocturnal outings, Joel discovers aspects of life he has never imagined. And then one night he discovers that his father’s bed, too, is empty.As Joel investigates his father’s mysterious absences and continues to search for the dog, he discovers his own inner strength and learns about adult disappointments and needs.",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://cdn.kobo.com/book-images/ba661424-6f01-4cfa-a7e2-733f4d6fb729/353/569/90/False/a-bridge-to-the-stars-1.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -26270,7 +26436,7 @@
           "page_count": null,
           "isbn": "9781440517181",
           "description": "Forget about shamrocks, leprechauns, and all that blarney, 101 Things You Didn't Know About Irish History dispels the myths and tells the true stories of the Irish. Inside, you'll learn about about: Lives of the ancient Celts until the British invasionsFamous Irish including Michael Collins, Charles Parnell-and Bono!The Potato Famine and Immigration (were there really gangs of New York?)Irish music and danceFolklore, faeries, and leprechauns Complete with a Irish language primer and pronunciation guide, 101 Things You Didn't Know About Irish History is an informative reference for anyone who loves the Irish!",
-          "coverUrl": null,
+          "coverUrl": "https://i.ebayimg.com/images/g/pJIAAOSwv1FkJ7J4/s-l400.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -26292,7 +26458,9 @@
         "slug": "'48 - James Herbert",
         "frontmatter": {
           "tags": [
-            "horror"
+            "horror",
+            "historical-fiction",
+            "war"
           ],
           "title": "'48",
           "subtitle": "",
@@ -26304,7 +26472,7 @@
           "page_count": null,
           "isbn": "9780061057816",
           "description": "SUMMARY:\nJames Herbert transcends the horror medium with '48, a blistering tale of post-World War II London overrun with fear and blood. Delivering not only terrifying imagery, but pulse-pounding action and historical adventure, it is destined to become a classic.It is a London Too Terrifying to Imagine. Already crippled by the relentless Nazi bombing, this once-beautiful city has been depopulated by a hideous blood plague unleashed in the final convulsive collapse of the German regime. Now, human vampires wander the rubble-strewn streets, desperately searching for the only thing that can cure them...But not all survivors have been afflicted, and Hoke -- a lone hero accompanied only by his trusty dog and bitter memories -- is relentlessly pursued for the clean blood that courses through his veins. Yet his flight soon takes on a different meaning as he saves two women and a former German soldier. Banding together, they flee into the city's underground tunnels where an unexpected betrayal that delivers them right into the hands of their deadly adversaries prompts Hoke to take a stand against these monsters once and for all.\"With '48, James Herbert delivers another triumphant thriller that blends two-fisted action with the supernatural\". -- Douglas E. Winter",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://m.media-amazon.com/images/I/61AGJYOB5CL._SL1433_.jpg",
           "shelf": "to-read",
           "owned": true,
           "start_date": null,
@@ -26339,14 +26507,14 @@
           "page_count": null,
           "isbn": null,
           "description": "",
-          "coverUrl": "https://covers.openlibrary.org/b/olid/-M.jpg",
+          "coverUrl": "https://ecsmedia.pl/c/git-commit-murder-b-iext173529769.jpg",
           "shelf": "to-read",
           "owned": false,
           "start_date": null,
           "end_date": null,
           "rating": null,
           "recommended_by": {
-            "name": null,
+            "name": "Terence Eden",
             "url": null
           },
           "created": "2024-10-19T00:00:00.000Z",
@@ -26357,7 +26525,7 @@
     ]
   },
   "Movies": {
-    "count": 1035,
+    "count": 1044,
     "items": [
       {
         "filename": "eXistenZ-David Cronenberg-1999.md",
@@ -26802,6 +26970,36 @@
         }
       },
       {
+        "filename": "Womb-Benedek Fliegauf-2011.md",
+        "path": "src/Movies/Womb-Benedek Fliegauf-2011.md",
+        "slug": "Womb-Benedek Fliegauf-2011",
+        "frontmatter": {
+          "type": "movie",
+          "country": "Germany, Hungary, France",
+          "title": "Womb",
+          "year": 2011,
+          "director": "Benedek Fliegauf",
+          "actors": [
+            "Eva Green",
+            "Matt Smith",
+            "Lesley Manville"
+          ],
+          "genre": [
+            "Drama",
+            "Romance",
+            "Sci-Fi"
+          ],
+          "length": "111",
+          "shelf": "watched",
+          "owned": false,
+          "rating": 4,
+          "watched": [
+            "2011-02-13T00:00:00.000Z"
+          ],
+          "poster": "https://m.media-amazon.com/images/M/MV5BYWRmZGJjZmEtMjEzMi00NWJkLWJkNGQtZDE3YzY3YjdkOTUxXkEyXkFqcGc@.jpg"
+        }
+      },
+      {
         "filename": "Withnail and I-Bruce Robinson-1987.md",
         "path": "src/Movies/Withnail and I-Bruce Robinson-1987.md",
         "slug": "Withnail and I-Bruce Robinson-1987",
@@ -26887,7 +27085,8 @@
           "watched": [
             "1984-06-30T00:00:00.000Z",
             "2009-06-30T00:00:00.000Z",
-            "2011-06-30T00:00:00.000Z"
+            "2011-06-30T00:00:00.000Z",
+            "2026-12-05T00:00:00.000Z"
           ],
           "poster": "https://image.tmdb.org/t/p/w500/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg"
         }
@@ -27228,7 +27427,8 @@
           "owned": true,
           "rating": 4,
           "watched": "2026-11-10T00:00:00.000Z",
-          "poster": "https://m.media-amazon.com/images/M/MV5BMjc4MDI2ZGUtOGZkNS00ZDFiLTllYTYtNGRmZDgxN2FiMjUzXkEyXkFqcGc@._V1_QL75_UY562_CR3, 0, 380, 562_.jpg"
+          "poster": "https://m.media-amazon.com/images/M/MV5BMjc4MDI2ZGUtOGZkNS00ZDFiLTllYTYtNGRmZDgxN2FiMjUzXkEyXkFqcGc@.jpg",
+          "reviewUrl": "https://thomasrigby.com/posts/review-when-marnie-was-there-hiromasa-yonebayashi-2015/"
         }
       },
       {
@@ -31976,6 +32176,35 @@
         }
       },
       {
+        "filename": "The Lovely Bones-Peter Jackson-2010.md",
+        "path": "src/Movies/The Lovely Bones-Peter Jackson-2010.md",
+        "slug": "The Lovely Bones-Peter Jackson-2010",
+        "frontmatter": {
+          "type": "movie",
+          "country": "United Kingdom, New Zealand, United States",
+          "title": "The Lovely Bones",
+          "year": 2010,
+          "director": "Peter Jackson",
+          "actors": [
+            "Rachel Weisz",
+            "Mark Wahlberg",
+            "Saoirse Ronan"
+          ],
+          "genre": [
+            "Drama",
+            "Fantasy",
+            "Thriller"
+          ],
+          "length": "135",
+          "shelf": "watchlist",
+          "owned": true,
+          "rating": null,
+          "watched": [],
+          "poster": "https://m.media-amazon.com/images/M/MV5BMjAwNDA1MTM2MF5BMl5BanBnXkFtZTcwMzg3NDcwMw@@.jpg",
+          "created": "2010-12-31T00:00:00.000Z"
+        }
+      },
+      {
         "filename": "The Love Bug-Robert Stevenson-1968.md",
         "path": "src/Movies/The Love Bug-Robert Stevenson-1968.md",
         "slug": "The Love Bug-Robert Stevenson-1968",
@@ -33260,7 +33489,7 @@
           "length": "1h 25m",
           "shelf": "watched",
           "owned": false,
-          "rating": null,
+          "rating": 3,
           "watched": [
             "2024-12-31T00:00:00.000Z"
           ],
@@ -34618,7 +34847,8 @@
           "genre": [
             "Adventure",
             "Family",
-            "Fantasy"
+            "Fantasy",
+            "talking-animals"
           ],
           "length": "2h 23m",
           "shelf": "watched",
@@ -35131,9 +35361,10 @@
           "length": "26m",
           "shelf": "watched",
           "owned": false,
-          "rating": null,
+          "rating": 2,
           "watched": [
-            "2024-12-02T00:00:00.000Z"
+            "2024-12-02T00:00:00.000Z",
+            "2026-12-07T00:00:00.000Z"
           ],
           "poster": "https://image.tmdb.org/t/p/w500/er0Gth3Tr279hFq1xeKdYxhcleO.jpg"
         }
@@ -36046,6 +36277,47 @@
             "2024-08-11T00:00:00.000Z"
           ],
           "poster": "https://image.tmdb.org/t/p/w500/hChFSATMxo9cDpDGl5iit5dx7yy.jpg"
+        }
+      },
+      {
+        "filename": "Steps-Alyce Tzue-2026.md",
+        "path": "src/Movies/Steps-Alyce Tzue-2026.md",
+        "slug": "Steps-Alyce Tzue-2026",
+        "frontmatter": {
+          "type": "movie",
+          "country": "US",
+          "title": "Steps",
+          "year": 2026,
+          "director": "Alyce Tzue",
+          "actors": [
+            "Ali Wong",
+            "Amanda Seyfried",
+            "Stephanie Hsu",
+            "Nikki Glaser",
+            "Daniel Radcliffe",
+            "Young Mazino",
+            "Peter Dinklage",
+            "Bette Midler",
+            "Gwendoline Yeo",
+            "Matt Lowe",
+            "D'Arcy Carden",
+            "Matthew Waterson",
+            "Damian Priest"
+          ],
+          "genre": [
+            "Animation",
+            "Comedy",
+            "Family",
+            "Fantasy"
+          ],
+          "length": "",
+          "shelf": "watched",
+          "owned": false,
+          "rating": 5,
+          "watched": [
+            "2026-12-07T00:00:00.000Z"
+          ],
+          "poster": "https://www.pylcrow.com/wp-content/uploads/2026/11/steps-netflix-2026-movie-poster.jpg"
         }
       },
       {
@@ -37666,7 +37938,8 @@
           "genre": [
             "Animation",
             "Comedy",
-            "Family"
+            "Family",
+            "christmas"
           ],
           "length": 30,
           "shelf": "watched",
@@ -42097,6 +42370,35 @@
             "1996-10-04T00:00:00.000Z"
           ],
           "poster": "https://image.tmdb.org/t/p/w500/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg"
+        }
+      },
+      {
+        "filename": "Night at the Museum-Shawn Levy-2006.md",
+        "path": "src/Movies/Night at the Museum-Shawn Levy-2006.md",
+        "slug": "Night at the Museum-Shawn Levy-2006",
+        "frontmatter": {
+          "type": "movie",
+          "country": "United States, United Kingdom",
+          "title": "Night at the Museum",
+          "year": 2006,
+          "director": "Shawn Levy",
+          "actors": [
+            "Ben Stiller",
+            "Carla Gugino",
+            "Ricky Gervais",
+            "Dick van Dyke"
+          ],
+          "genre": [
+            "Adventure",
+            "Comedy",
+            "Family"
+          ],
+          "length": 108,
+          "shelf": "watched",
+          "owned": false,
+          "rating": 3,
+          "watched": "2026-12-06T00:00:00.000Z",
+          "poster": "https://m.media-amazon.com/images/M/MV5BNGMyYjYyZDAtNzRiZC00ZjRkLTkwYjktODkxODQzNTFiMTVmXkEyXkFqcGc@.jpg"
         }
       },
       {
@@ -46684,6 +46986,35 @@
         }
       },
       {
+        "filename": "In a Holidaze-Tiffany Paulsen-2026.md",
+        "path": "src/Movies/In a Holidaze-Tiffany Paulsen-2026.md",
+        "slug": "In a Holidaze-Tiffany Paulsen-2026",
+        "frontmatter": {
+          "type": "movie",
+          "country": "United States",
+          "title": "In a Holidaze",
+          "year": 2026,
+          "director": "Tiffany Paulsen",
+          "actors": [
+            "Rob Lowe",
+            "Maddie Ziegler",
+            "Graham Phillips"
+          ],
+          "genre": [
+            "comedy",
+            "romance",
+            "christmas"
+          ],
+          "length": "N/A",
+          "shelf": "watched",
+          "owned": false,
+          "rating": 5,
+          "watched": "2026-12-04T00:00:00.000Z",
+          "poster": "https://www.sweetyhigh.com/wp-content/uploads/2026/11/in-a-holidaze-112526-600x334.jpg",
+          "reviewUrl": "https://thomasrigby.com/posts/review-in-a-holidaze-tiffany-paulsen-2026/"
+        }
+      },
+      {
         "filename": "In Bruges-Martin McDonagh-2008.md",
         "path": "src/Movies/In Bruges-Martin McDonagh-2008.md",
         "slug": "In Bruges-Martin McDonagh-2008",
@@ -48305,6 +48636,38 @@
             "1995-09-14T00:00:00.000Z"
           ],
           "poster": "https://image.tmdb.org/t/p/w500/qfx2EENW1sOpKNVKLzr7VOhlxkt.jpg"
+        }
+      },
+      {
+        "filename": "Guarding Stars-Elizabeth Allen Rosenbaum-2026.md",
+        "path": "src/Movies/Guarding Stars-Elizabeth Allen Rosenbaum-2026.md",
+        "slug": "Guarding Stars-Elizabeth Allen Rosenbaum-2026",
+        "frontmatter": {
+          "type": "movie",
+          "country": "US",
+          "title": "Guarding Stars",
+          "year": 2026,
+          "director": "Elizabeth Allen Rosenbaum",
+          "actors": [
+            "Leighton Meester",
+            "Jared Padalecki",
+            "Andie MacDowell",
+            "Noah LaLonde",
+            "Rachael Ancheril"
+          ],
+          "genre": [
+            "Comedy",
+            "Romance",
+            "Christmas"
+          ],
+          "length": "",
+          "shelf": "watched",
+          "owned": true,
+          "rating": 5,
+          "watched": [
+            "2026-12-21T00:00:00.000Z"
+          ],
+          "poster": "https://cdn.moviefone.com/image-assets/1551025/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg?d=480x720&q=50"
         }
       },
       {
@@ -51675,6 +52038,34 @@
         }
       },
       {
+        "filename": "Dick Tracy-Warren Beatty-1990.md",
+        "path": "src/Movies/Dick Tracy-Warren Beatty-1990.md",
+        "slug": "Dick Tracy-Warren Beatty-1990",
+        "frontmatter": {
+          "type": "movie",
+          "country": "United States",
+          "title": "Dick Tracy",
+          "year": 1990,
+          "director": "Warren Beatty",
+          "actors": [
+            "Warren Beatty",
+            "Madonna",
+            "Al Pacino"
+          ],
+          "genre": [
+            "Action",
+            "Comedy",
+            "Crime"
+          ],
+          "length": 105,
+          "shelf": "watched",
+          "owned": false,
+          "rating": 5,
+          "watched": "1990-12-31T00:00:00.000Z",
+          "poster": "https://m.media-amazon.com/images/M/MV5BZDRmNmU2OGUtOWVjNC00NTI5LTg4ODQtNmY0NTNkY2ZhM2RkXkEyXkFqcGc@._V1_QL75_UX380_CR0, 0, 380, 562_.jpg"
+        }
+      },
+      {
         "filename": "Deviation_2012.md",
         "path": "src/Movies/Deviation_2012.md",
         "slug": "Deviation_2012",
@@ -53201,7 +53592,9 @@
             "Jesse Hutch"
           ],
           "genre": [
-            "Drama"
+            "Drama",
+            "romance",
+            "christmas"
           ],
           "length": "N/A",
           "shelf": "watched",
@@ -53654,6 +54047,46 @@
             "2025-12-17T00:00:00.000Z"
           ],
           "poster": "https://m.media-amazon.com/images/M/MV5BYmZiMTZlMzktOGMxYi00MGJhLWI4YTUtYTAwNTU5Y2UyMGNlXkEyXkFqcGc@._V1_SX300.jpg"
+        }
+      },
+      {
+        "filename": "Cbeebies Panto Treasure Island Christ Jarvis 2026.md",
+        "path": "src/Movies/Cbeebies Panto Treasure Island Christ Jarvis 2026.md",
+        "slug": "Cbeebies Panto Treasure Island Christ Jarvis 2026",
+        "frontmatter": {
+          "type": "movie",
+          "country": "United Kingdom",
+          "title": "CBeebies Panto: Treasure Island",
+          "year": 2026,
+          "director": "Chris Jarvis",
+          "actors": [
+            "Andrew Agnew",
+            "Warrick Brownlow-Pike",
+            "Jennie Dale",
+            "Andy Day",
+            "Philippe Dooley",
+            "Justin Fletcher",
+            "Rebecca Keatley",
+            "Julie Wilson Nimmo",
+            "Rhys Stephenson",
+            "George Webster"
+          ],
+          "genre": [
+            "Comedy",
+            "Theatre",
+            "Kids",
+            "Christmas",
+            "Family",
+            "Musical"
+          ],
+          "length": 66,
+          "shelf": "watched",
+          "owned": false,
+          "rating": 5,
+          "watched": [
+            "2026-12-06T00:00:00.000Z"
+          ],
+          "poster": "https://www.myvue.com/-/media/vuecinemas/img/import/82200bbf-44f1-4361-87f2-64da90d0ae7d_cbeebies-panto-2026-treasure-island_posters_cbeebies_treasure_i.png?rev=c78f26d3013a40d1b9c76aed8dd72b7c"
         }
       },
       {
@@ -54254,13 +54687,48 @@
         }
       },
       {
-        "filename": "CBeebies Peter Pan-Bridget Caldwell-2014.md",
-        "path": "src/Movies/CBeebies Peter Pan-Bridget Caldwell-2014.md",
-        "slug": "CBeebies Peter Pan-Bridget Caldwell-2014",
+        "filename": "CBeebies Panto Robin Hood-Geoff Coward-2023.md",
+        "path": "src/Movies/CBeebies Panto Robin Hood-Geoff Coward-2023.md",
+        "slug": "CBeebies Panto Robin Hood-Geoff Coward-2023",
+        "frontmatter": {
+          "type": "movie",
+          "country": "N/A",
+          "title": "CBeebies Panto: Robin Hood",
+          "year": 2023,
+          "director": "Geoff Coward",
+          "actors": [
+            "Justin Fletcher",
+            "Rhys Stephenson",
+            "Maddie Moate",
+            "Ben Faulks",
+            "Jennie Dale"
+          ],
+          "genre": [
+            "Comedy",
+            "Theatre",
+            "Kids",
+            "Christmas",
+            "Family",
+            "Musical"
+          ],
+          "length": "N/A",
+          "shelf": "watched",
+          "owned": false,
+          "rating": 3,
+          "watched": [
+            "2023-12-31T00:00:00.000Z"
+          ],
+          "poster": "https://media.themoviedb.org/t/p/w500/7qgw3fDVAjdIlRkvF7zZPOW8TuZ.jpg"
+        }
+      },
+      {
+        "filename": "CBeebies Panto Peter Pan-Bridget Caldwell-2014.md",
+        "path": "src/Movies/CBeebies Panto Peter Pan-Bridget Caldwell-2014.md",
+        "slug": "CBeebies Panto Peter Pan-Bridget Caldwell-2014",
         "frontmatter": {
           "type": "movie",
           "country": "United Kingdom",
-          "title": "CBeebies: Peter Pan",
+          "title": "CBeebies Panto: Peter Pan",
           "year": 2014,
           "director": "Bridget Caldwell",
           "actors": [
@@ -54281,11 +54749,11 @@
           "length": 35,
           "shelf": "watched",
           "owned": false,
-          "rating": null,
+          "rating": 4,
           "watched": [
             "2024-12-31T00:00:00.000Z"
           ],
-          "poster": "https://m.media-amazon.com/images/M/MV5BNjFmNWVhNTAtZTVjZC00YTNjLWI4NGMtN2M0Zjc3OWFkZTA4XkEyXkFqcGdeQXVyODc2MjIxOTI@._V1_SX300.jpg"
+          "poster": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FM%2FMV5BNjJiMTE5NzQtMzgxMi00YTYwLThjMjUtMWY4NmRjZjM3ZWRmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg&f=1&nofb=1&ipt=03ce3826f25e9317a516707489c9d1d4a46222f22ac972114103308ce0e266db&ipo=images"
         }
       },
       {
@@ -54295,13 +54763,25 @@
         "frontmatter": {
           "type": "movie",
           "country": "United Kingdom",
-          "title": "CBeebies Panto Beauty and the Beast",
+          "title": "CBeebies Panto: Beauty and the Beast",
           "year": 2024,
           "director": "Anna Perowne",
           "actors": [
             "Warrick Brownlow-Pike",
             "Jennie Dale",
-            "Justin Fletcher"
+            "Justin Fletcher",
+            "Puja Panchkoty",
+            "Rhys Stephenson",
+            "Maddie Moate",
+            "Evie Pickerill",
+            "James Mackenzie",
+            "George Webster",
+            "Tyler Collins",
+            "Ben Cajee",
+            "Joanna Adeyinka-Burford",
+            "Nigel Clarke",
+            "Shini Muthukrishnan",
+            "Zack George"
           ],
           "genre": [
             "Comedy",
@@ -54319,39 +54799,6 @@
             "2024-12-31T00:00:00.000Z"
           ],
           "poster": "https://m.media-amazon.com/images/M/MV5BM2FmOTczNDQtOTMxOS00MmU3LTllYTEtYzk4ZDI2ZDIwOTgwXkEyXkFqcGc@._V1_SX300.jpg"
-        }
-      },
-      {
-        "filename": "CBeebies Panto 2023 Robin Hood-Geoff Coward-2023.md",
-        "path": "src/Movies/CBeebies Panto 2023 Robin Hood-Geoff Coward-2023.md",
-        "slug": "CBeebies Panto 2023 Robin Hood-Geoff Coward-2023",
-        "frontmatter": {
-          "type": "movie",
-          "country": "N/A",
-          "title": "CBeebies Panto 2023 Robin Hood",
-          "year": 2023,
-          "director": "Geoff Coward",
-          "actors": [
-            "Joanna Adeyinka-Burford",
-            "Warrick Brownlow-Pike",
-            "Nigel Clarke"
-          ],
-          "genre": [
-            "Comedy",
-            "Theatre",
-            "Kids",
-            "Christmas",
-            "Family",
-            "Musical"
-          ],
-          "length": "N/A",
-          "shelf": "watched",
-          "owned": false,
-          "rating": null,
-          "watched": [
-            "2023-12-31T00:00:00.000Z"
-          ],
-          "poster": "https://m.media-amazon.com/images/M/MV5BOWRlMWEyZmEtM2E1Ni00ZTgyLTg1ZDYtODg2YzBjMDIxZGJkXkEyXkFqcGdeQXVyMzY0MDU4ODM@._V1_SX300.jpg"
         }
       },
       {
@@ -57012,13 +57459,14 @@
             "Sheila McCarthy"
           ],
           "genre": [
-            "Science Fiction",
-            "Horror"
+            "sci-fi",
+            "Horror",
+            "body-horror"
           ],
           "length": "1h 50m",
           "shelf": "watched",
-          "owned": false,
-          "rating": null,
+          "owned": true,
+          "rating": 5,
           "watched": [
             "2012-10-12T00:00:00.000Z"
           ],
@@ -58057,6 +58505,35 @@
         }
       },
       {
+        "filename": "A Dog's Perfect Christmas-Michael Damian-2026.md",
+        "path": "src/Movies/A Dog's Perfect Christmas-Michael Damian-2026.md",
+        "slug": "A Dog's Perfect Christmas-Michael Damian-2026",
+        "frontmatter": {
+          "type": "movie",
+          "country": "US",
+          "title": "A Dog's Perfect Christmas",
+          "year": 2026,
+          "director": "Michael Damian",
+          "actors": [
+            "Dennis Quaid",
+            "Milo Ventimiglia",
+            "Brooke Shields",
+            "Jennifer Love Hewitt"
+          ],
+          "genre": [
+            "Drama",
+            "Family",
+            "Christmas"
+          ],
+          "length": "",
+          "shelf": "watchlist",
+          "owned": false,
+          "rating": null,
+          "watched": [],
+          "poster": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/a-dog-s-perfect-christmas-poster.jpg?q=49&fit=contain&w=480&dpr=2"
+        }
+      },
+      {
         "filename": "A Cock and Bull Story-Michael Winterbottom-2005.md",
         "path": "src/Movies/A Cock and Bull Story-Michael Winterbottom-2005.md",
         "slug": "A Cock and Bull Story-Michael Winterbottom-2005",
@@ -58658,7 +59135,7 @@
     ]
   },
   "Series": {
-    "count": 273,
+    "count": 272,
     "items": [
       {
         "filename": "aka Charlie Sheen-2025.md",
@@ -63915,7 +64392,11 @@
           "shelf": "watched",
           "owned": false,
           "rating": null,
-          "watched": "2018-07-03T00:00:00.000Z",
+          "watched": [
+            "2009-10-24T00:00:00.000Z",
+            "2012-12-01T00:00:00.000Z",
+            "2018-07-03T00:00:00.000Z"
+          ],
           "poster": "https://image.tmdb.org/t/p/w500/5a9vaaLDAZTYjgfWIw7ZYhL1m1A.jpg"
         }
       },
@@ -65242,30 +65723,6 @@
           "rating": null,
           "watched": "2015-12-13T00:00:00.000Z",
           "poster": "https://image.tmdb.org/t/p/w500/uB3TxgdR73BECuqFobwuYZnXgGD.jpg"
-        }
-      },
-      {
-        "filename": "CBeebies Christmas Panto-2009.md",
-        "path": "src/Series/CBeebies Christmas Panto-2009.md",
-        "slug": "CBeebies Christmas Panto-2009",
-        "frontmatter": {
-          "type": "series",
-          "country": "Unknown",
-          "title": "CBeebies Christmas Panto",
-          "year": 2009,
-          "director": "Unknown",
-          "actors": [
-            "Unknown"
-          ],
-          "genre": [
-            "Unknown"
-          ],
-          "length": "2 seasons (2 episodes)",
-          "shelf": "watched",
-          "owned": false,
-          "rating": null,
-          "watched": "2025-02-22T00:00:00.000Z",
-          "poster": "No poster available"
         }
       },
       {

@@ -1,4 +1,5 @@
 const slugify = require("slugify");
+const { finishedReads } = require("./src/lib/reads.js");
 
 const pathPrefix = process.env.NODE_ENV === "production" ? "/tracker/" : "/";
 
@@ -114,9 +115,11 @@ module.exports = function (eleventyConfig) {
 
     for (const item of items || []) {
       const d = item.data;
-      if (d.shelf === "read") {
-        const m = monthOf(latestWatched(d.end_date));
-        if (m !== null) by.books.values[m]++;
+      if (!d.type) {
+        for (const read of finishedReads(d)) {
+          const m = monthOf(read.end_date);
+          if (m !== null) by.books.values[m]++;
+        }
       } else if (d.type === "movie" || d.type === "series") {
         const m = monthOf(watchedLatest(d.watched));
         if (m === null) continue;
@@ -151,10 +154,11 @@ module.exports = function (eleventyConfig) {
       labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
     };
   });
-  eleventyConfig.addFilter("topCounts", (items, field, limit = 10, shelf = "read") => {
+  eleventyConfig.addFilter("topCounts", (items, field, limit = 10) => {
     const counts = new Map();
     for (const item of items || []) {
-      if (item.data.shelf !== shelf) continue;
+      if (item.data.type) continue; // books only
+      if (!finishedReads(item.data).length) continue;
       const raw = item.data[field];
       if (!raw) continue;
       for (const v of Array.isArray(raw) ? raw : [raw]) {
@@ -217,29 +221,41 @@ module.exports = function (eleventyConfig) {
 
   const groupByYear = (items, shelf) => {
     const byYear = {};
-    items
-      .filter((x) => shelf.includes(x.data.shelf))
-      .forEach((item) => {
-        const date = watchedLatest(item.data.watched) || item.data.end_date;
+    items.forEach((item) => {
+      const d = item.data;
+      if (d.type) {
+        // Movies and series: one entry per item, keyed on latest watched date
+        if (!shelf.includes(d.shelf)) return;
+        const date = watchedLatest(d.watched);
+        if (!date) return;
         const year = date.getFullYear();
-        if (!byYear[year]) {
-          byYear[year] = [];
-        }
-        byYear[year].push(item);
-      });
+        (byYear[year] = byYear[year] || []).push(item);
+        return;
+      }
+      // Books: one entry per finished read (history or top-level fields)
+      for (const read of finishedReads(d)) {
+        const year = read.end_date.getFullYear();
+        const readItem = {
+          data: { ...d, end_date: read.end_date, rating: read.rating },
+          url: item.url,
+          inputPath: item.inputPath,
+          fileSlug: item.fileSlug,
+          page: item.page,
+        };
+        (byYear[year] = byYear[year] || []).push(readItem);
+      }
+    });
 
     // Sort items within each year by the appropriate date field
     Object.keys(byYear).forEach((year) => {
       byYear[year].sort((a, b) => {
-        const dateA = a.data.shelf === "read" ? a.data.end_date : watchedLatest(a.data.watched);
-        const dateB = b.data.shelf === "read" ? b.data.end_date : watchedLatest(b.data.watched);
+        const dateA = a.data.type ? watchedLatest(a.data.watched) : a.data.end_date;
+        const dateB = b.data.type ? watchedLatest(b.data.watched) : b.data.end_date;
         return dateA - dateB; // Oldest first
       });
     });
 
-    // Return only 5 most recent years
     return Object.entries(byYear).sort((a, b) => b[0] - a[0]); // Sort by year descending
-    //.slice(0, 10);
   };
   eleventyConfig.addCollection("media", (collectionApi) =>
     collectionApi.getFilteredByGlob([

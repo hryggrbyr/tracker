@@ -7,8 +7,17 @@ eleventyComputed:
   permalink: "/authors/{{ author.slug }}/"
   title: "{{ author.name }}"
 ---
+{% set bio = authorBios[author.slug] %}
 <h1>{{ author.name }}</h1>
 <p>{{ author.books | length }} book{% if author.books | length != 1 %}s{% endif %} on this site.</p>
+
+{% if bio %}
+<section class="flow" style="--flow-gap: 1lh;">
+  <h3>About</h3>
+  <p>{{ bio.extract }}</p>
+  {% if bio.url %}<p><a href="{{ bio.url }}" rel="noopener">Wikipedia</a></p>{% endif %}
+</section>
+{% endif %}
 
 <section class="flow" style="--flow-gap: 1lh;">
   <h3>Books</h3>
