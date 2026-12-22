@@ -9,7 +9,7 @@ layout: "base.njk"
     <h3>Books</h3>
     <div class="grid">
     {% for book in Books | reverse %}
-        {% if book.frontmatter | hasUnfinishedRead %}
+        {% if book.frontmatter.shelf != 'stopped-reading' and book.frontmatter | hasUnfinishedRead %}
         {% set medium = book.frontmatter %}
         {% set slug = book.slug | slugify %}
         {% set path = "/books/" ~ slug %}
