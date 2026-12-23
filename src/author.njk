@@ -8,18 +8,37 @@ eleventyComputed:
   title: "{{ author.name }}"
 ---
 {% set bio = authorBios[author.slug] %}
-<h1>{{ author.name }}</h1>
-<p>{{ author.books | length }} book{% if author.books | length != 1 %}s{% endif %} on this site.</p>
+{% set thumbnail = bio.thumbnail if bio else '' %}
 
-{% if bio %}
-<section class="flow" style="--flow-gap: 1lh;">
-  <h3>About</h3>
-  <p>{{ bio.extract }}</p>
-  {% if bio.url %}<p><a href="{{ bio.url }}" rel="noopener">Wikipedia</a></p>{% endif %}
-</section>
-{% endif %}
+<div class="detail-shell">
+  <div class="detail">
 
-<section class="flow" style="--flow-gap: 1lh;">
+    {# Image first in the DOM: above the copy on mobile, on the right (row-reverse) on wide screens #}
+    {% if thumbnail %}
+    <div class="column detail-media border" style="--cover: url('{{ thumbnail }}')">
+      <figure>
+        <img src="{{ thumbnail }}" alt="Portrait of {{ author.name }}" width="400" height="600">
+      </figure>
+    </div>
+    {% endif %}
+
+    <div class="detail-copy flow" style="--flow-gap: 1.5lh;">
+      <h1>{{ author.name }}</h1>
+      <p>{{ author.books | length }} book{% if author.books | length != 1 %}s{% endif %} on this site.</p>
+
+      {% if bio and bio.extract %}
+      <section class="flow" style="--flow-gap: 1lh;">
+        <h3>About</h3>
+        <p>{{ bio.extract }}</p>
+        {% if bio.url %}<p><a href="{{ bio.url }}" rel="noopener">Wikipedia</a></p>{% endif %}
+      </section>
+      {% endif %}
+    </div>
+
+  </div>
+</div>
+
+<section class="flow" style="--flow-gap: 1lh; margin-block-start: 3lh;">
   <h3>Books</h3>
   <div class="grid">
   {% for book in author.books %}
@@ -30,3 +49,49 @@ eleventyComputed:
   {% endfor %}
   </div>
 </section>
+
+<style>
+.detail-shell { container-type: inline-size; }
+
+.detail {
+  display: flex;
+  flex-direction: column;   /* mobile: thumbnail above copy */
+  gap: 2lh;
+}
+
+.detail-media {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 1lh;
+}
+.detail-media::before {            /* blurred thumbnail as the panel's atmosphere */
+  content: "";
+  position: absolute;
+  inset: -2rem;
+  z-index: -1;
+  background: var(--cover) center / cover;
+  filter: blur(28px) brightness(0.55) saturate(1.2);
+}
+.detail-media img {
+  width: 100%;
+  height: auto;
+  max-height: 70dvh;
+  box-shadow: 0 1rem 2rem var(--shadow), 0 0 0 1px var(--border);
+}
+
+.detail-copy { min-width: 0; }
+.detail-copy h1 { text-align: start; }
+
+/* ---- Wide: thumbnail on the right, docked while the copy scrolls ---- */
+@container (min-width: 52rem) {
+  .detail { flex-direction: row-reverse; align-items: flex-start; }
+  .detail-media {
+    flex: 0 0 40%;
+    position: sticky;
+    top: 1rem;
+  }
+  .detail-media img { max-height: calc(100dvh - 2rem - 2lh); }
+  .detail-copy { flex: 1 1 0; }
+}
+</style>

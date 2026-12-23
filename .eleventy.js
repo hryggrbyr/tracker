@@ -120,10 +120,10 @@ module.exports = function (eleventyConfig) {
     for (const item of items || []) {
       const d = item.data;
       if (!d.type) {
-        for (const read of finishedReads(d)) {
-          const m = monthOf(read.end_date);
-          if (m !== null) by.books.values[m]++;
-        }
+        // mediaByYear already expands history into one item per read, so the
+        // item's own end_date is the relevant read's date.
+        const m = monthOf(d.end_date);
+        if (m !== null) by.books.values[m]++;
       } else if (d.type === "movie" || d.type === "series") {
         const m = monthOf(watchedLatest(d.watched));
         if (m === null) continue;

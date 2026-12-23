@@ -3,9 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -25,6 +26,8 @@ jobs:
     steps:
     - name: Checkout
       uses: actions/checkout@v4
+      with:
+        ref: main
 
     - name: Setup Node.js
       uses: actions/setup-node@v4
@@ -35,8 +38,45 @@ jobs:
     - name: Install dependencies
       run: npm ci
 
+    - name: Move stray root files into src/
+      run: |
+        set -euo pipefail
+        moved=0
+        for dir in Books Movies Series; do
+          if [ -d "$dir" ]; then
+            for f in "$dir"/*; do
+              if [ -f "$f" ]; then
+                dest="src/$dir/$(basename "$f")"
+                mkdir -p "src/$dir"
+                mv -f "$f" "$dest"
+                echo "Moved $f -> $dest"
+                moved=$((moved + 1))
+              else
+                echo "Skipping non-file: $f"
+              fi
+            done
+            rmdir "$dir" 2>/dev/null || echo "Root folder '$dir' not empty; leaving it"
+          fi
+        done
+        if [ "$moved" -eq 0 ]; then
+          echo "No stray root files found; nothing to move"
+        fi
+
     - name: Build site (JSON + Eleventy + copy JSON)
       run: node build.js
+      env:
+        AUTHOR_BIOS_FETCH: "1"
+
+    - name: Save new author bios
+      run: |
+        [ -f src/_data/author-bios.json ] || exit 0
+        git add -f src/_data/author-bios.json
+        if ! git diff --staged --quiet; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update author bios cache"
+          git push || echo "::warning::Could not push bios cache; will retry next run"
+        fi
 
     - name: Check deployed files
       run: |

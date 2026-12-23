@@ -1,6 +1,6 @@
 // authorBios.js
 // Global data file: fetches a short Wikipedia bio for each author and caches
-// the results in .cache/author-bios.json (1-year TTL). Bios for dead authors
+// the results in src/_data/author-bios.json (1-year TTL). Bios for dead authors
 // and other stable figures don't change, so we cache aggressively and reuse
 // stale cache entries if the network is unavailable.
 //
@@ -14,7 +14,7 @@ const glob = require("glob");
 const matter = require("gray-matter");
 const { getAuthors } = require("../lib/authors.js");
 
-const CACHE_DIR = path.join(process.cwd(), ".cache");
+const CACHE_DIR = path.join(process.cwd(), "src/_data");
 const CACHE_FILE = path.join(CACHE_DIR, "author-bios.json");
 const TTL_MS = 365 * 24 * 60 * 60 * 1000; // 1 year
 const FAILURE_TTL_MS = 24 * 60 * 60 * 1000; // 1 day for network failures
