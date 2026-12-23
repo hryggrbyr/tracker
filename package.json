@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "npx @11ty/eleventy --serve",
-    "build": "node build.js",
+    "build": "node build.js --fetch-bios",
     "dev": "NODE_ENV=development node build.js --generate-only && npm run start",
     "generate-data": "node build.js",
     "dev:watch": "concurrently \"npm run generate-data:watch\" \"npm run start\"",

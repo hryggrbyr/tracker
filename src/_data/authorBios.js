@@ -1,12 +1,12 @@
 // authorBios.js
-// Global data file: fetches a short Wikipedia bio for each author and caches
+// Global data file: fetches a short bio for each author and caches
 // the results in src/_data/author-bios.json (1-year TTL). Bios for dead authors
 // and other stable figures don't change, so we cache aggressively and reuse
 // stale cache entries if the network is unavailable.
 //
-// Requests are rate-limited (small concurrency + delay between requests) and
-// retry with exponential backoff, honouring Retry-After, to stay within
-// Wikipedia's fair-use limits.
+// Wikipedia is the primary source; Open Library is the fallback when Wikipedia
+// has no bio. Requests are rate-limited (small concurrency + delay between
+// requests) and made without retries, to keep CI builds fast.
 
 const fs = require("fs");
 const path = require("path");
@@ -154,6 +154,50 @@ async function runLimited(items, limit, delayMs, fn) {
   await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
 }
 
+const OL_HEADERS = { "user-agent": "tracker-site/1.0 (https://thomasrigby.com)" };
+let olQueue = Promise.resolve();
+
+// one Open Library request per second, even with several workers
+async function olJson(url) {
+  const turn = olQueue;
+  olQueue = turn.then(() => sleep(1000));
+  await turn;
+  const res = await fetch(url, { headers: OL_HEADERS, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`Open Library HTTP ${res.status}`);
+  return res.json();
+}
+
+async function fetchOpenLibraryBio(name) {
+  const search = await olJson(
+    `https://openlibrary.org/search/authors.json?q=${encodeURIComponent(name)}`,
+  );
+  const match = search.docs?.find((d) => d.name.toLowerCase() === name.toLowerCase());
+  if (!match) return null;
+  const id = match.key.replace("/authors/", "");
+  const author = await olJson(`https://openlibrary.org/authors/${id}.json`);
+  const extract = typeof author.bio === "string" ? author.bio : author.bio?.value;
+  if (!extract) return null;
+  const photo = author.photos?.find((p) => p > 0);
+  return {
+    extract,
+    url: `https://openlibrary.org/authors/${id}`,
+    thumbnail: photo ? `https://covers.openlibrary.org/a/id/${photo}-M.jpg` : null,
+  };
+}
+
+// Single Wikipedia attempt (no retries — this runs in CI), then Open Library.
+// If both fail, note it and return null so the build continues.
+async function fetchAnyBio(name) {
+  try {
+    return await fetchBio(name);
+  } catch (wikiError) {
+    const bio = await fetchOpenLibraryBio(name).catch(() => null);
+    if (bio) return bio;
+    console.warn(`[authorBios] "${name}": Wikipedia and Open Library both failed (${wikiError.message})`);
+    return null;
+  }
+}
+
 module.exports = async function () {
   // The fetch only runs when explicitly enabled via the --fetch-bios CLI flag
   // (propagated as AUTHOR_BIOS_FETCH=1) or the AUTHOR_BIOS_FETCH env var.
@@ -190,7 +234,7 @@ module.exports = async function () {
     let bio = null;
     let notFound = false;
     try {
-      bio = await fetchBioWithRetry(author.name);
+      bio = await fetchAnyBio(author.name);
     } catch (e) {
       if (e instanceof NotFoundError) {
         notFound = true;
