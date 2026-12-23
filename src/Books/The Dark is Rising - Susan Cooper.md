@@ -29,8 +29,8 @@ history:
     end_date: 2025-10-24
     rating: 4
   - start_date: 2026-12-21
-    end_date:
-    rating:
+    end_date: 2026-12-23
+    rating: 4
 reviewUrl: https://thomasrigby.com/posts/book-review-the-dark-is-rising-susan-cooper/
 bookshopUrl: https://www.ebooks.com/en-gb/searchapp/searchresults.net?term=9780689847868
 recommended_by:
