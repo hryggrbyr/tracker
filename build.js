@@ -4,6 +4,7 @@
 //   npm run generate-data          → generate JSON once
 //   npm run generate-data:watch   → regenerate on .md changes (requires nodemon)
 //   npm run dev                   → generate + serve (one-time)
+//   node build.js --fetch-bios    → also fetch author bios from Wikipedia (default: cache only)
 
 const fs = require("fs");
 const path = require("path");
@@ -105,12 +106,18 @@ function generateJsonFiles() {
 }
 
 // Step 2: Build 11ty site
-function build11tySite() {
+function build11tySite(fetchBios) {
   console.log("🏗️  Building 11ty site...");
   try {
+    const env = { ...process.env, NODE_ENV: process.env.NODE_ENV || "production" };
+    if (fetchBios) {
+      env.AUTHOR_BIOS_FETCH = "1";
+    } else {
+      delete env.AUTHOR_BIOS_FETCH;
+    }
     execSync("npx @11ty/eleventy", {
       stdio: "inherit",
-      env: { ...process.env, NODE_ENV: process.env.NODE_ENV || "production" },
+      env,
     });
     console.log("✅ 11ty build completed\n");
   } catch (error) {
@@ -156,6 +163,7 @@ function copyJsonFiles() {
 function main() {
   const args = process.argv.slice(2);
   const generateOnly = args.includes("--generate-only");
+  const fetchBios = args.includes("--fetch-bios");
 
   try {
     generateJsonFiles();
@@ -165,7 +173,7 @@ function main() {
       return;
     }
 
-    build11tySite();
+    build11tySite(fetchBios);
     copyJsonFiles();
 
     console.log("🎉 Build completed successfully!");

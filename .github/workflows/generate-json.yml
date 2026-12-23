@@ -38,6 +38,26 @@ jobs:
     - name: Build site (JSON + Eleventy + copy JSON)
       run: node build.js
 
+    - name: Check deployed files
+      run: |
+        set -e
+        # Fail if any Movies/Books/Series files are stray at the repo root —
+        # they must live under src/Movies, src/Books, src/Series.
+        for dir in Movies Books Series; do
+          if [ -e "$dir" ]; then
+            echo "::error::Stray '$dir' at repo root — move it to src/$dir"
+            exit 1
+          fi
+        done
+        # Verify the deployed JSON feeds exist.
+        for f in Books.json Movies.json Series.json; do
+          if [ ! -f "public/$f" ]; then
+            echo "::error::Missing deployed file public/$f"
+            exit 1
+          fi
+        done
+        echo "Deployed files OK"
+
     - name: Setup Pages
       uses: actions/configure-pages@v4
 

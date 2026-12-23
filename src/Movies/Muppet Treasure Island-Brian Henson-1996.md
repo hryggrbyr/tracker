@@ -21,6 +21,7 @@ owned: false
 rating:
 watched:
   - 1996-02-16
+  - 2026-12-23
 poster: https://image.tmdb.org/t/p/w500/8UL6EcZGO1ssD60azzOtUPjnOZI.jpg
 ---
 

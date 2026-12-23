@@ -16396,7 +16396,8 @@
       "owned": false,
       "rating": null,
       "watched": [
-        "1996-02-16T00:00:00.000Z"
+        "1996-02-16T00:00:00.000Z",
+        "2026-12-23T00:00:00.000Z"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/8UL6EcZGO1ssD60azzOtUPjnOZI.jpg"
     }

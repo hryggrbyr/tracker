@@ -155,8 +155,12 @@ async function runLimited(items, limit, delayMs, fn) {
 }
 
 module.exports = async function () {
-  // Escape hatch for offline/CI builds: use the cache only, never fetch.
-  if (process.env.AUTHOR_BIOS_SKIP) {
+  // The fetch only runs when explicitly enabled via the --fetch-bios CLI flag
+  // (propagated as AUTHOR_BIOS_FETCH=1) or the AUTHOR_BIOS_FETCH env var.
+  // Otherwise use the cache only, never fetch.
+  const fetchEnabled =
+    process.env.AUTHOR_BIOS_FETCH === "1" || process.argv.includes("--fetch-bios");
+  if (process.env.AUTHOR_BIOS_SKIP || !fetchEnabled) {
     const cache = loadCache();
     const result = {};
     for (const [slug, entry] of Object.entries(cache)) {
