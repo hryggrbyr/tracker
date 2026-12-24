@@ -1,5 +1,5 @@
 ---
-Type: movie
+type: movie
 country: GB
 title: Mr. Bear's Christmas
 year: 2022
@@ -7,8 +7,8 @@ director: Lorna Gibson
 actors:
   - Stephen Fry
 genre:
-  - animation
-  - christmas
+  - Animation
+  - Christmas
 length: 25m
 shelf: watched
 owned: false
@@ -18,7 +18,7 @@ watched:
 poster: https://is1-ssl.mzstatic.com/image/thumb/TyfB0VOn6GcVrtpTKhE7Hg/1200x675.jpg
 ---
 
-# Mr. Bear's Christmas (1995)
+# Mr. Bear's Christmas (2022)
 
 ![](https://is1-ssl.mzstatic.com/image/thumb/TyfB0VOn6GcVrtpTKhE7Hg/1200x675.jpg)
 
