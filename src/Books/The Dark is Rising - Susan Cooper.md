@@ -16,7 +16,7 @@ page_count: 348
 isbn: "9780689847868"
 description: On the Midwinter Day that is his eleventh birthday, Will Stanton discovers a special gift-- that he is the last of the Old Ones, immortals dedicated to keeping the world from domination by the forces of evil, the Dark. At once, he is plunged into a quest for the six magical Signs that will one day aid the Old Ones in the final battle between the Dark and the Light. And for the twelve days of Christmas, while the Dark is rising, life for Will is full of wonder, terror, and delight.
 coverUrl: http://books.google.com/books/content?id=EiqUckhKnE4C&printsec=frontcover&img=1&zoom=1&source=gbs_api
-shelf: reading
+shelf: read
 owned: true
 start_date: 2025-10-05
 end_date: 2025-10-24
@@ -47,7 +47,7 @@ series: The Dark is Rising Sequence
 
 _The Dark is Rising Sequence 2_
 
-| &nbsp; | reading |
+| &nbsp; | read |
 | --- | --- |
 | Genre | fantasy,mythology,urban-fantasy,folklore,magic,wizards |
 | Started | 2025-10-05T00:00:00.000+01:00 |
