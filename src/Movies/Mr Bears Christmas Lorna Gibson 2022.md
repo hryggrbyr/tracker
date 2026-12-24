@@ -14,7 +14,7 @@ genre:
 length: 25m
 shelf: watched
 owned: false
-rating: 4p
+rating: 4
 watched:
   - 2026-12-24
 poster: https://is1-ssl.mzstatic.com/image/thumb/TyfB0VOn6GcVrtpTKhE7Hg/1200x675.jpg
