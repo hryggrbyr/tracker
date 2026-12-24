@@ -2,7 +2,7 @@
 Type: movie
 country: GB
 title: Mr. Bear's Christmas
-year: 2022-12-13
+year: 2022
 director: Lorna Gibson
 actors:
   - Stephen Fry
