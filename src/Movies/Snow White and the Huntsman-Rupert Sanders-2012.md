@@ -18,6 +18,7 @@ owned: false
 rating:
 watched:
   - 2012-12-31
+  - 2026-12-24
 poster: https://m.media-amazon.com/images/M/MV5BY2JjYWUyZjUtMDg3OS00MGIyLTgyN2QtYjIyY2VlYzViYThlXkEyXkFqcGc@._V1_SX300.jpg
 ---
 
