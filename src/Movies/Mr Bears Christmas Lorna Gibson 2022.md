@@ -7,10 +7,8 @@ director: Lorna Gibson
 actors:
   - Stephen Fry
 genre:
-  - Animation
-  - Family
-  - Comedy
-  - Christmas
+  - animation
+  - christmas
 length: 25m
 shelf: watched
 owned: false
