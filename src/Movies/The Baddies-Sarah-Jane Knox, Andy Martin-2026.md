@@ -15,7 +15,7 @@ genre:
 length: N/A
 shelf: watched
 owned: false
-rating:
+rating: 3
 watched:
   - 2026-12-25
 poster: https://ichef.bbci.co.uk/images/ic/1008x567/p0prz5ml.jpg
