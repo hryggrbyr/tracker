@@ -17,8 +17,8 @@ genre:
   - Christmas
 length: 2h 0m
 shelf: watched
-owned: false
-rating:
+owned: true
+rating: 4
 watched:
   - 1992-11-19
   - 2026-12-26
