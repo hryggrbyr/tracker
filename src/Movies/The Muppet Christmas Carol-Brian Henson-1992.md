@@ -12,6 +12,7 @@ genre:
   - Comedy
   - Drama
   - Family
+  - Christmas
 length: "85"
 shelf: watched
 owned: true
